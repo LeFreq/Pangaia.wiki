@@ -23,3 +23,6 @@ as well as fostering a distributed "meta"-application.  Pictures, blog/journal e
 To further elaborate, is should be noted that User's computers typically have incredibly wasted storage and unused computational power (typically 90% unused).  We'll use some of it and spare the overhead of large server farms and that way be able to scale up to millions of users with little effort (perhaps using Freenet as a backbone).  In this way, also the beginnings of a new web economy could start being generated.  Freenet is being User content (pictures, journal entries/blogs, music, etc) will be kept on the user's computer, various protocols to be used for redundancy and reliability (cf. FreeNEt
 
 Incentives.  The visual interface into the vast network will be nicely visualizable and easy to navigate.  
+
+
+Reed's Law:  The power of a social network where groups can easily be formed grows exponentially faster than (Metcalf's) N-squared networking law.
