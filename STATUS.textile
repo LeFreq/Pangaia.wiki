@@ -1,4 +1,4 @@
-Currently:  Need to find best way for taking a Python dictionary that is holding a [[graph]] data structure and get it displayed (iow, data visualized) preferrably in real-time so that nodes can be voted up or down using the mouse and the dictionary updated.  As such it will represent a [[flow network]].
+Currently:  Need to find best way for taking a Python dictionary that is holding a [[graph]] data structure and get it displayed graphically (iow, data visualized) preferrably in real-time so that nodes can be voted up or down using the mouse and the dictionary updated.  As such it will represent a [[flow network]].
 
 Components of the visualization are something akin to a gravity model, where strong weights pull the nodes closer together, for example; negative gravity for disliked nodes.  Otherwise some fixed, small repulsion to keep different nodes as seperate (when differently named). 
 
