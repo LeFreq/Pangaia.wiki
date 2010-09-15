@@ -13,7 +13,7 @@ ultimately towards a *beautiful society*.  Realizing both the ideals of a free m
 
 It will do this by [precisely, non-arbitrarily] extending the wiki model with things like [[per-revision voting]] as well as [[user-ranking]].   It uses a [[quantum probabilistic model]] to display from the variety of revision possibilities to allow [[natural selection]] to evolve the best contributions.
 
-It is expected to replace the current (and ubiquitous) e-mail communications model and eventually the web browser.
+It is expected to eventually replace the current (and ubiquitous) e-mail communications model and ultimately the web browser (but you don't have to believe it :^).
 
 Your participation is encouraged!  This software is [[Free]] and preserves fair credit for all who participate.  It is currently sponsored by github.org, "nodilus.org":http://nodilus.org, the "Santa Fe Complex":http://sfcomplex.org, and the human spirit :). 
 
