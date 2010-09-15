@@ -1,4 +1,4 @@
-1. The code needs updated to Python3.
+1. The code needs updated to Python3 though we may move to Javascript and HTML5.
 
 2. Way to import some meaningful data from some large corpus into the graph (say: del.icio.us), gmail pop access, etc.
 
