@@ -7,3 +7,5 @@
 Components of the visualization are something akin to a gravity model, where strong weights pull the nodes closer together, negative gravity for disliked nodes, for example.  Otherwise some fixed, small repulsion to keep different nodes separated (when differently named). 
 
 4. Also need way to send data into the dictionary/graph from elsewhere _behind_ the user.  Eventually, this will be the beginning of the [[peer-2-peer]] component.
+
+5 better words and (eventually icons) to delineate voting up/down way-up way-down.
