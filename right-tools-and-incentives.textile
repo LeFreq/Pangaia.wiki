@@ -1,3 +1,19 @@
+People want to share with each other.  They don't want their creative content to be subject to conditions of some private enterprise (who may have other ideas for their data).  They want to be part of a global social network but don't want to subject to just any data flying by.
+
+So here we work on a unified tool for:
+
+* sharing creative output:  pictures, blog and journal entries, music.
+* forming groups and expressing relationships between them.
+* manage people and projects, denote friend relationships
+* earn a livelihood: receive merit or other goods for their efforts 
+
+infrastructure:
+
+* support the storing of users' content
+* the allocation of storage and computational resources taking into account availability for popular content
+* karma currency
+
+
 [[STUB]]
 
 The application is expected to be a [[peer-2-peer]] application facilitating a natural linking between user-created content and friend relationships (we naturally form our relationships in a peer-2-peer manner; why shouldn't our social software be?).  This achitecture also fosters dis
