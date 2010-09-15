@@ -5,6 +5,7 @@
 2. Need way to populate the graph with some meaningful data:
 * del.icio.us:  tags, links to interested pages, people
 * gmail: address book, subjects threads, senders, 
+* wikipedia: keywords, articles, people
 * facebook:?
 These could be brought in, much like facebook does to quickly create a meaningful network.
 
