@@ -11,7 +11,7 @@ The purpose of this project is to quietly develop the world's next great interne
 
 ...ultimately towards a *beautiful society*.  
 
-Realizing both the ideals of a free market as well as the value of sharing in a global community, it will do this by [precisely, non-arbitrarily] extending the wiki model and philosophy with things like [[per-revision voting]] as well as [[user-ranking]].   It uses a [[quantum probabilistic model]] to maximize participation but minimize data overload allowing [[natural selection]] to evolve the best contributions and give merit to top users.  A decentralized, multi-layered [[network model|right tools and incentives]] keeps your creative content on your local machine or you can publish them up to the next wider sphere in the Garden to allow greater global availability (as well as criticism!).
+Realizing both the ideals of a free market as well as the value of sharing in a global community, it will do this by [precisely, non-arbitrarily] extending the wiki model and philosophy with things like [[per-revision voting]] as well as [[user-ranking]].   It uses a [[quantum probabilistic model]] to maximize participation but minimize data overload allowing [[natural selection]] to evolve the best contributions and give merit to top users.  A decentralized, multi-layered [[network model|right tools and incentives]] keeps your creative content on your local machine or you can publish them up to the next wider sphere in the Garden to allow greater global visability (as well as criticism!).
 
 It's designed like a [[fractal]] so is made to scale from small, every-day community projects to million-user communities.
 
