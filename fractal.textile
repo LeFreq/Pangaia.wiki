@@ -1,0 +1,3 @@
+What is a fractal?
+
+It is a scaling phenomemon where a grouping resembles the individual and vice versa.  Much like a twig resembles the whole tree even though its at a different level of scale.   It's an amazingly efficient way to model how information organizes at various scales.  See "wikipedia":http://en.wikipedia.org/wiki/fractal.
