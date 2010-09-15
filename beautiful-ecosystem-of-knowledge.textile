@@ -1,6 +1,6 @@
 So I've been working on the idea of universal principals which organize information (like a Theory of Everything does for energy in Physics) and I've come to the conclusion that there are fundamental ways in which information organizes itself into higher forms of knowledge.  
 
-If everything can be represented with a [[graph]], then four main questions arise:
+If/Since everything can be represented with a [[graph]], then four main questions arise:
 
 * what event necessitates the creation of a new node in the graph?
 * what necessitates the creation of a new link between nodes?
