@@ -7,7 +7,7 @@ The purpose of this project is to quietly develop the world's next great interne
 Utilizing the power and wisdom of the crowd (given the right tools and incentives),
 * creating a distributed application for trading creative value (a [[new economic system]]), 
 * while allocating decision-making authority fairly and efficiently (a [[new form of governance]])
-* in a way that inspires even greater participation (a beautiful ecosystem of knowledge) 
+* in a way that inspires even greater participation (a [[beautiful ecosystem of knowledge]]) 
 
 ultimately towards a *beautiful society*.  Realizing both the ideals of a free market as well as the value of sharing in a global community.
 
