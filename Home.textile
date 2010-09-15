@@ -19,4 +19,9 @@ It is hoped to eventually replace the inefficient, but ubiquitous e-mail communi
 
 Your participation is encouraged!  Though note: there is a fundamental [[theory|beautiful ecosystem of knowledge]] which is being modeled here, so it won't be a hodge-podge of ideas.  This software is [[Free]] and preserves fair credit for all who participate.  It is currently sponsored by github.org, "nodilus.org":http://nodilus.org, the "Santa Fe Complex":http://sfcomplex.org, and the human spirit :). 
 
+Would you like to donate(!)?  Please click on the "Source" button and you'll see a "Pledgie" donate button.  Muchas gracias!!
+
 Have [[feedback]]?
+
+Thank you,
+Marcos
