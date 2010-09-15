@@ -9,4 +9,4 @@ If everything can be represented with a [[graph]], then four main questions aris
 
 With some basic lessons from nature, one can see that an interesting complex dynamic arises with the combining of [[natural selection]], the [[fractal|fractals]] observations of life, and the economy of attention.  With a bit of love, these can combine to create beautiful *fractal geometries of knowledge* and a vibrant sphere of social activity.  This project puts love and elegance in the center without being gratuitous, arbitrary, or vapid.
 
-I've called it the [[graph|fractal graph]] but others would call it the [[Tree of Knowledge]].
+I've called it the [[fractal graph|graph]] but others would call it the [[Tree of Knowledge]].
