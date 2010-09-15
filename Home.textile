@@ -1,4 +1,4 @@
-Welcome to the Social-Garden wiki!
+Welcome to the Social-Garden wiki!  [[STATUS]]
 
 The purpose of this project is to quietly develop the world's next great internet application....
 
