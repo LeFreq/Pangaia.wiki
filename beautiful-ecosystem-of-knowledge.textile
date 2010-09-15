@@ -3,10 +3,10 @@ So I've been working on the idea of universal principals which organize informat
 If everything can be represented with a [[graph]], then four main questions arise:
 
 * what event necessitates the creation of a new node in the graph?
-* what event necessitates the creation of a new edge between nodes?
-* what event makes the relationship on that edge change (i.e. the [[weight]])? and
+* what necessitates the creation of a new edge between nodes?
+* what makes the relationship on those edges change (i.e. link [[weight]])? and
 * what event makes the node itself change?
 
 With some basic lessons from nature, one can see that an interesting complex dynamic arises with the combining of [[natural selection]], the [[fractal|fractals]] observations of life, and the economy of attention.  With a bit of love, these can combine to create beautiful *fractal geometries of knowledge* and a vibrant sphere of social activity.  This project puts love and elegance in the center without being gratuitous, arbitrary, or vapid.
 
-I've called it the [[fractal graph]] but others would call it the [[Tree of Knowledge]].
+I've called it the [[graph|fractal graph]] but others would call it the [[Tree of Knowledge]].
