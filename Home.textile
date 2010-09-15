@@ -1,6 +1,6 @@
-Welcome to the Social-Garden wiki!  
+Welcome to the Social-Garden wiki!
 
-The purpose of this project is to quietly develop the world's next great internet application....  [[STATUS]]
+The purpose of this project is to quietly develop the world's next great internet application....
 
 Utilizing the power and wisdom of the crowd (given the right tools and incentives),
 * creating a distributed application for trading creative value (a new economic system), 
@@ -11,4 +11,6 @@ ultimately towards a *beautiful society*.  Realizing both the ideals of a free m
 
 It will do this by [thoughtfully, non-arbitrarily] extending the wiki model with things like [[per-revision voting]] as well as [[user-ranking]].   It uses a [[quantum probabilistic model]] to display from the variety of revision possibilities to allow [[natural selection]] to evolve the best contributions.
 
-This software is intended to be always be [[Free]] while preserving fair credit for all who participate.  It is currently sponsored by "nodilus.org":http://nodilus.org and the "Santa Fe Complex":http://sfcomplex.org.
+Your participation is encouraged.  This software is intended to be always be [[Free]] while preserving fair credit for all who participate.  It is currently sponsored by "nodilus.org":http://nodilus.org, the "Santa Fe Complex":http://sfcomplex.org and the human spirit :).
+
+Have [[feedback]]?
