@@ -6,4 +6,4 @@ In the abstract, time shouldn't exist.  Keeping a historical timeline of each re
 
 With regard to voting, there are in essence two primary ways I believe that users vote.  Forget the scale of 1 to 5 or anything like that.  A simple, incremental step up or down should suffice to express an interest along with a put-to-top/put-to-bottom to express an extreme interest (enough that it should stay on top) or extreme distaste (I don't ever want to see this revision again).
 
-The same thing goes for [[user voting]].
+The same thing goes for [[user ranking]].
