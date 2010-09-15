@@ -15,6 +15,6 @@ Realizing both the ideals of a free market as well as the value of sharing in a 
 
 It is expected to eventually replace the current (and ubiquitous) e-mail communications model and ultimately transform the current web browsing model (but you don't have to believe it :^).
 
-Your participation is encouraged!  Though note: there is a fundamental [[theory]] which is being modeled here, so it won't be a hodge-podge of ideas.  This software is [[Free]] and preserves fair credit for all who participate.  It is currently sponsored by github.org, "nodilus.org":http://nodilus.org, the "Santa Fe Complex":http://sfcomplex.org, and the human spirit :). 
+Your participation is encouraged!  Though note: there is a fundamental [[theory|beautiful ecosystem of knowledge]] which is being modeled here, so it won't be a hodge-podge of ideas.  This software is [[Free]] and preserves fair credit for all who participate.  It is currently sponsored by github.org, "nodilus.org":http://nodilus.org, the "Santa Fe Complex":http://sfcomplex.org, and the human spirit :). 
 
 Have [[feedback]]?
