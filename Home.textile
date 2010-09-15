@@ -1,8 +1,6 @@
 Welcome to the Social-Garden wiki!      
 
-Check [[STATUS]]....
-
-The purpose of this project is to quietly develop the world's next great internet application.
+The purpose of this project is to quietly develop the world's next great internet application.  Check [[STATUS]]....
 
 * Utilizing the power and wisdom of the crowd (given the [[right tools and incentives]]),
 * creating a distributed platform for trading creative value (a [[new economic system]]), 
