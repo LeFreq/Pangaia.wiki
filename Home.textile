@@ -11,9 +11,9 @@ The purpose of this project is to quietly develop the world's next great interne
 
 ...ultimately towards a *beautiful society*.  
 
-Realizing both the ideals of a free market as well as the value of sharing in a global community, it will do this by [precisely, non-arbitrarily] extending the wiki model with things like [[per-revision voting]] as well as [[user-ranking]].   It uses a [[quantum probabilistic model]] to display from the variety of revision possibilities to allow [[natural selection]] to evolve the best contributions.
+Realizing both the ideals of a free market as well as the value of sharing in a global community, it will do this by [precisely, non-arbitrarily] extending the wiki model with things like [[per-revision voting]] as well as [[user-ranking]].   It uses a [[quantum probabilistic model]] to display from the variety of revision possibilities to allow [[natural selection]] to evolve the best contributions and merit to highlight the best authorities.
 
-It is expected to eventually replace the current (and ubiquitous) e-mail communications model and ultimately transform web browser (but you don't have to believe it :^).
+It is expected to eventually replace the current (and ubiquitous) e-mail communications model and ultimately transform the current web browsing model (but you don't have to believe it :^).
 
 Your participation is encouraged!  This software is [[Free]] and preserves fair credit for all who participate.  It is currently sponsored by github.org, "nodilus.org":http://nodilus.org, the "Santa Fe Complex":http://sfcomplex.org, and the human spirit :). 
 
