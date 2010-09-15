@@ -1,7 +1,9 @@
-Currently:  Need to find best way for taking a Python dictionary that is holding a [[graph]] data structure and get it displayed graphically (iow, data visualized) preferably in real-time so that nodes can be voted up or down using the mouse and the dictionary updated.  As such it will represent a [[flow network]].
+1. This code is old.  It needs updated to Python3.  Some doctests fail otherwise.
+
+2. Way to import some meaningful data from some large corpus into the graph (say: del.icio.us).
+
+3. Need to find best way for taking a Python dictionary that is holding a [[graph]] data structure and get it displayed graphically (iow, data visualized) preferably in real-time so that nodes can be voted up or down using the mouse and the dictionary updated.  As such it will represent a [[flow network]].
 
 Components of the visualization are something akin to a gravity model, where strong weights pull the nodes closer together, negative gravity for disliked nodes, for example.  Otherwise some fixed, small repulsion to keep different nodes separated (when differently named). 
 
-Also need way to send data into the dictionary/graph from elsewhere _behind_ the user.  Eventually, this will be the beginning of the [[peer-2-peer]] component.
-
-Want also to start with an initial, interesting corpus to load the graph (perhaps del.icio.us)....
+4. Also need way to send data into the dictionary/graph from elsewhere _behind_ the user.  Eventually, this will be the beginning of the [[peer-2-peer]] component.
