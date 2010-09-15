@@ -1,4 +1,4 @@
-People want to share with each other.  They don't want their creative content to be subject to conditions of some private enterprise (who may have other ideas for their data).  They want to be part of a global social network but don't want to subject to just any data flying by.
+People want to share with each other.  They don't want their creative content to be encumbered by conditions of some private enterprise (who may have other ideas for their data).  They want to be part of a global social network but don't want to subject to just any data flying by.
 
 So here we work on a unified tool for:
 
