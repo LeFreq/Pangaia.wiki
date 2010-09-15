@@ -11,4 +11,4 @@ ultimately towards a *beautiful society*.  Realizing both the ideals of a free m
 
 It will do this by [thoughtfully, non-arbitrarily] extending the wiki model with things like [[per-revision voting]] as well as [[user-ranking]].   It uses a [[quantum probabilistic model]] to display from the variety of revision possibilities to allow [[natural selection]] to evolve the best contributions.
 
-This software is intended to be always be [[Free]] while preserving fair credit for all who participate.
+This software is intended to be always be [[Free]] while preserving fair credit for all who participate.  It is currently sponsored by nodilus.org and the sfcomplex.org
