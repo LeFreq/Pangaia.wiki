@@ -18,3 +18,4 @@ Components of the visualization should be views as a gravity model, where strong
 ==== Graphic Design ====
 
 1. Good words/icons to express voting +/-1 up/down and way-up/way-down (<--please help find a better way to express this!).
+* Could use something like play, fast-forward symbols.  A triangle pointing up or down, and then a double-triangle for way-up/way-down.
