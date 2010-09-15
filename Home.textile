@@ -9,4 +9,6 @@ Utilizing the power and wisdom of the crowd (given the right tools and incentive
 
 ultimately towards a *beautiful society*.  Realizing both the ideals of a free market as well as the value of sharing in a global community.
 
+It will do this by [thoughtfully, non-arbitrarily] extending the wiki model with things like [[per-revision voting]] as well as [[user-ranking]].   It uses a [[quantum probabilistic model]] to display from the variety of revision possibilities to allow [[natural selection]] to evolve the best contributions.
+
 This software is intended to be always be [[Free]] while preserving fair credit for all who participate.
