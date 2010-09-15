@@ -5,7 +5,7 @@ Check [[STATUS]]....
 The purpose of this project is to quietly develop the world's next great internet application.
 
 * Utilizing the power and wisdom of the crowd (given the [[right tools and incentives]]),
-* creating a distributed application for trading creative value (a [[new economic system]]), 
+* creating a distributed platform for trading creative value (a [[new economic system]]), 
 * while allocating decision-making authority fairly and efficiently (a [[new form of governance]])
 * in a way that inspires even greater participation (a [[beautiful ecosystem of knowledge]]).
 
