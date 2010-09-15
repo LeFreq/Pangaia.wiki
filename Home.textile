@@ -13,7 +13,7 @@ Realizing both the ideals of a free market as well as the value of sharing in a 
 
 It's designed like a [[fractal]] so is made to scale from small, every-day community projects to million-user communities.
 
-It is hoped to eventually replace the inefficient, but ubiquitous e-mail communications model and ultimately transform the way content is organized on the Internet (but you don't have to believe it, yet :^).
+It is hoped to eventually replace the inefficient, but ubiquitous e-mail communications model and ultimately transform the way content is organized on the Internet and your computer (but you don't have to believe it, yet :^).
 
 Your participation is encouraged!  Though note: there is a fundamental [[theory|beautiful ecosystem of knowledge]] which is being implemented here, so it won't be a hodge-podge of ideas.  This software is [[Free]] and preserves fair credit for all who participate.  It is currently sponsored by github.org, "nodilus.org":http://nodilus.org, the "Santa Fe Complex":http://sfcomplex.org, and the human spirit :). 
 
