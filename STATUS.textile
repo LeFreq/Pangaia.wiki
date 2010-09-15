@@ -1,11 +1,11 @@
-1. This code is old.  It needs updated to Python3.  Some doctests fail otherwise.
+1. The code needs updated to Python3.
 
-2. Way to import some meaningful data from some large corpus into the graph (say: del.icio.us).
+2. Way to import some meaningful data from some large corpus into the graph (say: del.icio.us), gmail pop access, etc.
 
-3. Need to find best way for taking a Python dictionary that is holding a [[graph]] data structure and get it displayed graphically (iow, data visualized) preferably in real-time so that nodes can be voted up or down using the mouse and the dictionary updated.  As such it will represent a [[flow network]].
+3. Need to find best way for taking a Python dictionary that is holding a [[graph]] data structure and get it displayed graphically (iow, data visualized) preferably in real-time so that nodes can be voted up or down using the mouse and the dictionary updated.  (Gython/GUESS?)  As such it will represent a [[flow network]].
 
 Components of the visualization are something akin to a gravity model, where strong weights pull the nodes closer together, negative gravity for disliked nodes, for example.  Otherwise some fixed, small repulsion to keep different nodes separated (when differently named). 
 
 4. Also need way to send data into the dictionary/graph from elsewhere _behind_ the user.  Eventually, this will be the beginning of the [[peer-2-peer]] component.
 
-5. Good words and (eventually icons) to delineate voting up/down, way-up/way-down (<--please help find a better way to express this!).
+5. Good words/icons to express voting +/-1 up/down and way-up/way-down (<--please help find a better way to express this!).
