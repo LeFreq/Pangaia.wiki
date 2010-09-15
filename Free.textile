@@ -1,1 +1,3 @@
-We believe in software freedoms and giving fair credit assignment so contributors can be rewarded.  At first this reward will be [[reputation|user-ranking]], but it is expected that a system for compensation will evolve out of this project.  The current license is the GNU Public License, v3.  Content on this site should be considered in the same spirit.
+We believe in software freedoms and giving fair credit assignment so contributors can be rewarded.  At first this reward will be [[reputation|user-ranking]], but it is expected that a system for compensation will evolve out of this project and that large development systems can be held adequately within it creating a [[new business and economic model]].  
+
+The current license is the GNU Public License, v3.  Content on this site should be considered in the same spirit.
