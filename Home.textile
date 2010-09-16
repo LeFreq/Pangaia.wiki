@@ -1,4 +1,4 @@
-Welcome to the Social-Garden wiki!      
+Welcome to the Social-Garden wiki!    If you don't see much activity here, check "sourceforge":http://sourceforge.net/mediawiki/pangaia
 
 The purpose of this project is to quietly develop the world's next great internet application.   
 
