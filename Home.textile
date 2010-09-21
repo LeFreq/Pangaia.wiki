@@ -1,6 +1,6 @@
-The purpose of this project is to quietly develop the world's next great internet application.    But we're probably moving out of concerns for committment to software for social change.  Please see "sourceforge":http://sourceforge.net/apps/mediawiki/pangaia.  Also check us out on "ohloh":http://ohloh.net/p/pangaia
+The purpose of this project is to quietly develop the world's next great internet application.    But we're probably moving  "sourceforge":http://sourceforge.net/apps/mediawiki/pangaia.  Also check us out on "ohloh":http://ohloh.net/p/pangaia.
 
-[Old documentation follows:]
+[non-updated documentation:]
 
 [We're in pre-alpha.  Check  [[STATUS]]....]
 
