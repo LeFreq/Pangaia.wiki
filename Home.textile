@@ -1,6 +1,4 @@
-The purpose of this project is to quietly develop the world's next great internet application.    But we're probably moving  "sourceforge":http://sourceforge.net/apps/mediawiki/pangaia.  Also check us out on "ohloh":http://ohloh.net/p/pangaia.
-
-[non-updated documentation:]
+Welcome to the Social-Garden wiki!  The purpose of this project is to quietly develop the world's next great internet application.  
 
 [We're in pre-alpha.  Check  [[STATUS]]....]
 
@@ -19,11 +17,11 @@ It is hoped to eventually replace the inefficient, but ubiquitous e-mail communi
 
 Your participation is encouraged!  Though note: there is a fundamental [[theory|beautiful ecosystem of knowledge]] which is being implemented here, so it won't be a hodge-podge of ideas.  This software is [[Free]] and preserves fair credit for all who participate.  It is currently sponsored by github.org, "nodilus.org":http://nodilus.org, the "Santa Fe Complex":http://sfcomplex.org, and the human spirit :). 
 
-Would you like to donate(!)?  See above
+Would you like to donate(!)?  Click Source, and then the "Pledgie" button...  Thanks!
 
 Or, perhaps you're a *commercial conglomerate* and you're worried about some up-start horning-in on your potential market??  [[Get in touch]].
 
 Have [[feedback]]?
 
 Thank you,
-Marcos
+Marcos, Project Lead
