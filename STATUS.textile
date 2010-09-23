@@ -1,3 +1,5 @@
+This project is in the process of moving to "sourceforge":http://sourceforge.net/apps/mediawiki/pangaia where we think the commitment to social change and open source will be more supported.  Also check us out on "ohloh":http://ohloh.net/p/pangaia.
+
 ==== Techinical ====
 
 1. Present graph data structure overbuilt and could be simplified.  Need to build the general [[fractal|fractal graph]] data structure which will allow the generalization of the [[grouping model]].
