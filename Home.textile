@@ -3,7 +3,7 @@ Welcome to the PanGaia wiki!  The purpose of this project is to quietly develop 
 [We're in pre-alpha.  Check  [[STATUS]]....]
 
 * Utilizing the power and wisdom of the crowd (given the [[right tools and incentives]]),
-* using a '''stellar''' theoretical model for organizing the [[graph | elements of knowledge]] (which we claim is [[provably optimal]]), we are
+* using a '''stellar''' theoretical model for organizing the [[Graph | elements of knowledge]] (which we claim is [[provably optimal]]), we are
 * creating a distributed platform for trading creative value (a [[new economic system]]), 
 * while allocating decision-making authority fairly and efficiently (a [[new form of governance]])
 * in a way that inspires even greater participation (a [[beautiful ecosystem of knowledge]]).
