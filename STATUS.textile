@@ -1,8 +1,8 @@
-This project is in the process of moving to "sourceforge":http://sourceforge.net/apps/mediawiki/pangaia where we think the commitment to social change and open source will be more supported.  Also check us out on "ohloh":http://ohloh.net/p/pangaia.
+Github will be the source code repository for this project, while documentation for the project kept at "sourceforge":http://pangaia.sf.net.  For the social network for both, check us out on "ohloh":http://ohloh.net/p/pangaia.
 
-==== Techinical ====
+==== Technical ====
 
-1. Present graph data structure overbuilt and could be simplified.  Need to build the general [[fractal|fractal graph]] data structure which will allow the generalization of the [[grouping model]].
+1. Present graph data structure overbuilt and could be simplified.  Need to build the general *fractal graph* data structure which will allow the generalization of the [[grouping model]].
 
 2. Need way to populate the graph with some meaningful data:
 * del.icio.us:  tags, links to interested pages, people
@@ -11,13 +11,13 @@ This project is in the process of moving to "sourceforge":http://sourceforge.net
 * facebook:?
 These could be brought in, much like facebook does to quickly create a meaningful network.
 
-3. Need to find best way for taking a Python dictionary that is holding a [[graph]] data structure and get it displayed graphically (iow, data visualized) preferably in real-time so that nodes can be voted up or down using the mouse and the network/graph/dictionary updated.  (Gython/GUESS?)  As such it will represent a [[flow network]] of user activity.
+3. Need to find best way for taking a Python dictionary that is holding a graph data structure and get it displayed graphically (iow, data visualized) preferably in real-time so that nodes can be voted up or down using the mouse and the network/graph/dictionary updated.  (Gython/GUESS?)  As such it will represent a flow network of user activity.
 
 Components of the visualization should be views as a gravity model, where strong weights pull the nodes closer together, negative gravity for disliked nodes, etc.  Otherwise, some fixed, small repulsion to keep different nodes separated (when differently named). 
 
-4. Then, a way to send data into the dictionary/graph from elsewhere _behind_ the user.   Multi-layered, fractal, [[sockets|right tools and incentives]] network model where there are various volunteer server (hosts) for any particular grouping.  Eventually, this will be the beginning of the [[peer-2-peer]] component as well as part of the social-governance component.
+4. Then, a way to send data into the dictionary/graph from elsewhere _behind_ the user.   Multi-layered, fractal, [[sockets|right tools and incentives]] network model where there are various volunteer server (hosts) for any particular grouping.  Eventually, this will be the beginning of the peer-2-peer component as well as part of the social-governance component.
 
-5. The code needs updated to Python3 (though, note, we may move to Javascript and HTML5).
+5. The code needs updated to Python3 (though, note, we may move to Javascript and HTML5).  *DONE*
 
 ==== Graphic Design ====
 
