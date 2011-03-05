@@ -1,7 +1,0 @@
-We naturally form relationships in a peer-to-peer manner -- we generally don't have them centralized through some parental process.  So our social platform should reflect that.   Keep your personal creative content private on your local machine.  You choose to bump it up to the next level of the network:  friends, community, world.  These paths can be complex and you can choose the route of "escalation" that will make it to the shared groups you want.  Similar in methodology to the [[voting system|per-revision voting]], you can be daring and "put-to-top" which puts it out there in the public Garden -- let the crowd decide.
-
-So, beyond the normal 1-to-1 (friend) relationship, There is a need to express groups.   
-
-A *group* is collection of two or more individuals (which might be other groups) under a common *NAME*.  Within any given group it should be assumed a trusted relationship exists, such that messages and resources (as chosen by the individuals) are passed freely and ubiquitously among all members.
-
-In contrast, if a given grouping is too ambiguous or vague, one can split up this "atomic" element, and name the separate pieces so that the crowd can start refining and connecting to them.  For example, imagine something like "write medical transaction software"...  Well what does that mean?  Split it up into components so that [[attention|attention economy]] can be allocated correctly.
