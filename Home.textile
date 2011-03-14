@@ -1,18 +1,30 @@
-Welcome to the PanGaia wiki!  The purpose of this project is to quietly develop the world's next great internet application.  
+Welcome to the PanGaia [[dev-wiki]] where we're developing the world's [[greatest]] internet application!  *Praise github!*
 
-_We're in pre-alpha.  Check  [[STATUS]]...._
+Donations?  YES!!!  It will all go to a good cause or double your money back!  --> Click Source, and then the "Pledgie" button...  Thanks!
 
-* Utilizing the power and wisdom of the crowd (given the *right tools and incentives*),
-* using a '''stellar''' theoretical model for organizing the elements of knowledge (which we claim is *provably optimal*), we are
-* creating a distributed platform for trading creative value (a *new economic system*), 
-* while allocating decision-making authority fairly and efficiently (a *new form of governance*)
-* in a way that inspires even greater participation (a *beautiful ecosystem of knowledge*).
+_This dev-wiki is for us developing the software.  For project visions, philosophy, and score, check out the comprehensive wiki over at "sf.net":http://pangaia.sf.net._
 
-Think *Diaspora* + *Wikipedia* + *Free Currency Network* + *Gift Economy*, ultimately running on an ad-hoc, peer-to-peer, open-mesh network.  It's intended to ultimately function as the catalyst network mentioned in [[http://coalitionofthewilling.org.uk]] to create an *open source culture*.
+This software is in _pre-alpha_.  Technical item's 1 and one (sub)item from 3 needed to get to _*beta*_ release.  This will be offered as a prototype and *proof-of-concept*.
 
-The wiki for this project is help over at [[http://pangaia.sourceforge.net]].  Please go over there for a more complete view of the project!  The code will be hosted here at github for its superior interface.  Thanks github!.
+* *[[Fractal Graph Data Structure]]*: Current graph data structure meeds simplified with better recursive sophistication.  Need to adapt it to the more general which will allow the generalization of the [[grouping model]] and [[multi-scale voting]].
+* [[Graph Visualization]]:
+** Add Mix-in to [[Node]] and [[Graph class]]es that will put respective objects in a view window.  
+** Add mouse-event awareness to create [[vote-flow]].
+* [[IInterfaces]]: Make plug-ins to existing internet sites to pre-populate the graph to quickly create a meaningful network:
+** [[Email Import]]
+** [[facebook]]
+** [[Music Server]]
+** [[Wikipedia]], implement new model with it's data corpus, inform mediawiki folks (;^)
+** [[del.icio.us]]:  tags, links to interested pages, people
+** See also [http://www.espians.com/espra-bootstrap.html]
+* [[Python3]] Update code to Python3? Considering also Javascript and HTML5.  *Update:*  Mostly done.
 
-Would you like to donate(!)?  Click Source, and then the "Pledgie" button...  Thanks!
+Move this stuff over to other pages:
 
-Thank you,
+* Need to find best way for taking a dictionary holding the [[fractal graph data structure]] and get it displayed in graphical (OpenGL)] form, preferably visualized and interacted with in real-time so that nodes can be voted up or down using the mouse and the underlying network/graph/dictionary updated.  As such it will represent a *flow network* of user activity.  (See [[VPython]], and [[Gython/GUESS]]) 
+**Components of the visualization should be views as a gravity model, where strong weights pull the nodes closer together, negative gravity for disliked nodes, etc.  Otherwise, some fixed, small repulsion to keep different nodes separated (when differently named).  Nodes must stay within their given [[group]]ing.
+* Then, a way to send data into the dictionary/graph from elsewhere _behind_ the user.   Multi-layered, fractal, [[right tools and incentives|sockets]] network model where there are various volunteer server (hosts) for any particular grouping.  Eventually, this will be the beginning of the [[peer-to-peer|p2p]] component as well as part of the social-governance component.
+
+
+Toward a unified vision for humanity,
 Marcos, Project Lead
