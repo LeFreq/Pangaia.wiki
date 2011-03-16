@@ -2,7 +2,7 @@ Welcome to the PanGaia [[dev-wiki]] where we're developing the world's [[greates
 
 Donations?  YES!!!  It will all go to a good cause or double your money back!  --> Click Source, and then the "Pledgie" button...  Thanks!
 
-_This dev-wiki is for us developing the software.  For project visions, philosophy, and score, check out the comprehensive wiki over at "sf.net":http://pangaia.sf.net._
+_This dev-wiki is for us developing the software.  For project visions, philosophy, and scope, check out the comprehensive wiki over at "sf.net":http://pangaia.sf.net._
 
 This software is in _pre-alpha_.  Technical item's 1 and one (sub)item from 3 needed to get to _*beta*_ release.  This will be offered as a prototype and *proof-of-concept*.
 
@@ -10,7 +10,7 @@ This software is in _pre-alpha_.  Technical item's 1 and one (sub)item from 3 ne
 * [[Graph Visualization]]:
 ** Add Mix-in to [[Node]] and [[Graph class]]es that will put respective objects in a view window.  
 ** Add mouse-event awareness to create [[vote-flow]].
-* [[IInterfaces]]: Make plug-ins to existing internet sites to pre-populate the graph to quickly create a meaningful network:
+* [[Interfaces]]: Make plug-ins to existing internet sites to pre-populate the graph to quickly create a meaningful network:
 ** [[Email Import]]
 ** [[facebook]]
 ** [[Music Server]]
