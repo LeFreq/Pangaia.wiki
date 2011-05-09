@@ -13,6 +13,7 @@ This software is in _pre-alpha_.  Technical item's 1 and one (sub)item from 3 ne
 * [[Interfaces]]: Make plug-ins to existing internet sites to pre-populate the graph to quickly create a meaningful network:
 ** [[Email Import]]
 ** [[facebook]]
+** [[MusicBrainz]]
 ** [[Music Server]]
 ** [[Wikipedia]], implement new model with it's data corpus, inform mediawiki folks (;^)
 ** [[del.icio.us]]:  tags, links to interested pages, people
