@@ -2,9 +2,18 @@ Welcome to the PanGaia [[dev-wiki]] where we're developing the world's [[greates
 
 Donations?  YES!!!  It will all go to a good cause or double your money back!  --> Click Source, and then the "Pledgie" button...  Thanks!
 
-''This dev-wiki is for us developing the software.  For project visions, philosophy, and scope, check out the comprehensive wiki over at [http://pangaia.sf.net sourceforge.net].''
+''This dev-wiki is for us developing the software.  For project visions, philosophy, and scope, check out the comprehensive wiki over at [http://pangaia.sf.net sourceforge].''
 
-This software is in ''pre-alpha''.  Technical item's 1 and one (sub)item from 3 needed to get to '''''beta''''' release.  This will be offered as a prototype and '''proof-of-concept'''.
+'''Pangaia''' will be organized around 4 main modules.  At the center of these modules is the [[Fractal Graph Data Structure |Unified Information Model]].  This informs, links, and coordinates all the others.
+
+Around this center are four primary components which form the complete vision for the transformation of the Internet:
+* '''Pedestal''':  [[Open Hardware Platform]]
+* '''Rhizome''':  [[Open Mesh Networking]]
+* '''Rainbow Garden''':  [[Open Content]]
+* '''Birds and Butterflys''':  [[Social Network]]
+
+----
+This software is in ''pre-alpha''.  Technical item's 1 and one (sub)item from 3 below needed to get to '''''beta''''' release.  This will be offered as a prototype and '''proof-of-concept'''.
 
 * [[Fractal Graph Data Structure]]: Current graph data structure needs simplified with better recursive sophistication.  Need to adapt it to the more general which will allow the generalization of the [[grouping model]] and [[multi-scale voting]].
 * [[Graph Visualization]]:
@@ -18,7 +27,7 @@ This software is in ''pre-alpha''.  Technical item's 1 and one (sub)item from 3 
 ** [[Wikipedia]], implement new model with it's data corpus, inform mediawiki folks (;^)
 ** [[del.icio.us]]:  tags, links to interested pages, people
 ** See also [http://www.espians.com/espra-bootstrap.html]
-* [[Python3]] Update code to Python3? Considering also Javascript and HTML5.  *Update:*  Mostly done.
+* [[Python3]] Update code to Python3? Considering also Javascript and HTML5.  '''Update:'''  Mostly done.
 
 Move this stuff over to other pages:
 
@@ -27,5 +36,5 @@ Move this stuff over to other pages:
 * Then, a way to send data into the dictionary/graph from elsewhere _behind_ the user.   Multi-layered, fractal, [[right tools and incentives|sockets]] network model where there are various volunteer server (hosts) for any particular grouping.  Eventually, this will be the beginning of the [[peer-to-peer|p2p]] component as well as part of the social-governance component.
 
 
-Toward a unified vision for humanity,
+Toward a unified vision for humanity,<br>
 Marcos, Project Lead
