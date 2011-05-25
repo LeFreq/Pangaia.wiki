@@ -1,0 +1,1 @@
+A good portion of the wealth of the [[new internet]] is made by content.  [[Per-item voting]] is how that wealth is given.  Voting also provides the impetus to ''generate'' content as authorship and fair-credit are tracked for each contribution.
