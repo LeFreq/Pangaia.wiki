@@ -2,4 +2,4 @@ Everything in the world can be related with a [mathematical] graph.  It is a mos
 
 With _this_ project, each node in the graph can be a graph _itself_, thereby embedding a nested graph structure.  I call this data structure a *Fractal Graph* and I contend that it can represent every complex relationship of the natural world; hence its employment in a social and information networking project.
 
-As such, it employs an abstract *grouping and decomposition model* where complex and sophisticated behaviors can emerge and I claim, that along with the [[quantum probabilistic model]], is provably *optimal*.
+As such, it employs an abstract *grouping and decomposition model* where complex and sophisticated behaviors can emerge and I claim, that along with the [[probability function]], is provably *optimal*.
