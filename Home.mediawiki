@@ -13,7 +13,9 @@ Around this center are four primary components which form the complete vision fo
 * '''Birds and Butterflys''':  [[Social Network]]
 
 ----
-This software is in ''pre-alpha''.  Technical item's 1 and one (sub)item from 3 below needed to get to '''''beta''''' release.  This will be offered as a prototype and '''proof-of-concept'''.
+This software is in ''pre-alpha''.  See [[Tasks]].
+
+Technical item's 1 and one (sub)item from 3 below needed to get to '''''beta''''' release.  This will be offered as a prototype and '''proof-of-concept'''.
 
 * [[Fractal Graph Data Structure]]: Current graph data structure needs simplified with better recursive sophistication.  Need to adapt it to the more general which will allow the generalization of the [[grouping model]] and [[multi-scale voting]].
 * [[Graph Visualization]]:
