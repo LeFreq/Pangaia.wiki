@@ -1,0 +1,10 @@
+Tasks:
+
+*Network module:
+**Interface module:
+*** Automatically send email notices for desired nodes (ex. '''friend: Name Name''').
+*** Import email contacts creating unique nodes for each
+*** Import mail headers; sort by '''sender''' and '''subj''' fields.
+*** create craigslist ads for '''want''' and '''have''' items.  With note to check back to pangaia site.
+**Group module:
+***Machine for "pangaia" group to manage all subgroups.  Will need to encourage sub-group creation to distribute directory load.  I.e. other computers will host the "sf_x" group, the "button collecting" group, etc.  '''OR''' use the data model to ask for greater server for pangaia, offering appropriate incentives (exclusive visualization, etc.)
