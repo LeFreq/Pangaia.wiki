@@ -11,16 +11,3 @@ B. These votes can be applied to individual '''Users''' and to '''[[Grouping mod
 C. In addition, each revision can be voted up or down; otherwise called '''[[per-item voting]]'''.
 
 Together, this comprises the '''voting model''' and create an [[structure |emergent dynamic]] to create a [[new form of governance]].
-
-
-A. [[Multi-scale voting]]:
-: The user can provide input (or force) into the system by two extremums:
-# Minimally:  a thumbs up or down; +/-1 which sets the "sensitive initial condition" on the trajectory.
-# Maximally: "Put to top" or "put to bottom".
-::This affects the next level in the hierarchy for the respective direction (or '''valence''').
-
-B. These votes can be applied to individual '''Users''' and to '''[[Grouping model |Groups]]'''.  This is called '''[[user-ranking]]'''.
-
-C. In addition, each revision can be voted up or down; otherwise called '''[[per-item voting]]'''.
-
-Together, this comprises the '''voting model''' and create an [[structure |emergent dynamic]] to create a [[new form of governance]].
