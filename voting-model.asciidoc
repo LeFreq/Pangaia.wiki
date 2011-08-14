@@ -4,7 +4,7 @@ A. [[Multi-scale voting]]:
 : The user can provide input (or force) into the system by two extremums:
 # Minimally:  a thumbs up or down; +/-1 which sets the "sensitive initial condition" on the trajectory.
 # Maximally: "Put to top" or "put to bottom".
-::This affects the next level in the hierarchy for the respective direction (or '''valence''').
+::This affects the next level in the hierarchy for the respective direction (or '''valence''').<br>
 
 B. These votes can be applied to individual '''Users''' and to '''[[Grouping model |Groups]]'''.  This is called '''[[user-ranking]]'''.
 
