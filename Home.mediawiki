@@ -26,6 +26,7 @@ Technical item's 1 and one (sub)item from 3 below needed to get to '''''beta''''
 ** [[facebook]]
 ** [[MusicBrainz]]
 ** [[Music Server]]
+** Code repositories (take Python codebase for example and revisualize it with all revision history)
 ** [[Wikipedia]], implement new model with it's data corpus, inform mediawiki folks (;^)
 ** [[del.icio.us]]:  tags, links to interested pages, people
 ** See also [http://www.espians.com/espra-bootstrap.html]
