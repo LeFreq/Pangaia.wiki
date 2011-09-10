@@ -1,3 +1,16 @@
+We're currently in ''pre-alpha'', that means that were working from a paper system in the form of a '''Game'''.
+
+'''The RoadMap:'''
+''pre-alpha'' to ''alpha'':
+Migrate from paper system to online prototype.
+
+''alpha to beta'':
+Migrate from internal use to public use.
+
+''beta'' to ''release'':
+Polish beta and update for official package.
+
+
 Tasks:
 
 *Network module:
