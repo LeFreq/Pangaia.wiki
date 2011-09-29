@@ -23,6 +23,7 @@ Technical item's 1 and one (sub)item from 3 below needed to get to '''''beta''''
 ** Add mouse-event awareness to create [[vote-flow]].
 * [[Interfaces]]: Make plug-ins to existing internet sites to pre-populate the graph to quickly create a meaningful network:
 ** [[Email Import]]
+** [[USENET]]:  hierarchy and content
 ** [[facebook]]
 ** [[MusicBrainz]]
 ** [[Music Server]]
