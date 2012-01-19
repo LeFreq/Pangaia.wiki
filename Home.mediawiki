@@ -4,7 +4,7 @@ Welcome to the PanGaia [[dev-wiki]] where we're developing the world's [[greates
 
 Pangaia will redirect the top 3 layers of the OSI model to create a ''content-centric internet'' rather that geographically-addressed internet.  It will manage presentation through a 3d visualization model (see the specification link below).
 
-Here is a nearly complete [https://docs.google.com/document/d/1wHBKrTX_U0nukOH77vC96e4tMys8DJ-5V-xxxxUlcOE/edit specification] that is akin to the Mandelbrot equation, implement the simple rules in this 1.5 page document and you can start a pretty complete self-organizing system.
+Here is a nearly complete [https://docs.google.com/document/d/1wHBKrTX_U0nukOH77vC96e4tMys8DJ-5V-xxxxUlcOE/edit specification] that is akin to the Mandelbrot equation, implement the architectural and visualization rules in this 1.5 page document and you can start a pretty complete self-organizing system.
 
 Donations?  YES please!!!  It will all go to a good cause or double your money back!  --> Click Sourceforge link.  Thanks!
 
