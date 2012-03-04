@@ -1,12 +1,15 @@
 **User stories**:
 ***
 
+There are two primary [[Modes]] for the Application:  **Creation** and **Navigating**.
 
-When I start pangaia for the first time, I configure my identity "in the Garden": a Name or remain Anonymous.
+When I start pangaia for the first time, I configure my identity "in the Garden": a Name or remain Anonymous and put me in Creation mode.
 
-When the main window opens, the [[User]] is presented with a 'blank slate', a basic window with a black background.
+Otherwise when the main window opens (after I've initialized it), the [[User]] is presented with a 'blank slate', a basic window with a black background and put me in Navigation mode.
 
-A **click** in the blank window presents a desire to create a [[Node]].
+**Creation Mode:**
+
+A **click** in the blank window presents a desire to create a [[Node]].  Make a sphere and prompt for a _label_.
 
 When I **click-hold** on a Node (500ms), I want to edit it (the label name).
 
@@ -14,7 +17,8 @@ A **double-click** on a Node means to travel to that node and put it "front and 
 
 When I **hover** on a Node, display it's Name.
 
-When I **click** on a Node **and** then **drag** the mouse to another Node, create a Link to it.
+When I **click** on a Node **and** then **drag** the mouse to another Node, create a [[Link]] to it.
 
 **Command-click** means to enter the space of a Node, going through it's surface and (re)displaying all the nodes within.
 
+When I [[Link]] to a Node, animate the nodes towards each other until a new equalibrium establishes itself, given the other associations/links they have elsewhere.  The physics involved should be a function of node mass
