@@ -1,4 +1,6 @@
-# **User stories**
+**User stories**:
+***
+
 
 When I start pangaia for the first time, I configure my identity "in the Garden": a Name or remain Anonymous.
 
