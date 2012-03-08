@@ -12,6 +12,8 @@ Donations?  YES please!!!  It will all go to a good cause or double your money b
 
 [[STUB]]:
 
+There a very good network/graph library called networkx from Los Alomos that might prove better than the current graph implementation.
+
 '''Pangaia''' will be organized around 4 main modules.  At the center of these modules is the [[Fractal Graph Data Structure]].  This informs, links, and coordinates all the others.
 
 Around this center are four primary components which form the complete vision for the transformation of the Internet:
