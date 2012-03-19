@@ -1,6 +1,6 @@
 ''This dev-wiki is for us developing the software.  For project visions, philosophy, and scope, check out the comprehensive wiki over at [http://pangaia.sf.net sourceforge].''
 
-Welcome to the PanGaia dev-wiki where we're developing the 3-d internet, '''Web 3d''!  Check out the [[screenshot]]. '''Praise github!'''
+Welcome to the PanGaia dev-wiki where we're developing the 3-d internet, '''Web 3d'''!  Check out the [[screenshot]]. '''Praise github!'''
 
 Pangaia will redirect the top 3 layers of the OSI model to create a ''content-centric internet'' rather that geographically-addressed internet.  It will manage presentation through a 3d visualization model (see the specification link below).
 
@@ -51,4 +51,4 @@ Move this stuff over to other pages:
 
 
 Toward a unified vision for humanity,<br>
-Marcos, Project Lead
+Mar|cos, Project Lead
