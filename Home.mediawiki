@@ -4,51 +4,8 @@ Welcome to the PanGaia dev-wiki where we're developing the 3-d internet, '''Web 
 
 Pangaia will redirect the top 3 layers of the OSI model to create a ''content-centric internet'' rather that geographically-addressed internet.  It will manage presentation through a 3d visualization model (see the specification link below).
 
-Here is a nearly complete (customer-level) [https://docs.google.com/document/d/1wHBKrTX_U0nukOH77vC96e4tMys8DJ-5V-xxxxUlcOE/edit specification] that is akin to Mandelbrot's equation.  Implement the architectural and visualization rules in this 1.5 page document and you can start a pretty complete self-organizing system.
+Here is a nearly complete [https://docs.google.com/document/d/1wHBKrTX_U0nukOH77vC96e4tMys8DJ-5V-xxxxUlcOE/edit specification] that is akin to Mandelbrot's equation.  Implement the architectural and visualization rules in this 1.5 page document and you can start a pretty complete self-organizing system.
 
 For more detail, see [[storyboard]].
 
 Donations?  YES please!!!  It will all go to a good cause or double your money back!  --> Click Sourceforge link.  Thanks!
-
-[[STUB]]:
-
-There a very good network/graph library called networkx from Los Alomos that might prove better than the current graph implementation.
-
-'''Pangaia''' will be organized around 4 main modules.  At the center of these modules is the [[Fractal Graph Data Structure]].  This informs, links, and coordinates all the others.
-
-Around this center are four primary components which form the complete vision for the transformation of the Internet:
-* '''Pedestal''':  [[Open Hardware Platform]]
-* '''Rhizome''':  [[Open Mesh Networking]]
-* '''Rainbow Garden''':  [[Open Content]]
-* '''Birds and Butterflys''':  [[Social Network]]
-
-----
-This software is in ''pre-alpha''.  See [[Tasks]].
-
-Technical item's 1 and one (sub)item from 3 below needed to get to '''''beta''''' release.  This will be offered as a prototype and '''proof-of-concept'''.
-
-* [[Fractal Graph Data Structure]]: Current graph data structure needs simplified with better recursive sophistication.  Need to adapt it to the more general which will allow the generalization of the [[grouping model]] and [[multi-scale voting]].
-* [[Graph Visualization]]:
-** Add Mix-in to [[Node]] and [[Graph class]]es that will put respective objects in a view window.  
-** Add mouse-event awareness to create [[vote-flow]].
-* [[Interfaces]]: Make plug-ins to existing internet sites to pre-populate the graph to quickly create a meaningful network:
-** [[Email Import]]
-** [[USENET]]:  hierarchy and content
-** [[facebook]]
-** [[MusicBrainz]]
-** [[Music Server]]
-** Code repositories (take Python codebase for example and revisualize it with all revision history)
-** [[Wikipedia]], implement new model with it's data corpus, inform mediawiki folks (;^)
-** [[del.icio.us]]:  tags, links to interested pages, people
-** See also [http://www.espians.com/espra-bootstrap.html]
-* [[Python3]] Update code to Python3? Considering also Javascript and HTML5.  '''Update:'''  Mostly done.
-
-Move this stuff over to other pages:
-
-* Need to find best way for taking a dictionary holding the [[fractal graph data structure]] and get it displayed in graphical (OpenGL)] form, preferably visualized and interacted with in real-time so that nodes can be voted up or down using the mouse and the underlying network/graph/dictionary updated.  As such it will represent a '''flow network''' of user activity.  (See [[VPython]], and [[Gython/GUESS]]) 
-**Components of the visualization should be views as a gravity model, where strong weights pull the nodes closer together, negative gravity for disliked nodes, etc.  Otherwise, some fixed, small repulsion to keep different nodes separated (when differently named).  Nodes must stay within their given [[group]]ing.
-* Then, a way to send data into the dictionary/graph from elsewhere _behind_ the user.   Multi-layered, fractal, [[right tools and incentives|sockets]] network model where there are various volunteer server (hosts) for any particular grouping.  Eventually, this will be the beginning of the [[peer-to-peer|p2p]] component as well as part of the social-governance component.
-
-
-Toward a unified vision for humanity,<br>
-Mar|cos, Project Lead
