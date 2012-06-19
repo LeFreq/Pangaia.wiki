@@ -10,6 +10,8 @@ Otherwise when the main window opens (after I've initialized it), the [[User]] i
 
 A **click** in the blank window presents a desire to create a [[Node]].  Make a sphere and prompt for a _label_.
 
+A **click** on a node is a Vote (+1).
+
 When I **click-hold** on a Node (500ms), I want to edit it (the label name).
 
 A **double-click** on a Node means to travel to that node and put it "front and center".  Draw a bezier path from the current view to the node and animate.
@@ -20,4 +22,6 @@ When I **click** on a Node **and** then **drag** the mouse to another Node, crea
 
 **Command-click** means to enter the space of a Node, going through it's surface and (re)displaying all the nodes within.
 
-When I [[Link]] to a Node, animate the nodes towards each other until a new equalibrium establishes itself, given the other associations/links they have elsewhere.  The physics involved should be a function of node mass
+When I [[Link]] to a Node, animate the nodes towards each other until a new equalibrium establishes itself, given the other associations/links they have elsewhere.  The physics involved should be a function of node mass...
+
+When I *shift-vote* something, it is a vote way up/down, move the Node towards the user until it leaves the view, and then integrate it into the present Node.  A vote way-down, moves the Node away from the user until it blacks out into the oblivion/Apieron.
