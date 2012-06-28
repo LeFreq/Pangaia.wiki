@@ -1,8 +1,8 @@
 ''This dev-wiki is for us developing the software.  For project visions, philosophy, and scope, check out the comprehensive wiki over at [http://pangaia.sf.net sourceforge].''
 
-Welcome to the dev-wiki where we're developing the 3-d internet, '''Web 3d'''!  Check out the [[screenshot]]. '''Praise github!'''
+Welcome to the dev-wiki where we're developing Internet II, a unified information architecture that builds "it from bit" to make a 3-d internet, '''Web 3d'''!  Check out the [[screenshot]]. '''Praise github!'''
 
-Internet II will redirect the top 3 layers of the OSI model to create a ''content-centric internet'' rather that geographically-addressed internet.  It will manage presentation through a 3d visualization model (see the specification link below).
+Internet II will invert the top 3 layers of the OSI model to create a ''content-centric internet'' rather that geographically-addressed internet.  It will manage presentation through a 3d visualization model (see the specification link below).
 
 This is a nearly complete [https://docs.google.com/document/d/1wHBKrTX_U0nukOH77vC96e4tMys8DJ-5V-xxxxUlcOE/edit specification] that is akin to Mandelbrot's equation.  Implement the architectural and visualization rules in this 1.5 page document and you can start a pretty complete self-organizing system.  Don't be fooled by the small number of files -- the encode and ride upon a lot of honed effort.
 
