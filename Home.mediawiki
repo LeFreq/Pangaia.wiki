@@ -8,7 +8,7 @@ This is a nearly complete [https://docs.google.com/document/d/1wHBKrTX_U0nukOH77
 
 Don't be fooled by the small number of files in this project -- they encode and ride upon a lot of honed effort.  Much of the magic will happen in vpython and the complex interactions with the users themselves.
 
-The demo is currently showing a 3-d space with random spaced nodes with random radii.  With the voting and linking model in place, you'd see clusters of nodes surrounding points of importance and authority.
+The '''demo''' is currently showing a 3-d space with several randomly spaced nodes of random radii.  With the voting and linking model in place, you'd see clusters of nodes surrounding points of importance and authority.
 
 For detail on what to implement, see [[storyboard]].
 
