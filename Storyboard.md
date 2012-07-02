@@ -6,7 +6,7 @@ When I start pangaia for the first time, I configure my identity "in the Garden"
 
 Otherwise when the main window opens (after I've initialized it), the [[User]] is presented with a window filled with whatever nodes where last in the window, and am put in Navigation mode.
 
-**Creation Mode:**
+**Creator View:**
 
 A **click** in the blank window presents a desire to create a [[Node]].  Make a sphere and prompt for a _label_.
 
@@ -25,3 +25,7 @@ When I **click** on a Node **and** then **drag** the mouse to another Node, crea
 When I [[Link]] to a Node, animate the nodes towards each other until a new equalibrium establishes itself, given the other associations/links they have elsewhere.  The physics involved should be a function of node mass...
 
 When I *shift-vote* something, it is a vote way up/down, move the Node towards the user until it leaves the view, and then integrate it into the present Node.  A vote way-down, moves the Node away from the user until it blacks out into the oblivion/Apieron.
+
+**Navigator View:**
+
+Vote way-up moves the Node towards the user along the z-axis until it fills the screen (or goes out of screen), becoming part of the "Working Set".
