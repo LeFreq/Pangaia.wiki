@@ -8,7 +8,7 @@ Otherwise when the main window opens (after I've initialized it), the [[User]] i
 
 **Creator View:**
 
-Creator View shows the node-layout in a Polar Coordinate view.
+Creator View shows the node-layout in a Polar Coordinate view centered on a "central node" around which all other nodes organize.
 
 A **click** in the blank window presents a desire to create a [[Node]].  Make a sphere and prompt for a _label_.
 
@@ -30,6 +30,6 @@ When I *shift-vote* something, it is a vote way up/down, move the Node towards t
 
 **Navigator View:**
 
-Navigator view shows the Node layout in a Cartesian Coordinate view.
+Navigator view shows the Node layout in a Cartesian Coordinate view (galaxy view), with no external organizing factor except the user's linking preferences.
 
 Vote way-up moves the Node towards the user along the z-axis until it fills the screen (or goes out of screen), becoming part of the "Working Set".
