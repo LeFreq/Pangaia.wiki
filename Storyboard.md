@@ -4,7 +4,7 @@ There are two primary [[Modes]] for the Application:  **Creation** and **Navigat
 
 When I start pangaia for the first time, I configure my identity "in the Garden" (a Name or remain Anonymous), present me with a 'blank slate' (a basic window with a black background) and put me in _Creation_ mode.
 
-Otherwise when the main window opens (after I've initialized it), the [[User]] is presented with a window filled with whatever nodes where last in the window, and am put in Navigation mode.
+If fed a directory (or a graph file in XXX format) on start-up, parse its contents in Creator view letting the user tag and vote, otherwise when the main window opens (after I've initialized it), the [[User]] is presented with a window filled with whatever nodes were last in the window from previous session, and am put in Navigation mode.
 
 **Creator View:**
 
