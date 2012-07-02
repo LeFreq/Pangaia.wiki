@@ -8,6 +8,8 @@ Otherwise when the main window opens (after I've initialized it), the [[User]] i
 
 **Creator View:**
 
+Creator View shows the node-layout in a Polar Coordinate view.
+
 A **click** in the blank window presents a desire to create a [[Node]].  Make a sphere and prompt for a _label_.
 
 A **click** on a node is a Vote (+1).
@@ -27,5 +29,7 @@ When I [[Link]] to a Node, animate the nodes towards each other until a new equa
 When I *shift-vote* something, it is a vote way up/down, move the Node towards the user until it leaves the view, and then integrate it into the present Node.  A vote way-down, moves the Node away from the user until it blacks out into the oblivion/Apieron.
 
 **Navigator View:**
+
+Navigator view shows the Node layout in a Cartesian Coordinate view.
 
 Vote way-up moves the Node towards the user along the z-axis until it fills the screen (or goes out of screen), becoming part of the "Working Set".
