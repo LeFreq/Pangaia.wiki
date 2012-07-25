@@ -10,6 +10,6 @@ See [[coding notes]] for actual thoughts on programming roadmap.  Don't be foole
 
 The '''demo''' is currently showing a 3-d space with several randomly spaced nodes of random radii.  With the voting and linking model in place, you'd see clusters of nodes surrounding points of importance and authority.
 
-For detail on what to implement, see [[storyboard]].
+For detail on what to implement, see [[storyboard]].  If you extend the code, please post back to source.
 
 Donations?  YES please!!!  It will all go to a good cause or double your money back!  --> PayPal to dreamingforward@gmail.com  Thanks!
