@@ -1,6 +1,6 @@
 ''This dev-wiki is for us developing the software.  For project visions, philosophy, and how this project will transform humanity, check out the wiki over at [http://pangaia.sf.net sourceforge].''
 
-Welcome to the dev-wiki where we're developing Internet II, a unified information architecture that builds "it from bit" to make a 3-d internet, '''Web 3d'''!  Check out the [[screenshot]]. '''Praise github!'''
+Welcome to the dev-wiki where we're developing Internet II, a unified information architecture that builds "it from bit" to make a 3-d internet, ''Web 3d''!  '''Praise github!'''
 
 Remember the [http://projects.eff.org/~barlow/Declaration-Final.html Declaration of Cyberspace] of John Perry Barlow?  What ever happened to that sense of possibility and freedom in the wild lands of the Internet??  Why have y'all settled for 'net [http://google.com suburbia] and [http://facebook.com shopping malls]?  Where did all the revolutionaries go to create the [[p2p]] world?  Well, git over here :).
 
