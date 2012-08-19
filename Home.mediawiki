@@ -6,7 +6,7 @@ Remember the [http://projects.eff.org/~barlow/Declaration-Final.html Declaration
 
 This project is for the idealists and internet junkies who want to save the world and still want to build the new future. 
 
-To consider:  the original internet was server and ''geo''-centric due to its origins in [[http://www.nsfnet-legacy.org/about.php academia] and [http://en.wikipedia.org/wiki/ARPANET DARPA] where computers were expensive and "always-on" networking was limited to large institutions.  
+To consider:  the original internet was server and ''geo''-centric due to its origins in [http://www.nsfnet-legacy.org/about.php academia] and [http://en.wikipedia.org/wiki/ARPANET DARPA] where computers were expensive and "always-on" networking was limited to large institutions.  
 
 This centricity created '''DNS''' addressing to anchor content to servers, and we use ''bookmarks and search engines as a crutch'' to bridge the gap between what we're looking for and the server where that content is located.  That crutch has ''balkanized'' the internet.   Facebook and blogs mediate most of our social interactions now, in what used to be such a diverse and serendipitous experience.
 
@@ -31,3 +31,5 @@ The '''demo''' is currently showing a 3-d space with several randomly spaced nod
 For detail on what to implement, see [[storyboard]].  If you extend the code, please post back to source.
 
 Donations?  YES please!!!  It will all go to a good cause or double your money back!  --> PayPal to dreamingforward@gmail.com  Thanks!
+
+MarkJ (aka theProphet)
