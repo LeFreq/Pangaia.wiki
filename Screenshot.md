@@ -1,1 +1,1 @@
-![demo.py screenshot](http://sourceforge.net/apps/mediawiki/pangaia/nfs/project/p/pa/pangaia/e/e1/Pangaia-screen2.png)
+![demo.py screenshot](http://sourceforge.net/apps/mediawiki/pangaia/nfs/project/p/pa/pangaia/9/9d/Nodes.png)
