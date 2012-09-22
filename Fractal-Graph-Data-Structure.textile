@@ -1,4 +1,4 @@
-Everything in the world can be related with a [mathematical] graph.  It is a most flexible data structure, the world-wide-web being one example.  
+It has been argued that everything in the world can be related with a [mathematical] graph.  It is a most flexible data structure, the world-wide-web being one example.  
 
 With _this_ project, each node in the graph can be a graph _itself_, thereby embedding a nested graph structure.  I call this data structure a *Fractal Graph* and I contend that it can represent every complex relationship of the natural world; hence its employment in a social and information networking project.
 
