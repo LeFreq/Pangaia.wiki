@@ -4,15 +4,15 @@ Welcome to the dev-wiki where we're developing Internet II, a unified informatio
 
 Remember the [http://projects.eff.org/~barlow/Declaration-Final.html Declaration of Cyberspace] of John Perry Barlow?  What ever happened to that sense of possibility and freedom in the wild lands of the Internet??  Why have y'all settled for 'net [http://google.com suburbia] and [http://facebook.com shopping malls]?  Where did all the revolutionaries go to create the [[p2p]] world?  Well, git over here :).
 
-This project is for the idealists and internet junkies who want to save the world and still want to build the new future. 
+This project is for the idealists and internet junkies who still want a better world. 
 
 To consider:  the original internet was server and ''geo''-centric due to its origins in [http://www.nsfnet-legacy.org/about.php academia] and [http://en.wikipedia.org/wiki/ARPANET DARPA] where computers were expensive and "always-on" networking was limited to large institutions.  
 
 This centricity created '''DNS''' addressing to anchor content to servers, and we use ''bookmarks and search engines as a crutch'' to bridge the gap between what we're looking for and the server where that content is located.  That crutch has ''balkanized'' the internet.   Facebook and blogs mediate most of our social interactions now, in what used to be such a diverse and serendipitous experience.
 
-The solution obviously is a '''[[peer-to-peer]]''' system where every (personal) machine is an '''equal player'''.   Not only that, but instead of anchoring content to servers you spread it to nodes where it is desired ''and'' can be organized in a larger context and narrative.  The potential of this approach was (partially) proven with Napster, yet the path to compensating content creators (which nowadays is about everyone) was absent, so big corporations and their legal teams won the first round.
+The solution obviously is a '''[[peer-to-peer]]''' system where every (personal) machine is an '''equal player'''.   Not only that, but instead of anchoring content to servers you spread it to nodes where it is desired ''and'' can be organized in a larger context and narrative.  The potential of this (former) approach was proven with Napster, yet the path to compensating content creators (which nowadays is about everyone) was absent, so big corporations and their legal teams won the first round.
 
-Those of us who have been the Internet underground know that the Internet is society's best hope of creating a healthy society.  To us, the [http://richardheinberg.com/bookshelf/the-end-of-growth-book Industrial Economy] has stopped working where literacy and education rates are high.  The hierarchical paradigm of "the individual".  The [http://Occupywallst.org OccupyWallSt] movement is a signal for change but its solutions have not materialized nor are comprehensive enough.  In any case, we're just here to usher in the '''Age of Collaboration'''!
+Those of us who have been the Internet underground know that the Internet is society's best hope of creating a healthy society.  To us, the [http://richardheinberg.com/bookshelf/the-end-of-growth-book Industrial Economy] has stopped working where literacy and education rates are high.  It created the hierarchical paradigm of "the individual" but that's not working anymore.  The [http://Occupywallst.org OccupyWallSt] movement is a signal for change but its solutions have not materialized nor are comprehensive enough.  In any case, we're just here to usher in the '''Age of Collaboration'''!
 
 So this project is codenamed '''Pangaia'''.  It forms a [[p2p|content-centric web]] of information using a [[screenshot|3-dimensional presentation layer]].  '''Forget RDF and the "Semantic Web"'''  -- ''with a 3-d presentation layer, the visual cortex can make all the relationships for you''.  Let the crowd organize content through a [[voting model|sophisticated voting]] and [[grouping model|association model]] to arrange the content as [[gravity model|stars orbit around a galactic center]] where the [[reputation|authority]] is highest.  The ideas have arisen from studies of [[complexity science|complexity]] and all the [http://shashdot.org great] [http://advogato work] [http://everything2.org done] [http://freecode.com/projects/mojonation since] [http://freenetproject.org/ the Internet] became [http://facebook.com social].
 
@@ -20,17 +20,17 @@ It's a unified, comprehensive model that can scale to billions.  Crazily enough,
 
 == What I'm looking for: ==
 
-What I need is a small group of interested talent and/or some [http://sourceforge.net/donate/?user_id=127614 funding].  I think we can code the prototype in less than a month.  The power of [http://vpython.org visual-python] would probably allow us to do it in significantly less, but this is a safe estimate.  I have [http://sfcomplex.org a place in Santa Fe, NM] that I think would work well and would probably give us the space.  This city is fairly well-positioned to launch a revolution -- it has a lot of PhDs (with Los Alamos nearby), a lot of philanthropists who need a place to invest in a new economic system, a lot of artists, and the city is being supportive of new economic models (it's currently funding SF_X).  Plus there's [http://chainbreaker.org bike collectives], [http://nodilus.org urban guerilla garderners] and the like to complement the Transition]].
+What I need is a small group of interested talent and/or some [http://sourceforge.net/donate/?user_id=127614 funding].  I think we can code the prototype in less than a month.  The power of [http://vpython.org visual-python] would probably allow us to do it in significantly less, but this is a safe estimate.  The project just needs some event-programming done and some physics implemented.  
 
 Anyway, all are welcome to contribute and, like wikipedia, receive fair credit for every contribution. 
 
-See [[coding notes]] for actual thoughts on programming roadmap.  Don't be fooled by the small number of files in this project -- they encode and ride upon a lot of honed effort.  Much of the magic will happen in vpython and the complex interactions with the users themselves.
+See [[coding notes]] for actual thoughts on programming roadmap.  Don't be fooled by the small number of files in this project -- they encode and ride upon a lot of honed effort.  Much of the magic will happen in vpython and the emergent interactions with the users themselves.
 
-The '''demo''' is currently showing a 3-d space with several randomly spaced nodes of random radii.  With the voting and linking model in place, you'd see clusters of nodes surrounding points of importance and authority.
+The '''demo''' is currently showing a 3-d space with several randomly spaced nodes of random radii.  With the voting and linking model in place, you'd see clusters of nodes surrounding points of importance and authority creating more organization.  There are several demo ideas if you want to try the graphical concepts out.  In theory it should only take about (log N) steps to organize N items, which means your entire file system for example, could be re-organized into a graphical conceptual net without much work.
 
 For detail on what to implement, see [[storyboard]].  If you extend the code, please post back to source.
 
-Donations?  YES please!!!  It will all go to a good cause or double your money back!  --> PayPal to dreamingforward@gmail.com  Thanks!
+Donations?  YES please!!!  It will all go to a good cause or double your money back!  --> PayPal to dreamingforward@gmail.com  Please contact me if you have questions.  Thanks!
 
 MarkJ
 theProphet
