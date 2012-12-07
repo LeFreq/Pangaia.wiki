@@ -8,7 +8,7 @@ This project is for the idealists and internet junkies who still want a better w
 
 To consider:  the original internet was server and ''geo''-centric due to its origins in [http://www.nsfnet-legacy.org/about.php academia] and [http://en.wikipedia.org/wiki/ARPANET DARPA] where computers were expensive and "always-on" networking was limited to large institutions.  
 
-This centricity created DNS '''domain''' addressing to anchor content to servers, and we use ''bookmarks and search engines as a crutch'' to bridge the gap between what we're looking for and the server where that content is located.  That crutch has ''balkanized'' the internet.   Facebook and blogs mediate most of our social interactions now, in what used to be such a diverse and serendipitous experience.
+This centricity created DNS '''domain addressing''' to anchor content to servers which has a poor correlation to content, and we use ''bookmarks and search engines as a crutch'' to bridge the gap between what we're looking for and the server where that content is located.  That crutch has ''balkanized'' the internet.   Facebook and blogs mediate most of our social interactions now, in what used to be such a diverse and exciting experience.
 
 The solution obviously is a '''[[peer-to-peer]]''' system where every (personal) machine is an '''equal player'''.   Not only that, but instead of anchoring content to servers you spread it to nodes where it is desired ''and'' can be organized in a larger context and narrative.  The potential of this (former) approach was proven with Napster, yet the path to compensating content creators (which nowadays is about everyone) was absent, so big corporations and their legal teams won the first round.
 
