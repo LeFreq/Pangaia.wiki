@@ -28,7 +28,7 @@ When I [[Link]] to a Node, animate the nodes towards each other until a new equa
 
 When I *shift-vote* something, it is a vote way up/down, move the Node towards the user until it leaves the view, and then integrate it into the present Node.  A vote way-down, moves the Node away from the user until it blacks out into the oblivion/Apieron.
 
-**Navigator View:**
+**Navigator View:**  (STUB)
 
 Navigator view shows the Node layout in a Cartesian Coordinate view (galaxy view), with no external organizing factor except the user's linking preferences.
 
