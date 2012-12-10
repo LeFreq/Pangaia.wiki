@@ -3,6 +3,7 @@ The voting model consists of two-dimensions.  These votes count as effort and ac
 [[STUB]]
 
 There is traditional voting and there is linking. 
+
 A. [[Linking]]:
 : The user can provide input (or force) into the system by two extremums:
 # Minimally:  a thumbs up or down; +/-1 which sets the "sensitive initial condition" on the trajectory.
