@@ -1,1 +1,1 @@
-Natural selection is a powerful way to maximize diversity while preserving the greatest exemplars at any given time. 
+Natural selection is a powerful way to maximize diversity while preserving the greatest exemplars at any given time.  A probabilistic model can be used to select what items of the multitudes to be displayed.  (See Gist)
