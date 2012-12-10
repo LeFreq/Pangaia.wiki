@@ -1,4 +1,7 @@
-Github will be the source code repository for this project, while documentation for the project kept at "sourceforge":http://pangaia.sf.net.  For the social network for both, check us out on "ohloh":http://ohloh.net/p/pangaia.
+[[STUB]]  This has not been updated
+
+
+Github will be the source code repository for this project, while philosophy and other documentation for the project kept at "sourceforge":http://pangaia.sf.net.  See us also on "ohloh":http://ohloh.net/p/pangaia.
 
 ==== Technical ====
 
@@ -9,11 +12,8 @@ Github will be the source code repository for this project, while documentation 
 * gmail: address book, subjects threads, senders, 
 * wikipedia: keywords, articles, people
 * facebook:?
+* file system
 These could be brought in, much like facebook does to quickly create a meaningful network.
-
-3. Need to find best way for taking a Python dictionary that is holding a graph data structure and get it displayed graphically (iow, data visualized) preferably in real-time so that nodes can be voted up or down using the mouse and the network/graph/dictionary updated.  (Gython/GUESS?)  As such it will represent a flow network of user activity.
-
-Components of the visualization should be views as a gravity model, where strong weights pull the nodes closer together, negative gravity for disliked nodes, etc.  Otherwise, some fixed, small repulsion to keep different nodes separated (when differently named). 
 
 4. Then, a way to send data into the dictionary/graph from elsewhere _behind_ the user.   Multi-layered, fractal, [[sockets|right tools and incentives]] network model where there are various volunteer server (hosts) for any particular grouping.  Eventually, this will be the beginning of the peer-2-peer component as well as part of the social-governance component.
 
