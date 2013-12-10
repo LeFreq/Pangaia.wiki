@@ -1,46 +1,7 @@
-:''NOTE:  For reasons of [[Wikipedia:Nicene_Creed|Christianity]] and [http://occupywallst.org Occupy], the [[The Great Transition|planetary transition]] is on '''[[evil|>>HOLD<<]]'''.  This project will continue, as best it can, for those who want [[Why this project is needed.|refuge from the dominant paradigm]].  For more detail, see my answers on [http://www.quora.com/Mark-Janssen/answers Quora].''
+This project is a self-organizing system named after AI-legend Marvin Minsky's ''Society of Mind''.  With a few simple rules, put into a crowd-sourced context, it will make beautiful fractal geometries of knowledge.  Think of the entirety of human knowledge put together in a uniform space.  
 
-Welcome to the '''[[(name?)|pangaia project]]''', something more than Web3.0, but [[Web.&infin;]]!  A gift from the [http://en.wikipedia.org/wiki/Arete boundless] assembled by the [[biggest minds]] of the planet and brought forth by this messenger.  Its purpose:  to fulfill the vision of people like [http://bfi.org/about-bucky/buckys-big-ideas/world-game Buckminster Fuller], [[Wikipedia:Martin Luther King, Jr.|Martin Luther King, Jr.]], and all those who want a [[Fulfill the Law|make a  beautiful world]].   This project is meant to accomplish two goals:  form a decentralized social network for community activities and form a reputation network that will replace [http://wikipedia.org wikipedia] and even the current print journalism of academia, creating a unified body of knowledge.   Goodbye Industrialism.  Hello [http://hackerspaces.org hackerspaces] and Creative Economy!   Yes, this aims to fix/replace the borked [http://uspto.gov patent office] for protecting '''intellectual property''' and perfect an '''idea ecosystem'''.  
+As this work is a work by and for mankind, there are many gems waiting within to be claimed and polished.  Gems in the realm of discrete mathematics/graph theory, linguistics, computer science, epistemology, and even cosmology.
 
-As this work is a work by and for mankind, there are many gems waiting within to be claimed and polished.  Gems in the realm of discrete mathematics/graph theory, linguistics, computer science, epistemology, and even metaphysics.
- 
 The first [http://w3c.org Web] was humanity's attempt to understand what it needed when it didn't even know it wanted it.  '''But''', WWW/HTML and [[DNS]] were a red-herrings, false starts, when big institutions and big servers held the content.  Now we need a [[content-centric web]], a new way to organize the intellectual and creative wealth of the world, '''''socially'''''.  The perfect platform for the [http://occupywallst.org burgeoning creative economy].
 
-Okay, you say, we know of [http://advogato.org such] [http://slashdot.org other] [http://digg.org efforts], what will make this one succeed?   Well, all other sites fail because they attempt various ways to combine "most recent" stuff with "most popular" stuff, but these are orthogonal -- ''there is no algorithm to combine them.''  '''You need [[content-centric web|3-dimensions]]!!!'''  Leap-frogging over RDF and [[Web 2.0]], we'll be using the power of the visual cortex to make relationships instead.  Killer!
-
-So, I'm here [[quietly]] developing the [[specifics | world's next great internet platform]], emerging from epistemology and [[complexity science]]:
-
-* Utilizing the power and wisdom of the crowd (given the [[right tools and incentives]]), 
-* using a '''[[marketing | stellar]]''' [[network dynamics |theoretical model]] for organizing the [[fractal graph | elements of knowledge]] (which I claim is [[provably optimal]]), we are
-* creating a distributed '''[[peer-to-peer]] platform''' for unifying the trade of creative value (a [[new economic system |new economic]] [[vision |model]] and [[Capitalism vs Communism|system]]), 
-* to allocate '''decision-making authority''' fairly and efficiently (a [[The Great Transition |new form of self-organizing governance]])
-* in a way that inspires even greater participation (to make a [[Tree of Life|beautiful world]]).  I.e: '''[[Hackerspace Microcosm|Hackerspace economy]]!!!'''
-
-'''What''' will it do?  Pangaia will create a '''content-centric network''' that [[OSI network stack|rides above and independent]] of the [[DNS|geographic Internet]].  Think '''[[Wikipedia:Usenet|Usenet]]''' with a '''[[User-ranking |Ranking system]]''' + '''[[Open Currency Network]]''' to create the ==> The [[Gift Economy]].  This will form a free-market for exchanging non-physical goods to complement the physical-goods market and take us through [[The Great Transition]].  See [[microcosm |the diagram]].
-
-'''How''' will it do it?  By employing a unified [[Physics of Information]] and a [[distributed architecture]] to '''generalize''' and scale up to ''billions'' of nodes, events, and tasks -- like the Internet did for inter-connectivity across the globe, this will do for ''conceptual'' and ''value'' systems across the scope of Mankind's creative and intellectual achievements,  all the while [http://www.worldchanging.com/ keeping it all beautiful].   User-generated content will be open under a [http://creativecommons.org Creative Commons] license while the code will be under the [http://gnu.org GNU GPL] [[Free|F/OSS]] license.  We're all vetted here.
-
-'''When''' will it do it?  That depends on if '''you''' [http://github.org/average/Social-Garden join us] and help make progress on [[pangaia:Community_Portal | pending tasks]]!
-
-An [[executive summary]], [[specification]]s, [[mission]], a [[vision]], a [[screenshot]], a [[microcosm |diagram]], a [[roadmap]], and an attempt at a [[mock-up]].  .....''[[Why is this project needed?]]''
-----
-Your [[Help:Contributing | participation]] is encouraged!  This software is [[Free]] and preserves fair credit for all who participate.  It partners with [http://nodilus.org nodilus] and was partly developed at the [http://sfcomplex.org Santa Fe Complex].  Together, these form three pillars to foster an [http://coalitionofthewilling.org.uk/ open source culture].  Sponsorship by Verlin and Charolett Janssen, [http://sourceforge.net SourceForge], and (of course) the human spirit itself :). ''([[Licensing |Licensing?]])''  
-
-Would you like to donate(!)?  You can make a [http://paypal.com PayPal donation] to the [[User:average|email address]] listed.  
-
-Here's our '''[[Manifesto]]''', project [[STATUS]].  '''For development info and files, go ''[http://bitbucket.org/theMessiah/eden-world-game/ here].'''''
-
-Join us on the pangaia-love discussion list at googlegroups!
-
-This project has received a blessing from the Native Americans and is aligned with the Truths of the Jewish Orthodoxy.  '''[[wikipedia:Contact_(film)|We are]] [[Special:PopularPages|good to go]]'''!<br>
-
-[[User:average|MarkJ.]], Project Lead<br>
-
-== Further [[Special:Statistics|Resources]] ==
-
-*[http://hackespaces.org hackerspaces.org]
-*[http://nodilus.org Nodilus]
-*[http://sfcomplex.org Santa Fe Complex]
-*[http://occupywallst.org OccupyWallSt]
-*[http://P2PFoundation.org Peer to Peer Foundation]
-*[http://docs.google.com/document/d/1T3h31ex-XF8df5fScgHNyIR65d9rnANBhRoHOVsgSFc/edit Eden 2.0]
+Okay, you say, we know of [http://advogato.org such] [http://slashdot.org other] [http://digg.org efforts], what will make this one succeed?   Well, all other sites fail because they attempt various ways to combine "most recent" stuff with "most popular" stuff, but these are orthogonal -- ''there is no algorithm to combine them.''  '''You need [[screenshot|3-dimensions]]!!!'''  Leap-frogging over RDF and [[Web 2.0]], we'll be using the power of the visual cortex to make relationships instead.  Killer!
