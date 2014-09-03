@@ -1,1 +1,1 @@
-![tryit](http://sourceforge.net/p/pangaia/mediawiki/Main_Page/attachment/Nodes.png))
+![tryit](http://sourceforge.net/p/pangaia/mediawiki/Main_Page/attachment/Nodes.png)
