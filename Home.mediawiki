@@ -1,4 +1,4 @@
-This project is a self-organizing system.  With a few simple rules, put into a crowd-sourced context, it will make beautiful fractal geometries of knowledge.  Think of the entirety of human knowledge put together in a uniform space.  No interfaces to learn, not a 100 different signups, just the one.
+This project is a self-organizing system.  With a few simple rules, put into a crowd-sourced context, it will make beautiful fractal geometries of knowledge.  Think of the entirety of human knowledge put together in a uniform space.  No interfaces to learn, not a 100 different signups, just one login into the whole dataverse.
 
 As this work is a work by and for mankind, there are many gems waiting within to be claimed and polished.  Gems in the realm of discrete mathematics/graph theory, linguistics, computer science, epistemology, and even cosmology.
 
