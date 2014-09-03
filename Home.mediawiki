@@ -6,4 +6,4 @@ The first [http://w3c.org Web] was humanity's attempt to understand what it need
 
 Okay, you say, we know of [http://advogato.org such] [http://slashdot.org other] [http://digg.org efforts], what will make this one succeed?   Well, all other sites fail because they attempt various ways to combine "most recent" stuff with "most popular" stuff, but these are orthogonal -- ''there is no algorithm to combine them.''  '''You need [[screenshot|3-dimensions]]!!!'''  Leap-frogging over RDF and [[Web 2.0]], we'll be using the power of the visual cortex to make relationships instead.  Killer!
 
-!(http://sourceforge.net/p/pangaia/mediawiki/Main_Page/attachment/Nodes.png)
+Click the [[screenshot]]!
