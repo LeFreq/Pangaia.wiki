@@ -1,6 +1,8 @@
-This project is a self-organizing system.  With a few simple rules, put into a crowd-sourced context, it will make beautiful fractal geometries of knowledge.  Think of the entirety of human knowledge put together in a uniform space.  
+This project is a self-organizing system.  With a few simple rules, put into a crowd-sourced context, it will make beautiful fractal geometries of knowledge.  Think of the entirety of human knowledge put together in a uniform space.  No interfaces to learn, not a 100 different signups, just the one.
 
 As this work is a work by and for mankind, there are many gems waiting within to be claimed and polished.  Gems in the realm of discrete mathematics/graph theory, linguistics, computer science, epistemology, and even cosmology.
+
+Dems, we've got code so hot, it's got it's own soundtrack.   
 
 The first [http://w3c.org Web] was humanity's attempt to understand what it needed when it didn't even know it wanted it.  '''But''', WWW/HTML and [[DNS]] were a red-herrings, false starts, when big institutions and big servers held the content.  Now we need a [[content-centric web]], a new way to organize the intellectual and creative wealth of the world, '''''socially'''''.  The perfect platform for the [http://occupywallst.org burgeoning creative economy].
 
