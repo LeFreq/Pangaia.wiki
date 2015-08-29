@@ -100,5 +100,3 @@ If you make it to the end of this long road, you'll have found that the enemies 
 == Attributions ==
 
 Special thanks to the denizens of RefactorMercilessly, [[wiki:TimPeters|TimPeters]] for imbibing Python with some powerful Zen via [[wiki:DocTests|DocTest]]s, [[wikipedia:Bjarne Stroustrup|Bjarne Stroustrup]] for providing me with the concept of encapsulation, [[wikipedia:Niklaus Wirth|Niklaus Wirth]] for the concept of modular programming, and many other old-school programmers who lit the Way.  And, of course the Tao te Ching, "Way of Love".  WikiWords and eXtreme Programming are documented at the wikiwikiweb:  <http://c2.com/cgi/wiki>.
-
-[[Category:Programming]]
