@@ -1,4 +1,4 @@
-OOP has gotten very confused.  Besides reaching a plateau of classes which it hasn't seemed to get itself beyond, it has never reached it's noble goals of re-useable code.
+OOP has gotten very confused.  Besides reaching a plateau of classes which it hasn't seemed to get itself beyond, it has never reached it`s noble goals of re-useable code.
 
 This page is to help sort out the confusion that you undoubtedly have, because the whole field is confused.
 
