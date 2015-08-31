@@ -4,7 +4,7 @@ see also [http://wiki.hackerspaces.org/Hacking_with_the_Tao]
 
 == Audience ==
 
-Programmers and coding generally fall into one of four of these rough categories:
+Programmers and coding generally fall into one of these four rough categories:
 
 # participating in the programmer ecosystem ([[Free]] code, [http://c2.com/cgi/wiki?ObjectOrientedProgramming ObjectOrientedProgramming]),
 # performance-based, scientific computing,
@@ -13,7 +13,7 @@ Programmers and coding generally fall into one of four of these rough categories
 
 This guide is mainly for those in camp #1.  For those who have made Operating Systems, you are already well on the Path, and can peruse the Guide for hidden nuggets.  The rest of you, in order of precedence, will have to wait until you gravitate to the top camp and figure out that that's where you wanted to be anyway.  If you're coming from shell programming or Javascript, this guide is for programmers, not '''''bro'''''grammers, get back on the [[OneTruePath]].  That link is also good if you're a neophyte.
 
-The purpose of this guide is to be so ''abstract'' as to force you, the computer programmer, to think of programming language design itself as a part of the '''programmer's challenge''' -- that the programming language is only part of the [[wiki:LanguageIsAnOS|equation]] and the programmer is a type of ''steward''.  The reason: because the data and their relationships are growing faster than any programmer`s code.  There are '''''exa'''''bytes of data [[wiki:AllDataRelatesToOtherData|out there]] now, mostly feral.  As such, this is for those who want to go all the way and forge it into something.  For this, OOP and this guide was made.
+The purpose of this guide is to be so ''abstract'' as to force you, the computer programmer, to think of programming language design itself as a part of the '''programmer's challenge''' -- that the programming language is only part of the [[wiki:LanguageIsAnOS|equation]] and the programmer is a type of ''steward''.  The reason: because the data and their relationships are growing faster than any programmer`s code.  There are '''''exa'''''bytes of data [[AllDataRelatesToOtherData|out there]] now, mostly feral.  As such, this is for those who want to go all the way and forge it into something.  For this, OOP and this guide was made.
 
 == Foundations ==
 
