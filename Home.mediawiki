@@ -6,7 +6,7 @@ see also [http://wiki.hackerspaces.org/Hacking_with_the_Tao]
 
 Programmers and coding generally fall into one of four of these rough categories:
 
-# participating in the programmer ecosystem ([[Free]] code, [[wiki:ObjectOrientedProgramming|ObjectOrientedProgramming]]),
+# participating in the programmer ecosystem ([[Free]] code, [http://c2.com/cgi/wiki?ObjectOrientedProgramming]),
 # performance-based, scientific computing,
 # databases and persistence for business use, and for 
 # fun and learning (toy problems and such)
