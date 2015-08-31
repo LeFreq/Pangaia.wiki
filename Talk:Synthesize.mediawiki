@@ -1,4 +1,4 @@
-This is another ally on the way of [[How to Code]] and has two parts [[SeparabilityOfDomains]] and [[ZeroSuperfluousNames]].
+This is another ally on the way of [[Home|How to Code]] and has two parts [[SeparabilityOfDomains]] and [[ZeroSuperfluousNames]].
 
 Unless you're well-along your path already, this one is probably the toughest one crack, but once you do it your code will become technical masterpieces.  This rule is the "abstract upwards and winnow the chaff rule", and is opposite of the [[Talk:Divide|first crucible]].  By walking this path, you're separating and chiseling out domains.  At the end of the path, you have re-usable, tight code with little to no redundancy (i.e. [[ZeroSuperfluousNames]]).
 
