@@ -15,4 +15,3 @@ Keeping your variable name as *small* and as *meaningful* as possible (another t
 When you have a meaningful unit of data, put it in a struct or other linguistic force to group data and give it a NAME. When you have this AND methods or operators to go with it, you have an object. Make it a class.
 
 Without a meaningful category or uniting force for some data, a grouping will only confuse everyone else and prematurely constrain your data. 
-[[Category:Programming]]
