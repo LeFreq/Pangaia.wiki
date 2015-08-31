@@ -1,0 +1,1 @@
+A companion rule to [[ClotheYourData]], that says don't put your data in a (new) struct or class if you don't have a ''meaningful'' categorization for it.
