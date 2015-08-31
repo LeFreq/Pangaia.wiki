@@ -1,11 +1,11 @@
-This page is about re-orienting the Object-Oriented Paradigm.  About fulfilling it`s vision of re-useable code which after 20+ years hasn't happened.  This -- in the Internet Age, with the exabytes of wealth in public data -- is an unacceptable waste.
+This project is about re-orienting the Object-Oriented Paradigm.  About fulfilling it`s vision of re-usable code which after 20+ years hasn't happened.  This -- in the Internet Age, with the exabytes of wealth in public data -- is an unacceptable waste.
 
 First to analyze what went wrong.
 
 * A thousand programs with their own personal folksonomies of data organization created a thousand mini domain-specific languages that always felt like wearing someone else`s underwear.
-* No language was really willing or ready to provide the tools in which a DataEcosystem could evolve.  Most languages were still focussed on the individual programmer.
+* No language was really willing or ready to provide the tools in which a DataEcosystem could evolve.  Most languages were still focused on the individual programmer.
 * Some languages attempted to be so pure to the OOP paradigm (making everything an object), that they couldn't function practically any more.
-* The understanding and the art simply hadn't been perfected.  Many were focussing the theory on simulating actual or geometrical objects, which in practice was nearly never done and misguided the thought processes.
+* The understanding and the art simply hadn't been perfected.  Many were focusing the theory on simulating actual or geometrical objects, which in practice was nearly never done and misguided the thought processes.
 
 Secondly, to offer solutions to fix it.
 
