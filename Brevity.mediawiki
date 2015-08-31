@@ -6,4 +6,4 @@ You're code should be your documentation.  If it's not, you probably haven't lis
 
 Learn how to be precise -- maximum amount of knowledge in the fewest words possible.
 
-Oh, and if you're using more than 5 function parameters -- you're doing it wrong.  Redesign your architecture.
+Oh, and if you're pushing more than 4 parameters into your functions -- you're doing it wrong, unless you're writing a compiler, then no more than 5.  Redesign your architecture.
