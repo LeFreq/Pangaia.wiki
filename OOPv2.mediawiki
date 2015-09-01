@@ -2,19 +2,19 @@ This project is about re-orienting the Object-Oriented Paradigm.  About fulfilli
 
 First to analyze what went wrong.
 
-* A thousand programs with their own personal folksonomies of data organization created a thousand mini domain-specific languages that always felt like wearing someone else`s underwear.
+* A thousand programs with their own personal folksonomies of data organization created a thousand mini domain-specific languages (their API) that always felt like wearing someone else`s underwear.
 * No language was really willing or ready to provide the tools in which a DataEcosystem could evolve.  Most languages were still focused on the individual programmer.
-* Some languages attempted to be so pure to the OOP paradigm (making everything an object), that they couldn't function practically any more.
-* The understanding and the art simply hadn't been perfected.  Many were focusing the theory on simulating actual or geometrical objects, which in practice was nearly never done and misguided the thought processes.
+* Some languages attempted to be so pure to the OOP paradigm (making everything an object), that they couldn't entice the practical programmer anymore.
+* The understanding and the art simply hadn't been perfected.  Many were focusing the theory on simulating actual or geometrical objects in an attempt to make it maximally generalizable, which in practice was never done and misguided the thought processes.  Consider "never" a practical, not absolute, word.
 
 Secondly, to offer solutions to fix it.
 
-* A programming environment which allows interaction with and testing of user-created, [[TightCoupling|pre-documented]], and network-sourced data objects,
+* A programming environment which allows interaction with, and testing of, user-created, [[TightCoupling|pre-documented]], and network-sourced data objects,
 * A programming language which recognizes the need and function for many, simple, loosely-coupled, [[SeparabilityOfDomains|modular]] objects that can be built up into complex compound objects using object ''composition'', just as the Unix shell did for simple file system commands,
 * An education outreach to teach programmers about how much data is sitting underutilized from science, [http://sunlightlabs.org government], and elsewhere which is not generating the value that it could to make a better world.
 
-For the second issue, some work has been done.  
+For the second issue in the last paragraph, some work has been done.  
 
-Most objects need to communicate to the programmer environment, to build greater data structures, not the outside world, so make inter-object communication built-in, so programmers aren't doing it wrong and/or arbitrarily.  Answer:  Create a uniform syntax for all objects, using operators >>InTake, <<PopOut. ?QueryName, %copy.  The operators are reversed from C++, because the interpreter ecosystem necessitates a different relationship than a compiled environment.  For example, one can look at the interpreter environment as a giant Object that you're operating inside.  Then the operator >>, absent a left-hand side (lhs) could be decoded as a request from the interpreter environment itself to instantiate the object and send it on it's way:  "Ecosystem$ >>Network".
+Most objects need to communicate to the programmer environment, to build greater data structures, not to the outside world, so make inter-object communication built-in, so programmers aren't spinning their own solutions -- doing it wrong and/or arbitrarily.  Answer:  Create a uniform syntax for all objects, using operators >>InTake, <<PopOut. ?QueryName, %copy.  For example, one can look at the interpreter environment as a giant Object that you're operating inside.  Then the operator >>, absent a left-hand side (lhs) could be decoded as a request from the interpreter environment itself to instantiate the object and send it on it's way:  "EcosystemShell$ >>ThisDBTemplate".
 
 For more, see [[wiki:ObjectOrientedRefactored|ObjectOrientedRefactored]].
