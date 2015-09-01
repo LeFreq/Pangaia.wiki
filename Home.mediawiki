@@ -17,7 +17,7 @@ The purpose of this guide is to be so ''abstract'' as to force you, the computer
 
 == Foundations ==
 
-Like many paths to the pure mind, you'll find many counterfeits who claim to be a master.  Some of them speak as if they have the Way, but when the glamour fades, you'll be left with merely trinkets.  There are very few real masters.  You don't have to follow me either, and should test my words with your own experience.  Just bring this little scribble with you along the way, and then you'll see for yourself...
+Like many paths, you'll find many counterfeits who claim to be a master.  Some of them speak as if they have the Way, but when the glamour fades, you'll be left with merely trinkets.  There are very few real masters.  You don't have to follow me either, and should test my words with your own experience.  Just bring this little scribble with you along the way, and then you'll see for yourself...
 
 The way to mastery is a long, windy path.  The computer can hone your critical-thinking skills like no teacher can, as it allows no sloppiness and gives no favor. If you're content being a mediocre programmer, go learn Javascript or get your certification from Microsoft, display it on your resume for everyone, and be done with it.  Most people succumb to sucking it for the anti-Christ, generating gigabyte silos of data that no one else can use, or they content themselves with an academic understanding and spend their life writing [http://wiki.hackerspaces.org/How_to_be_an_Academic theoretical papers] and have never really done to work to be a true programmer.  Those are hardly noble enough targets worthy of the most powerful resource of knowledge-sharing and data processing that we have today.  If towering monoliths of data are good enough for you, you can click your browser`s "back" button now.
 
@@ -25,7 +25,7 @@ Otherwise, plan on growing your neck-beard (or [[female equivalent]]) and let's 
 
 === Enemies ===
 
-You shouldn't go into battle without knowing your opponents.  On the way to becoming a master of the machine, you'll see there are only two real adversaries, but they are always alongside you, often coming from unexpected corners.  Like Death, they are invisible and ready to consume you.
+You shouldn't go into battle without knowing your opponents.  On the way to becoming a master of the machine, you'll see there are only two real adversaries, but they are always alongside you.  Like Death, they are often invisible and ready to consume you.
 
 '''ADVERSARY #1:  RushingToTheFinish'''.  You'll be inclined to get a program to work as soon as possible.  Everybody likes to see immediate results, but down the road, this short-term savings won't be extendible--if it's even comprehensible.  Most code should get re-used or appreciated, otherwise why write it?  We're in the Internet Age here.  I'll appreciate your slim code for your ultra-elite application later -- ''after'' you re-write it <u>modularly</u> so I can use it for my applications.  Meditate on [[Kolmogorov Quotient|this]] instead, grasshopper.  Hidden blow:  Prematurely optimizing your code.
 
