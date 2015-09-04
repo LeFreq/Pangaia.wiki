@@ -2,7 +2,7 @@ Here's a dumb, but illustrative example.  You have a function factorial_1() that
 
 ZeroSuperfluousNames means to put that mostly duplicate code into a single function:  factorial(n).
 
-But there's another interpretation of this directive:  proper use of symbols vs. names.  Visually, in your code a symbol is distinct, so your language should maximize this feature so that identifiers are completely distinguishable from your operators.  Make common and meta operations into succinct symbols, like I/O operators, clone-object, and query-state.
+But there's another interpretation of this directive:  proper use of symbols (@#!&|}) vs. names.  Visually, in your code a symbol is distinct, so your language should maximize this feature so that identifiers are completely distinguishable from your operators.  Make common and meta operations into succinct symbols, like I/O operators, clone-object, and query-state.
 
 Math does this perfectly -- there's no confusion to what is a number and what is a symbol, even though they are both drawn in the same color on the page.  Your mind lexes this "code" better and easier by the definition and utilization of these symbols.
 
