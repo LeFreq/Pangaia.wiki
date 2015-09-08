@@ -1,1 +1,3 @@
 A companion rule to [[ClotheYourData]], that says don't put your data in a (new) struct or class if you don't have a ''meaningful'' categorization for it.
+
+When your architecture or data model hasn't stabilized, don't put too many clothes on it.  Let your names get more refined as your model gets more refined.
