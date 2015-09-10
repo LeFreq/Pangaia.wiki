@@ -1,4 +1,4 @@
-How to Code, v.20150811<br>
+Zen of Programming, v.20150811<br>
 @Xer0Dynamite<br>
 see also [http://wiki.hackerspaces.org/Hacking_with_the_Tao]
 
