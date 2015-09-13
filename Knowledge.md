@@ -1,0 +1,1 @@
+It's an old question.  What is truth?  If you haven't been defeated by one of the [[How to be an Academic|two enemies]], you're still asking it.
