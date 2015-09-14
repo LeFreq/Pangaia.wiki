@@ -2,7 +2,7 @@ A standard academic library has hundreds of thousands of books.  These books are
 
 The Internet, of course, links concepts to each other via hypertext -- the main power of the world-wide web.  The current Internet, however, is a menagerie of very personalized subjects or disconnected silos of structured, monolithic data, generally requiring registration and learning that particular website`s interface into it`s data.
 
-This isn't so bad that people get fatigued with a 100 different websites and learning 100 different interfaces, so this project creates a [[Unified Data Model]] which is capable of linking any kind of data to any other kind at any level of scale AND not break from the scaling problem that inevitably results from handling exabytes of data.
+This isn't so bad, but people get fatigued with a 100 different websites and learning 100 different interfaces, so the participation is perhaps 10x less and the value of the database is 10x less than what it could be.  This project creates a [[Unified Data Model]] which is capable of linking any kind of data to any other kind at any level of scale AND not break from the scaling problem that inevitably results from handling exabytes of data.
 
 Besides the difficulty of navigating all this data, this project adds a [[user-ranking]] system to democratize adding and organizing all this data.  That is, it scales the participation problem so that millions can take part in it, much like wikipedia did. 
 
