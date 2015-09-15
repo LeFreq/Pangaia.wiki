@@ -1,0 +1,3 @@
+Despite the abstraction of a [[wiki:TuringMachine|TuringMachine]], you don't have an infinitely long tape.  Further, when the Operating System has to swap memory because of other applications, it takes time to do so.  The companion rule to this is [[MinimizeWork]].
+
+Part of achieving ''elegance'' is to meet function with form.  If your using a lot of memory, it's like installing two doorknobs.
