@@ -1,19 +1,19 @@
-**Education Reform:  The Way Forward** (v2.05)							DRAFT
-Mark Janssen, PhD, HD
+**Education Reform:  The Way Forward**							DRAFT
+Mark Janssen, PhD, HD, rev.20150914
 
 This document is aimed at the teacher and the school administrator who wants to improve her/his acumen in the quest of developing an educated society. 
 
 The standard k-12 educational track puts excess pressure on conformance (the “factory model”) and not enough attention on developing the individual.  This is a failure of pedagogy, not of funding.  As civilization benefits from an educated society, so do educators benefit from well-rounded, independent individuals.  If, on the other hand, you find your//self// at a personal crisis and at a loss on how to develop further, then find the document [[On Being an Academic]]].   
 
 The  issue of making education is broken down to four issues:
-**Curriculum:**  best subjects, teaching materials.
-**Environment:**  class environment, establishment of order, setting.
-**Assessment:**  grading, progression with age.
-**Scheduling:**  course of education, best schedule of daily activities.
+* **Curriculum:**  best subjects, teaching materials.
+* **Environment:**  class environment, establishment of order, setting.
+* **Assessment:**  grading, progression with age.
+* **Scheduling:**  course of education, best schedule of daily activities.
 
 == I. Curriculum ==
 
-Debate them all you want, then return to these core subjects:  reading, writing, arithmetic, and geometry.  These four subjects exercise the two major cognitive axiis:  analytical<->creative and logical<->spatial, respectively.  They should have a strong foundation in these basic skills which will allow them to develop themselves.  Without these, you don’t have a sound, capable individual.  Creative writing can be encouraged and use of calculator.
+Debate them all you want, then return to these core subjects:  **reading, writing, arithmetic, and geometry**.  These four subjects exercise the two major cognitive axiis:  analytical<->creative and logical<->spatial, respectively.  They should have a strong foundation in these basic skills which will allow them to develop themselves.  Without these, you don’t have a sound, capable individual.  Creative writing can be encouraged and use of calculator.
 
 The only thing to add here is drawing and rhythm, supporting the teaching of colors and tone, respectively.   These should be included in special terms to occur mid-year (see section on Scheduling).
 
@@ -27,7 +27,7 @@ Geometry:  lines, vertices, shapes, using nodes and lines to express relationshi
 
 These establish the baseline for independent learning.  After this the focus should be self-directed study with continual checking in and interaction, curating a library for exposure to many ideas and feed the imagination and understanding, open spaces/laboratories with the tools allowing free-form exploration as well as greater specialization.
 
-II. Environment
+== II. Environment ==
 
 School environment should have:  partitions for attention focus, ergonomics to foster inner calm, and the best materials for the teaching tasks.  Importantly, in our current state of society, it should also have aesthetic distraction when student attention exceeds teacher’s pace or otherwise occupied by extra-classroom events unnoticed or unaddressed beforehand by the teacher.
 
@@ -39,13 +39,13 @@ Aesthetic Distraction:  windows to trees outside, natural, non-occupied environs
 That should be exhaustive, though the details have to be mastered, because the first three are in tension with each other (too many materials out and you don’t isolate attention focus), which is why you have the fourth.
 
 
-III. Assessment
+== III. Assessment ==
 
 There are two main categories of assessment:  pre-performance and post-performance.  Everyone in the West is familiar with post-performance:  assessing the student after a test, but pre-performance assessment is equally important and allows the best observation of a student’s mental environment in ways that standardized testing can never achieve as such testing is always limited in scope.
 
 Pre-performance testing takes a form like this:  “A fork appears in the road, of which you can only choose one [….various developed narratives or choices placed in front of the student], which do you choose?”
 
-You must learn to read the non-verbal signals that communicate a tremendous amount of knowledge.  In so doing, you can let these choices guide your goals for the student.
+You must learn to read the non-verbal signals that can communicate a tremendous amount of knowledge to you as one who is developing another human being.  In so doing, you can let these choices guide your goals for the student.
 
 The idea here is not to rank students, but to evaluate based on pre-established, well-developed criteria, independent of a particular teacher.  Students having trouble performing need to be addressed before trouble amplifies towards end of term.  
 
@@ -57,7 +57,7 @@ Beyond the conventional assessment techniques of grading, there is another techn
 
 This can be especially important, for later-stage development (past core), where the goal is to develop the individual in a way that has nothing to do with grading them in relation to anyone else.  This also offers an opportunity for teachers to learn by the allowance of student creativity.  This gives the opportunity to assess the student when faced with ambiguous choices -- in one glance offering high-information about the student`s mental environment.
 
-IV. Schedule
+== IV. Schedule ==
 
 At it`s most basic, this category would include the full lifecycle of infant to adult learning.  In practice, with the traditional organization of society (parents and employment on either end), this should be restricted starting from post-language acquisition and ending at independence from parents:  about 3 to 16-18 years old.  I’ve kept the traditional designators of kindergarten, first grade, second grade, etc. for the sake of the reader.  I would partition sections into kindergarten, core learning (I-VI), and trades (VII-XII).
 
@@ -88,6 +88,8 @@ In closing, these materials and instructions were built under such various auspi
 
 
 DRAFT
+
+Prior revision:
 
 Separate education into three phases:
 
