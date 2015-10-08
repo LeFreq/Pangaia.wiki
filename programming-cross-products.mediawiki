@@ -4,9 +4,9 @@ In the following enumeration, ordering of the cross-product is irrelevant:
 '''Synthesize X Optimize:''' Language choice for solving the task.<br>
 '''Synthesize X Divide:'''  Conceptual breakdowns of your program.<br>
 '''Conquer X Synthesize:''' Perfect naming of your modules, functions/objects, variables.<br>
-'''Optimize X Optimize:'''  Working on the ''right'' problem.
-'''Optimize X Divide:''' <br>
-'''Optimize X Conquer:'''  Profiling your code and rewriting it. <br>
+'''Optimize X Optimize:'''  Working on the ''right'' problem down to the machine.<br>
+'''Optimize X Divide:''' Profiling your code.<br>
+'''Optimize X Conquer:'''  Rewriting and honing honing your code per profiling results. <br>
 '''Divide X Conquer:'''  The standard Computer Science technique of breaking the problems down into smaller pieces to code at the level you understand the problem.<br>
 '''Divide X Divide:'''  Code architecture.<br>
 '''Conquer X Conquer:''' Choosing the right programming language constructs (if/then, for/break, objects/functions).<br>
