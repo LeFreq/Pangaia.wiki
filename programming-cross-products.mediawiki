@@ -1,12 +1,14 @@
 In the following enumeration, ordering of the cross-product is irrelevant:
 
-'''Divide X Divide:'''  Modularity and code architecture decisions, variable naming.<br>
-'''Divide X Conquer:'''  The standard Computer Science techniques -- break the problems down into smaller pieces and code at the level you understand the problem.<br>
-'''Divide X Synthesize:'''  Conceptual breakdowns, module and object naming.<br>
-'''Divide X Optimize:'''<br>
-'''Conquer X Conquer:''' programming language choice<br>
-'''Conquer X Synthesize:''' Naming your code blocks and modules well<br>
-'''Conquer X Optimize:'''<br>
-'''Synthesize X Synthesize:'''  OOP optimiziation that created this document<br>
-'''Synthesize X Optimize:'''<br>
-'''Optimize X Optimize:'''  working on the right problem, thinking about it correctly so your coding path is optimal.
+'''Synthesize X Synthesize:'''  Programming ideals; OOP optimiziation that created this document.  <br>
+'''Synthesize X Optimize:''' Language choice for solving the task.<br>
+'''Synthesize X Divide:'''  Conceptual breakdowns of your program.<br>
+'''Conquer X Synthesize:''' Perfect naming of your modules, functions/objects, variables.<br>
+'''Optimize X Optimize:'''  Working on the ''right'' problem.
+'''Optimize X Divide:'''<br>
+'''Optimize X Conquer:'''    <br>
+'''Divide X Conquer:'''  The standard Computer Science technique of breaking the problems down into smaller pieces to code at the level you understand the problem.<br>
+'''Divide X Divide:'''  Code architecture.<br>
+'''Conquer X Conquer:''' Choosing the right programming language constructs (if/then, for/break, objects/functions).<br>
+
+
