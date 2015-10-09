@@ -19,7 +19,7 @@ The purpose of this guide is to be so ''abstract'' as to force you, the computer
 
 == Foundations ==
 
-Like many paths, you'll find many counterfeits who claim to be a [[master of the machine|master]].  Some of them speak as if they have the Way, but when the glamour fades, you'll be left with merely trinkets.  But if you want to jump to hotshot items, read the C FAQ, and the C++ FAQ available on the Internet.  In any event, there are few real masters.  You don't have to follow me either, and should test my words with your own experience.  Just bring this little scribble with you along the way, and then you'll see for yourself...
+Like many paths, you'll find many counterfeits who claim to be a [[master of the machine|master]].  Some of them speak as if they have [[dissolving barriers|the Way]], but when the glamour fades, you'll be left with merely trinkets.  But if you want to jump to hotshot items, read the C FAQ, and the C++ FAQ available on the Internet.  In any event, there are few real masters.  You don't have to follow me either, and should test my words with your own experience.  Just bring this little scribble with you along the way, and then you'll see for yourself...
 
 The way to mastery is a long, windy path.  The computer can hone your critical-thinking skills like no teacher can, as it allows no sloppiness and gives no favor. If you're content being a mediocre programmer, go learn Javasxipt or get your certification from Microsoft, display it on your resume, and be done with it.  Most people succumb to sucking it for the anti-Christ, generating gigabyte silos of data that no one else can use, or they content themselves with an academic understanding and spend their life writing [[On Being an Academic|theoretical papers]] and have never done to work to be a real programmer.  Those are hardly noble enough efforts worthy of the most powerful resource of knowledge-sharing and data processing that we have today.  If towering monoliths of data are good enough for you, you can click your browser`s "back" button now.
 
@@ -33,7 +33,7 @@ You shouldn't go into battle without knowing your opponents.  On the way to mast
 
 The best counter-weapon for this battle is [[wiki:TestDrivenDevelopment|TestDrivenDevelopment]]. 
 
-'''ADVERSARY #2:  Cruftiness'''.  You wrote some code awhile back.  You're not sure how it works anymore, so you don't want to change it, right?  You pussy-foot around it as if treading on the ice atop a lake that's going to crack at any moment.  That's called cruft.  I'm assuming brevity is a shared value in this guide.  You're a programmer, not a shill working for LOC, right?  So, bite the bullet. --[[Dissolving barriers|Guided meditation]]--.  Hidden gotcha here?  Believing in all your working code.  Nothing spells "cruft" like True Believers.
+'''ADVERSARY #2:  Cruftiness'''.  You wrote some code awhile back.  You're not sure how it works anymore, so you don't want to change it, right?  You pussy-foot around it as if treading on the ice atop a lake that's going to crack at any moment.  That's called cruft.  I'm assuming brevity is a shared value in this guide.  You're a programmer, not a shill working for LOC, right?  So, bite the bullet. [[Dissolving barriers|Guided meditation here]].  Hidden gotcha here?  Believing in all your working code.  Nothing spells "cruft" like True Believers.
 
 The best weapon for this battle is [[wiki:RefactorMercilessly|RefactorMercilessly]] which you can draw out of your bag of ExtremeProgramming.  
 
