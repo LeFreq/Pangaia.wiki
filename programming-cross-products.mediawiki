@@ -1,3 +1,5 @@
+The four tools, give you everything you need on the way to mastery -- from the choosing or designing a programming language to optimizing the individual instructions at each tick of the machine clock.  
+
 In the following enumeration, ordering of the cross-product is irrelevant:
 
 '''Synthesize X Synthesize:'''  Programming ideals; OOP optimiziation that created this document.  <br>
