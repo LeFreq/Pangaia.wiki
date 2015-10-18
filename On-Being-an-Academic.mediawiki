@@ -12,7 +12,7 @@ Such a far and high ideal is certain to have pitfalls, and they can be seen in t
 
 Among the challenges of being a successful academic, they can all be completely boiled down to these two:
 
-'''Enemy #1:  Sloppiness.'''  This could mean sloppiness of grammar or of scholarship itself.  The purpose of writing a paper, for example, should be to educate fellow scholars about the world or what you've found in ''the Apeiron'':  I shouldn’t have to know your whole field (or your whole personality) to understand what you're contributing.  Hidden blow:  [[Field Entropy]].<br>  
+'''Enemy #1:  Sloppiness.'''  This could mean sloppiness of grammar or of scholarship itself.  The purpose of writing a paper, for example, should be to educate fellow scholars about the world or what you've found in the world:  I shouldn’t have to know your whole field (or your whole personality) to understand what you're contributing.  Hidden blow:  [[Field Entropy]].<br>  
 
 Academia's solution to this adversary is '''peer-review'''.  It works okay, but it can't work well enough, because it’s run by publishers, not academics.
 
