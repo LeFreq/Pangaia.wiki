@@ -7,7 +7,7 @@ This isn't so bad, but people get fatigued with a 100 different websites and lea
 Besides the difficulty of navigating all this data, this project adds a [[user-ranking]] system to democratize adding and organizing all this data.  That is, it scales the participation problem so that millions can take part in it, much like wikipedia did. 
 
 What this project also adds compared to wikipedia is [[per-revision voting]] to encourage and retain reputable users, [[On Being an Academic|like PhDs]].  
-****
+----
 What really is the purpose of getting computers to do your bidding?  Sure there are millions of things you can get it to do, but what is the greatest thing for you to get it to do?  The Internet is half of the answer:  to connect people and data.  That's gotten us to where we are now.  But look at it:  a million generally poor-quality suburbs of almost complete disconnected domains.  Not even the original power and ideal of hypertext is much in use--it's all turned into mostly unconnected blogs competing for your attention or protected sites requiring you to register and learn each different UI.
 
 Think of a library:  millions of books -- each disconnected from one another except, marginally, at footnotes and such where they cite other publications.  But think how interconnected the content of those books actually is, and how much value millions of readers could provide by linking source from one text to interesting connections to another.  Multiply by a million.  Add reputation, plus a voting model and you have the Glass Bead Game.
