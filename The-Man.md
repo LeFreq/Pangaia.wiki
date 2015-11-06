@@ -24,4 +24,4 @@ They hide to this day. That other world is _your_ world. You will either have to
 
 ...While they run, another [man](Identity), a different man, somewhere, perhaps in your world, lies in bed, suicidal, with a longing as deep as the ocean and a sadness to fill it[.](User:Average) 
 
-.[pangaia]((name?)). _This story is relinquished to the public domain._
+_This story is relinquished to the public domain._
