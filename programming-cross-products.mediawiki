@@ -13,4 +13,17 @@ In the following enumeration, ordering of the cross-product is irrelevant:
 '''Divide X Divide:'''  Code architecture.<br>
 '''Conquer X Conquer:''' Choosing the right programming language constructs (if/then, for/break, objects/functions).<br>
 
+''Note to self:  these pairings need to be dropped and instead presented to the group, to see if a pairing settles.''
 
+
+Divide x Divide: Architecture
+Divide x Synthesize: Modular Programming
+Divide x Conquer: Module Naming
+Synthesize x Synthesize:  Hacking with the Tao
+Synthesize x Optimize: Language Design
+Synthesize x Divide: Old-paradigm Divide and Conquer.
+Synthesize x Conquer: OOP
+Optimize x Conquer:  Profiling
+Optimize x Divide: Modularity
+Divide x Conquer: 
+Optimize x Optimize: Hacking
