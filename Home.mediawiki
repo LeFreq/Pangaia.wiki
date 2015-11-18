@@ -19,7 +19,7 @@ The purpose of this guide is to be so ''abstract'' as to force you, the computer
 
 == Foundations ==
 
-Like any noble path, you'll find many counterfeits who seem to code like a [[master of the machine|master]].  Some of them speak as if they have [[dissolving barriers|the Way]], but when the glamour fades, you'll be left with cute snippets, akin to wearing a pocket protector when you want to build a skyscraper or giant blocks of granite when you want a Ferrari.  If you want to skip to some hotshot items, go master Steve Summit`s C FAQ -- one of the best compilations available on the Internet and can accelerate your relationship getting close to the machine.  
+Like any noble path, you'll find many counterfeits who claim to be a [[master of the machine|master]].  They may code like a pro and speak as if they have [[dissolving barriers|the Way]], but when the glamour fades, you'll be left with cute snippets, akin to wearing a pocket protector when you want to build a skyscraper or giant blocks of granite when you want a Ferrari.  If you want to skip to some hotshot items, go master Steve Summit`s C FAQ -- one of the best compilations available on the Internet and can accelerate your relationship getting close to the machine.  
 
 The way to mastery is a long, windy path.  Don't be fooled by the glamour of Ja*ascript.  These guys are like chickens in a cage filled with many levers to pull where thousands of pretty, colored pellets drop out -- but there's always some wizard working behind the curtains.  
 
