@@ -2,4 +2,5 @@ It's an old question.  What is truth?  If you haven't been defeated by one of th
 
 Mastery of Knowledge is an interplay between being relevant and timely; i.e. if you don't have knowledge worth presenting, you have to seek it, yet you cannot rush towards it lest you become a vine that grows fast only to choke the Truth. 
 
+Papers should have revision numbers, so that they can be continuously updated and referenced.  It dilutes the knowledge space to have multiple papers on the same topic, each with differing, complex names from the same author.  The Web changes the scholastic landscape, papers can be kept online, annotated, commented upon by others and interlinked naturally.  There's no need for paper journals, the web is more readily available for knowledge-sharing than print publications.
 [[Talk:Knowledge]]
