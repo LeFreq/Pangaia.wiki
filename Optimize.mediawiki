@@ -14,3 +14,5 @@ Some crude rules of thumb:
 Once you've accomplished a correct program, then you can start to ensure that it doesn't use resources terribly.  A good profiler can show all the CPU time used for each of your routines, giving your ideas of where to optimize.  Then, you can go back and [[conquer]] your code.
 
 But it's also here where you also might find that you've been working on the wrong problem.  And rather than conquering, you should be [[synthesize]]ing.  That's why you save advanced optimizing until last AND why very-high level programming languages like Python have arisen.  You can tackle the structure of the problem you're working on '''first''', and ''then'' optimize it to a lower-level language.
+
+[[Talk:Optimize]]
