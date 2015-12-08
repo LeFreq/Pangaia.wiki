@@ -1,6 +1,6 @@
 The real [[Home2|home page is here]].  But put your finger to the wind and listen to this...
 
-Zen of Programming (aka Hacking with the Tao), v.20150811<br>
+Programming the Zen Way (aka Hacking with the Tao), v.20150811<br>
 theProphet, aka \0xDynamite<br>
 see also [http://wiki.hackerspaces.org/Hacking_with_the_Tao]
 
