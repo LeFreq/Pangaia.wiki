@@ -1,4 +1,4 @@
-Contain the chaos of coding--one of the elements of [[Hacking with the Tao|How to Code]]. The idea is to contain data (in a struct or other named entity) for which you have a useful categorization (so others can use it) and maximize these groupings by finding rules which consistently represent and support the unseen relationships of data objects.
+Contain the chaos of coding--one of the elements of [[Hacking with the Tao|How to Code]]. The idea is to contain data (in a struct (or other named entity) or a special symbol) for which you have a useful categorization (so others can use it) and maximize these groupings by finding rules which consistently represent and support the unseen relationships of data and code objects.
 
 In other words, to make it something more than 0s and 1s.
 
