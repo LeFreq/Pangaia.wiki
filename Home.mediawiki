@@ -51,7 +51,7 @@ After many decades of wrestling with these enemies in the field, some powerful a
 
 Being somewhat independent of your personal thoughts, the allies are "crucibles" -- they exist in a complex contradiction that YOU as the programmer must resolve.  They are [[wikipedia:koans|koans]].  There is no set of rules or guidebook in this terrain because you'll be forging the path, otherwise you'd earn nothing.  Meditate on them.
 
-'''Crucible #1: Syntax''' :: [[ClotheYourData]] - [[DontContainTheUnknown|LeaveItNaked]]. <br>
+'''Crucible #1: Syntax''' :: [[ClotheYourData|ClotheYourClosures]] - [[DontContainTheUnknown|LeaveItNaked]]. <br>
 '''Crucible #2: Elegance''' :: [[SeparabilityOfDomains]] - [[ZeroSuperfluousNames]]. <br>
 '''Crucible #3: Futures Insurance''' :: [[TightCoupling|Correctness]] - [[Brevity]].<br>
 '''Crucible #4: TRON''' :: [[ReduceMemoryFootprint]] - [[MinimizeWork]].
