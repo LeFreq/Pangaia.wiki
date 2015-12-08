@@ -2,6 +2,8 @@ Contain the chaos of coding--one of the elements of [[Hacking with the Tao|How t
 
 In other words, to make it something more than 0s and 1s.
 
+Naming your functions, for example is a start.  Your language already starts this by creating special tokens like + for add, for example.  The symbol acts like a name which, underneath the appearances, calls a function in the machine
+
 In C, specifying '''type declarations''' for variables at the top of your code is an example of clothing your data (as well as an example of [[SeparabilityOfDomains]] since your actually using type-words rather than generic machine words).  Another example, is '''naming''' your constants, instead of putting magical values all over your code giving very little information about why they're there.  The convention suggested (under [[CRUCIBLE 2]]) is to use underscores for constants: _CAPS_ when those constants are stringent and _lowercase_ when they're for public modification or arbitrary. 
 
 Imagine this:  you have ''only'' strings of 0s and 1s of, say, 1024 digits.  Now, what force do you have to make meaning out of data?  Well, you have the CPU which may separate it into 8-bit '''words'''.  That's layer 1.  Then you have the force of the text terminal, which turns them into [[wikipedia:ASCII|ASCII]].  That could be considered a nice level 2 "clothing of your data".  And then you might organize that into lines and make a text file with an EOF marker, level 3.  
