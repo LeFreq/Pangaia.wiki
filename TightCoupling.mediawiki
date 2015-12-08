@@ -1,3 +1,5 @@
+Use asserts for testing invariants that would crash your program or your logic.
+----
 Keep your mallocs near your memory usage and be sure to deallocate all your memory, where your done using it, in the exact same amount.  You do it just like using a stack:  first memory allocated is the last memory de-allocated.  That lets others know that you're being responsible.  Leave comments at that point explaining the amount of memory allocated and when you can deallocate it.
 ----
 This can be a fun part of the ally.  You get to start with coding how the program ''should'' behave and then code it until it passes the tests, ensuring that it is '''correct'''.
