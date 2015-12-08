@@ -53,8 +53,8 @@ Being somewhat independent of your personal thoughts, the allies are "crucibles"
 
 '''Crucible #1: Syntax Choices''' :: [[ClotheYourData]] - [[DontContainTheUnknown|LeaveItNaked]]. <br>
 '''Crucible #2: Semantic Choices''' :: [[SeparabilityOfDomains]] - [[ZeroSuperfluousNames]]. <br>
-'''Crucible #3: Insurance''' :: [[TightCoupling|Correctness]] - [[Brevity]].<br>
-'''Crucible #4: Hone''' :: [[ReduceMemoryFootprint]] - [[MinimizeWork]].
+'''Crucible #3: Futures Insurance''' :: [[TightCoupling|Correctness]] - [[Brevity]].<br>
+'''Crucible #4: The Optimizer''' :: [[ReduceMemoryFootprint]] - [[MinimizeWork]].
 
 == Coding ==
 
