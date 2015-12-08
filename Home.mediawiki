@@ -54,7 +54,7 @@ Being somewhat independent of your personal thoughts, the allies are "crucibles"
 '''Crucible #1: Syntax''' :: [[ClotheYourData]] - [[DontContainTheUnknown|LeaveItNaked]]. <br>
 '''Crucible #2: Elegance''' :: [[SeparabilityOfDomains]] - [[ZeroSuperfluousNames]]. <br>
 '''Crucible #3: Futures Insurance''' :: [[TightCoupling|Correctness]] - [[Brevity]].<br>
-'''Crucible #4: The Optimizer''' :: [[ReduceMemoryFootprint]] - [[MinimizeWork]].
+'''Crucible #4: Machine Stewardship''' :: [[ReduceMemoryFootprint]] - [[MinimizeWork]].
 
 == Coding ==
 
