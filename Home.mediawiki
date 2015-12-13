@@ -19,7 +19,7 @@ The purpose of this guide is to be so ''abstract'' as to force you, the seasoned
 
 == Foundations ==
 
-Like any noble path, you'll find many counterfeits who claim to be a [[master of the machine|master]].  They may code like a pro and speak as if they have [[dissolving barriers|the Way]], but when the glamour fades, you'll be left with cute snippets, akin to wearing a pocket protector when you want to build a skyscraper or giant blocks of granite when you want a Ferrari.  If you want to skip to some hotshot items, go master Steve Summit`s C FAQ -- one of the best compilations available on the Internet and can accelerate your relationship getting close to the machine.  
+Like any noble path, you'll find many counterfeits who claim to be a [[master of the machine|master]].  They may code like a pro and speak as if they have [[Zen Programming Precepts|the Way]], but when the glamour fades, you'll be left with cute snippets, akin to wearing a pocket protector when you want to build a skyscraper or giant blocks of granite when you want a Ferrari.  If you want to skip to some hotshot items, go master Steve Summit`s C FAQ -- one of the best compilations available on the Internet and can accelerate your relationship getting close to the machine.  
 
 The way to mastery is a long, windy path.  Don't be fooled by the glamour of Jabbascript.  These guys are like chickens in a cage filled with many levers to pull where thousands of pretty, colored pellets drop out -- but there's always some wizard working behind the curtains.  
 
@@ -66,16 +66,16 @@ At it`s most abstract, ''computation'' is a combination of dataflow and transfor
 
 Those who put faith in abstractions have confused the path.  So let's get this straight at the start:  you're on a [[wiki:VonNeumannArchitecture|vonNeumann machine]] not a [[wiki:SymbolicsMachine|Symbolics]].  That means computer programming consists of loading a simple programming language statement and any data that goes along with it, executing said statement (raising any errors or exceptions that occur upon such execution), and continuing forward excepting on some condition otherwise and repeating this sequence.  It's ''like'' a little [[wiki:TuringMachine|Turing Machine]], the basis for much of Computer Science, that.  It may or may not finish.  All that's to say:  Let's not go on a joy ride upon the language-du-jour or get too academic, 'k?  We will, at some point, be worried about memory and CPU performance as all good programmers should, we're just saving it to last -- just as Master [[wikipedia:Jon Bentley|Bentley]] taught us. 
 
-'''Divide''' and '''Conquer''' you know by now and are the basics of every computer science course.  '''Synthesize''' was always implicit, however, in your programmer's reference.  It is the honing of useful routines into re-useable components.  Routines and data structure that have proven their usefulness generally get their own syntactical token(s).
+'''Divide''' and '''Conquer''' you know by now and are the basics of every computer science course.  '''Synthesize''' was always implicit, however, in your programmer's reference.  It is the honing of useful routines into re-useable components.  Routines and data structure that have proven their usefulness generally get their own syntactical token(s) (Python, for example, has square brackets for what used to be linked-lists.)
 
-Here's an evolution of your computer language syntax, idealized to make a singular syntax useable for all languages:
+Let's take a short tour of computation history by examining token evolution.  Here's an evolution of your computer language syntax, idealized to make a singular syntax useable for all languages:
 ''DRAFT'' XXXFIXME
-Name := literal //assignments (copies from one mem location to another)
-"strings" //memory blocks 
-x == y //comparisons
-+-*/  //basic arithmatic
-^ //higher math functions
-if?
+* '''variable assignment''':  ''name'' := ''literal'' //assignments (copies from one mem location to another)
+* '''memory blocks''': "''strings''" //memory blocks 
+* '''comparison''': ''x'' == ''y'' //comparisons:
+* '''arithmetic''':  +-/*
+* '''higher math functions''': ''x''^''2''
+* '''data structures''': [''lists''], {''sets, different''}
 
  (e.g. :=  assignment, 2? binary: = comparison, +-/* math, [list], {set}, {mapp:ing}, "memoryblocks", ).  It is ultimately the evolution of the programming enterprise in the age of collaboration.  Each ''function'' or ''routine'' provided for you (or ''class'' and ''object'') represents a solution and higher-order synthesis from those who came before you.  It has rather peaked with the [[wiki:ObjectOrientedProgramming|ObjectOrientedProgramming]] paradigm, but the covert purpose of this manual is to [[Gospel of Object Oriented Programming|get beyond that plateau]].  '''Optimize''' was also always there, but it went as a generally-unspoken value among the masters.  With high-level languages and web programming, optimization seems to have gone extinct, but it remains the true sign of a genuine master.  In isolation, optimization can't meet the goals of OOP.  So these four tools should be seen as mutual-aids and paired on two separate axiis.  Your program should be the circle that encloses the two.  The allies stay on the outside, pressing in.
 
