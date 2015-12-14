@@ -1,6 +1,6 @@
 Contain the chaos of coding--one of the elements of [[Hacking with the Tao|How to Code]]. The idea is to contain data (in a struct (or other named entity) or a special symbol) for which you have a useful categorization (so others can use it) and maximize these groupings by finding rules which consistently represent and support the unseen relationships of data and code objects.
 
-In other words, to make it something more than 0s and 1s.
+In other words, to make it something more than 0s and 1s.  This is a type of Name Fu because the computer doesn't care what you call it--it never deals with your names.  It is strictly for the User level.
 
 Naming your functions, for example is a start.  Your language already starts this by creating special tokens like + for add, for example.  The symbol acts like a name which, underneath the appearances, calls a function in the machine
 
