@@ -53,7 +53,7 @@ Being somewhat independent of your personal thoughts, the allies are "crucibles"
 
 '''Crucible #1: NameFu''' :: [[ClotheYourData]] - [[DontContainTheUnknown|LeaveItNaked]]. <br>
 '''Crucible #2: Elegance''' :: [[SeparabilityOfDomains]] - [[ZeroSuperfluousNames]]. <br>
-'''Crucible #3: Futures Insurance''' :: [[TightCoupling|Correctness]] - [[Brevity]].<br>
+'''Crucible #3: Reliability''' :: [[TightCoupling|Correctness]] - [[Brevity]].<br>
 '''Crucible #4: TRON''' :: [[ReduceMemoryFootprint]] - [[MinimizeWork]].
 
 == Coding ==
