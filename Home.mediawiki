@@ -37,7 +37,7 @@ You shouldn't go into battle without knowing your opponents.  On the way to mast
 
 The best counter-weapon for this battle is [[wiki:TestDrivenDevelopment|TestDrivenDevelopment]]. 
 
-'''ADVERSARY #2:  Cruftiness'''.  You wrote some code awhile back.  You're not sure how it works anymore, so you don't want to change it, right?  You pussy-foot around it as if treading on the ice in the center of a lake that's going to crack at any moment.  That's called cruft.  I'm assuming brevity is a shared value in this guide.  You're a programmer, not a shill working for LOC, right?  So, bite the bullet. [[Dissolving barriers|Guided meditation here]].  Hidden gotcha here?  Believing in all your working code.  Nothing spells "cruft" like True Believers.
+'''ADVERSARY #2:  CruftMonster'''.  You wrote some code awhile back.  You're not sure how it works anymore, so you don't want to change it, right?  You pussy-foot around it as if treading on the ice in the center of a lake that's going to crack at any moment.  That's called cruft.  I'm assuming brevity is a shared value in this guide.  You're a programmer, not a shill working for LOC, right?  So, bite the bullet. [[Dissolving barriers|Guided meditation here]].  Hidden gotcha here?  Believing in all your working code.  Nothing spells "cruft" like True Believers.
 
 The best weapon for this battle is [[wiki:RefactorMercilessly|RefactorMercilessly]] which you can draw out of your bag of ExtremeProgramming.  
 
