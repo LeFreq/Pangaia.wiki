@@ -1,1 +1,1 @@
-#REDIRECT [[Zen Programming Precepts]]
+#REDIRECT [[Zen Coding Precepts]]
