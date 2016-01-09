@@ -1,6 +1,6 @@
 The real [[Home2|home page is here]].  But put your finger to the wind and listen to this...
 
-'''[[Zen Programming Precepts|Zen Code]]''' (aka "Hacking with the Ta0") <br> 
+'''[[Zen Coding Precepts|Zen Code]]''' (aka "Hacking with the Ta0") <br> 
 v.20151208 by theProphet, aka \0xDynamite<br>
 see also [http://wiki.hackerspaces.org/Hacking_with_the_Tao]
 
