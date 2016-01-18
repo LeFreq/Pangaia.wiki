@@ -15,3 +15,5 @@ Keeping your variable name as *small* and as *meaningful* as possible (another t
 When you have a meaningful unit of data, put it in a struct or other linguistic force to group data and give it a NAME. When you have this AND methods or operators to go with it, you have an object. Make it a class.
 
 Without a meaningful category or uniting force for some data, a grouping will only confuse everyone else and prematurely constrain your data. 
+----
+At it`s most abstract, ''computation'' is a combination of dataflow and transformation functions (think binary gates, for example, 2 binary inputs into an AND gate produces one output).  For '''general-purpose computation''', you also need memory, allowing multiple levels of computation towards greater abstraction.  The only requirement for a valid transformation function is simply a consistency of mapping input to output--it need not be mathematical.  Boolean Algebra is one set of these, as is Arithmetic.  They aren't identical, although they have useful correlations.  But XOR, for example, does not map onto boolean/arithmetic, nor does the SWAP function. 
