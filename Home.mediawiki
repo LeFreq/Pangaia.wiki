@@ -19,7 +19,7 @@ The purpose of this guide is to be so ''abstract'' as to force you, the experien
 
 == Foundations ==
 
-Like any noble path, you'll find many counterfeits who claim to be a [[master of the machine|master]].  They may code like a pro and speak as if they have [[Zen Coding Precepts|the Way]], but when the glamour fades, you'll be left with cute snippets, akin to wearing a pocket protector when you want to build a skyscraper or giant blocks of granite when you want a Ferrari.  Because the truth is that most people don't know how to deal with the complexity of data.  
+Like any noble path, you'll find many counterfeits who claim to be a [[master of the machine|master]].  They may code like a pro and speak as if they have [[Zen Coding Precepts|the Way]], but when the glamour fades, you'll be left with cute snippets, akin to wearing a pocket protector when you want to build a skyscraper or giant sheets of steel when you want a Ferrari.  Because the truth is that most people don't know how to deal with the complexity of data.  
 
 The way to mastery is a long, winding path.  Computer programming has moved away from computation and more towards abstract symbol processing.  But don't be fooled by the glamour of Jabbascript.  These guys are like chickens in a cage filled with many levers to pull where thousands of pretty, colored pellets drop out -- but there's always some wizard working behind the curtains.  
 
