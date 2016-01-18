@@ -56,6 +56,8 @@ Being somewhat independent of your personal thoughts, the allies are "crucibles"
 '''Crucible #3: Reliability''' :: [[TightCoupling|Correctness]] - [[Brevity]].<br>
 '''Crucible #4: TRON''' :: [[ReduceMemoryFootprint]] - [[MinimizeWork]].
 
+Now these, plus some knowledge of digital logic, are wholly sufficient for the adventurous programmer to master the craft.  But if you want a little more guidance, read on.
+
 == Coding ==
 
 {edit:  mention comps moving away from computation and towards memory processing}
