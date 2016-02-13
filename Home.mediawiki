@@ -51,10 +51,10 @@ After many decades of wrestling with these enemies in the field, some powerful a
 
 Being somewhat independent of your personal thoughts, the allies are "crucibles" -- they exist in a complex contradiction that YOU as the programmer must resolve.  They are [[wikipedia:koans|koans]].  There is no set of rules or guidebook in this terrain because you'll be forging the path, otherwise you'd earn nothing.  Meditate on them.
 
-'''Crucible #1: NameFu'''         :: [[ClotheYourData]] <-> [[DontContainTheUnknown|LeaveItNaked]]. <br>
-'''Crucible #2: LogicNinja'''     :: [[SeparabilityOfDomains]] <-> [[ZeroSuperfluousNames]]. <br>
-'''Crucible #3: ModularityDojo''' :: [[TightCoupling|Correctness]] <-> [[Brevity]].<br>
-'''Crucible #4: TRON'''           :: [[ReduceMemoryFootprint]] <-> [[MinimizeWork]].
+'''Crucible #1: NameFu'''         :: [[ClotheYourData]] -- [[DontContainTheUnknown|LeaveItNaked]]. <br>
+'''Crucible #2: LogicNinja'''     :: [[SeparabilityOfDomains]] -- [[ZeroSuperfluousNames]]. <br>
+'''Crucible #3: ModularityDojo''' :: [[TightCoupling|Correctness]] -- [[Brevity]].<br>
+'''Crucible #4: TRON'''           :: [[ReduceMemoryFootprint]] -- [[MinimizeWork]].
 
 Now these, plus some knowledge of digital logic, are wholly sufficient for the adventurous programmer to master the craft.  But if you want a little more guidance, read on.
 
