@@ -82,7 +82,7 @@ Well, the [[wiki:UnifiedDataModel|Grand Process]] of mastering the machine has a
 # Your language designer already ''divided'' the problem of getting computers to do your bidding and you have learned how to use that power. 
 # Secondly, the history of computing has already ''conquered'' the whole domain by separating I/O from Processing in order to make a [[wiki:GeneralPurposeComputer|General Purpose Computer]].  This is a giant help and saves you buttloads of time wiring I/O junctions to your panels. 
 # The document you have here is your path to ''optimize'' the process of utilizing the machine to it`s full potential.
-# Lastly, '''<u>you</u>''' are the ''synthesis' who's going to make it happen!
+# Lastly, '''<u>you</u>''' are the ''synthesis'' who's going to make it happen!
 
 Practically, there can be several different "breakdowns" of how you go about structuring your program, but if you're constraining yourself to a particular programming language, chose the axis in which your language was designed: ''concurrent'' vs. ''sequential'', ''file-based'' vs. ''interactive'' (i.e. interpreted), ''procedural'' vs. ''imperative'' dimensions, ''et cetera''.  If you're ''not'' constraining yourself, choose Python/C and make it easy on yourself.
 
