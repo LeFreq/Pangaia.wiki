@@ -59,7 +59,6 @@ Being somewhat independent of your personal thoughts, the allies are "crucibles"
 Now these, plus some knowledge of digital logic, are wholly sufficient for the adventurous programmer to master the craft.  But if you want a little more guidance, read on.
 
 == Coding ==
-== Coding ==
 
 So, the major tools for forging your program are '''[[Divide]]''', '''[[Conquer]]''', '''[[Synthesize]]''', and '''[[Optimize]]'''.  The word "conquer" should be considered in the sense of "ratiocination": the application of ''exact'' logic.  Apart from your programming environment (which should be a reflection of your relationship with these), there is nothing more.  Take the cross-product of each combination, and you have the complete toolkit.
 
