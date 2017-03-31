@@ -2,7 +2,7 @@ The real [[Home2|home page is here]].  But put your finger to the wind and liste
 
 '''Zen Code''' (aka "Hacking with the Ta0") <br> 
 v.20151208 by \0xDynamite<br>
-see also [http://wiki.hackerspaces.org/Hacking_with_the_Tao]
+'''see [http://wiki.hackerspaces.org/Hacking_with_the_Tao] for latest revision and all subsections'''
 
 == Audience ==
 
