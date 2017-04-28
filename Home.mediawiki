@@ -1,127 +1,33 @@
 The real [[Home2|home page is here]].  But put your finger to the wind and listen to this...
 
-'''Zen Code''' (aka "Hacking with the Ta0") <br> 
-v.20151208 by \0xDynamite<br>
-'''see [http://wiki.hackerspaces.org/Hacking_with_the_Tao] for latest revision and all subsections'''
+'''OOP''' has gotten very confused. Besides reaching a plateau of "everything is an object" which it doesn't seem to know how to get itself beyond, it has never reached even it`s noble goals of re-useable code. That had been one of the goals of OOP, not theoretical purity. 
 
-== Audience ==
+This page is to help sort out the confusion that you undoubtedly have, because the whole field is confused. Most programmers thought you should simulate real-word objects (Square is-a Shape), but most programs are not simulations. No, the real value of OOP in the age of the internet is going to be massive amounts of data processing (exabytes) into elegant ontologies of knowledge. In other words: data itself is the gold we're looking for -- the fundamental value-unit. 
 
-Programmers and coding generally fall into one of these four rough categories:
+Please stand. 
+* First, you must realize the ultimate nature of data: that (betwixt random numbers and NULL), it relates to something, it does not exist in isolation to anything else. It has it's own nature. 
+* Then, you shall realize that every datum relates to all other data: you just haven't discovered it`s place in the ontology. Your file system has been acting as a buffer for your ignorance and passivity. Your applications, pimping up your data. 
+* And finally, that the ultimate machine for such an ontology is a unified, 3-dimensional visualization model where the language is the OS. But then, you ask.... how? 
 
-# participating in the programmer ecosystem ([[Free]] code, [http://c2.com/cgi/wiki?ObjectOrientedProgramming ObjectOrientedProgramming]),
-# performance-based for scientific computing,
-# secure databases for business use, and 
-# fun and learning (toy problems and such).
 
-This guide is mainly for those in camp #1.  The rest of you will have to wait until you realize that's where you want to be.  The proliferation of personal computers has taken the notion of programming out of the enterprise and the Internet has taken networking out of the university lab.  The computer program becomes not just for users of the application, but for all those who may want to modify and re-use the code.  Object-Oriented Programming was borne out of this.  If you're coming from shell programming or Jabbascript, this guide is for programmers--not '''''bro'''''grammers: get onto the [[OneTruePath]]:  this guide will confuse you.  (That link is also good if you're a beginner.)
+...and begin: 
+# Objects are discrete encapsulations of code + data contained and labeled with a unique LABEL. Objects that don't have data are called lambdas or mix-ins. Objects that don't have code are called arrays or structs (tables for you DB users). And without a label, don't call it an "object". 
+# The object domain (or DataEcosystem) is a nascent field, but there should be noted only two kinds of object interactions: users-of-objects and makers-of-objects. The former I'll term users (sometimes: higher-level "applications") and the latter programmers. Programmers are also users, but users are not always programmers. Applications never are -- in this context, these are sometimes called mashups. The point is that there is no canonical way to refer to a object syntactically (uppercase vs. lowercase, e.g.), as there will always be more than one kind of relationship to it. 
+# It is a grave sin to attempt great ontologies of objects starting with Abstract Base Classes and building towards specialization. This is backwards (cf. single-table databases). Start with concrete base classes, like <int>, and let those hierarchies grow in the other direction (like an object Rational holding an abstracted concept for number that hides machine limitations): the application the user sees -- not your personal relationship to the code. Just as a raindrop is said to form around an impurity in the air, form your objects around the machine types. Container objects (objects holding objects) are then meta-objects where ABCs are appropriate. Here's a guided meditation. 
+# Users should be spared programmer idiosyncrasies as much as possible. That means all objects in the ecosystem should conform to a uniform syntax for data passing, rather than learn custom APIs for every object. Just as there are only 26 letters to handle the entire corpus of English text, there are only five functions needed to handle every object need: query-object (?), clone-object (%), receive (>>), send (<<), and run (1/). These operators are meant to scale all the way up so that, for example, the user/programmer can also pass data into (">>") and out of ("<<") their host environment (a sort of "meta" object) or query ("?") that environment to get system version and perhaps enter the help system. 
+# Object initialization can take any serial data stream (like reading a file), and whip it into the construct the data was designed for (a video, for example): VideoMP4("\marshalled\media\myvideo.mp4") will load and initialize the object. That construct can then be interacted with through the special five methods. >> might allow you to add frames to the video, for example (frameData >> myvideoobject), or maybe the object is a player and will queue up the item. Metaclasses take any other type and spit out another class. 
+# Object compositing. Specializing your datatype (as the programmer) generalizes it towards the user who works in conceptual-space, not code-space, just like Unix did for the command-line utilities. To create this, programmers create super-objects: object mashups, allowing the hybridization and cross-fertilization of object traits into re-useable, higher-level applications that are also their own object. 
+# Every object should be able to be run (1/myObject) and do something interesting, except for containers (meta-objects), otherwise what good is it? The __invert__ method handles this and takes the object from the programmer`s perspective and flips it into the user`s perspective -- a little micro-application. This understanding between users and programmers clears up various ambiguities like Python's str() vs. repr(). Str() is for the user and repr() for the programmer. Here is where you ascend to be the master of data. For example, invert your video object and a window appears playing the video. Do the same to a table of data, and a nice pretty-printed tabulation of the data might appear. Or maybe an object just outputs a text fortune cookie. In any case, let it do something interesting, so other user's will want to interact with your object. 
+# The host environment should also have built-in meta-operators that make it easy to test and inspect objects: "&" (followed by the object name) for testing and validation, "<<" saves an object to your local environment, ">>" publishes it to the world at large, "@" for examining all the docs for the object. 
+# Users shouldn't have to wonder about the purpose of foreign objects or objects within a complex object hierarchy. To this end, DocTests are the sugar you want with your objects. Languages with optional "DocStrings" are the best idea. This way you get documentation also--an essential part of the data ecosystem. Between the name of the object and it`s DocString you have everything you should need to know what the object does. See also TightCoupling. 
+# Users also should be able to trust other objects. Specialized keywords (like implore (input contracts) and swear (output contracts)) can ensure that everything is acting as it should when you're not looking. A shared global purgatory can store objects whose behavior did not match their sworn contracts, so everyone on the network can know about it (and try to fix it). 
+# Since files are a just a type of data, you can create a whole shell and windowing OS with the above. You can set aside EMACS, you can have LanguageAsAnOS! Applications can be created and started by compositing objects. Your language and the OS are one with the application. The kernel still has to handle how to store all the data, but that's a different problem. 
+# Boom, you're the w0/man. Now go find the GlassBeadGame at sourceforge and help make it a reality. 
 
-The purpose of this guide is to be so ''abstract'' as to force you, the experienced programmer, to think of programming language design itself as a part of your path -- that the programming language is only a tool for the [[wiki:LanguageIsAnOS|process]] (like a awl or chisel) and the programmer is a type of ''craftsperson''.  The reason is because the data and their relationships are growing faster than any programmer`s code.  No language has figured it all out yet.  Are you up to the challenge?  There are '''''exa'''''bytes of data [[AllDataRelatesToOtherData|out there]] now, mostly feral.  As such, this is for those who want to go all the way and forge it into something unbeatably ''awesome''.  For this, [[OOP]], the GlassBeadGame, and this Guide was made.
+Any bias towards the language in the foregoing of Python is due to the fact that it is the furthest along in providing the tools for a data ecosystem. So please overlook such bias as any language that offered similar ease would be equally chosen for the host environment. 
 
-== Foundations ==
+So to clear up some long-standing confusion: a "class" is a "type" until it's instantiated into an "object". In come languages (like Python), a "type" is a "class". Metatypes (aka metaclasses) are classes that take other classes and spit out another classes. These classes have to be initialized to be used. Metaobjects are objects that hold other objects (aka containers). In some languages they are already initialized by special syntax, like "[]" symbols. This is an important new term to distinguish object relations in languages where "everything is an object". 
 
-Like any noble path, you'll find many counterfeits who claim to be a [[master of the machine|master]].  They may code like a pro and speak as if they have [[Zen Coding Precepts|the Way]], but when the glamour fades, you'll be left with cute snippets, akin to wearing a pocket protector when you want to build a skyscraper or giant sheets of steel when you want a Ferrari.  Because the truth is that most people don't know how to manage the complexity of data.  
+If all this is a bit much for you, steer back to the OneTruePath. If it's not, get ready for the next Object Revolution! 
 
-The way to mastery is a long, winding path.  Computer programming has moved away from computation and more towards abstract symbol processing.  Being skilled at math won't make you a master.  Also, don't be fooled by the glamour of Jabbascript.  These guys are like chickens in a cage filled with many levers to pull where thousands of pretty, colored pellets drop out -- but there's always some wizard working behind the curtains.  
-
-In any event, there are few real masters.  You don't have to follow me either, and should test my words with your own experience as the art evolves.  Just bring this little scribble with you along the way, and then you'll see for yourself...
-
-The computer is your unwavering teacher and will hone your critical-thinking skills like no person can, as it allows no sloppiness, gives no favor, and has unending patience. If you're content with mediocrity, get your certification from Microsoft and slap it on your resume or follow the Jabbascript crowd and be done.  Most people succumb to sucking it for the anti-Christ, generating gigabyte data silos that no one else can use, or they content themselves with an academic understanding and spend their life writing [[On Being an Academic|theoretical papers]] and have never done the work to be a real programmer.  Those are hardly noble enough efforts worthy of the most powerful product industrialism has ever produced.  If towering monoliths of data are whetting your appetite, click your browser`s "back" button now.
-
-Otherwise, plan on growing your neck-beard (or [[female equivalent]]) and let's go. 
-
-=== Enemies ===
-
-You shouldn't go into battle without knowing your opponents.  On the way to mastering the machine, you'll understand there are only two real adversaries, always alongside you.  Like Death, though, they are always invisible and ready to consume you.
-
-'''ADVERSARY #1:  RushingToTheFinish'''.  You'll be inclined to get a program to work as soon as possible.  Everybody likes to see immediate results, but down the road, this short-term savings won't be extendible--if it's even comprehensible.  Most code should get re-used or appreciated, otherwise why write it?  We're in the Internet Age here.  I'll appreciate your slim code for your ultra-elite application later -- ''after'' you re-write it <u>modularly</u> so I can use it for my applications.  Meditate on [[Kolmogorov Quotient|this]] instead, grasshopper.  Hidden blow:  Prematurely optimizing your code.
-
-The best counter-weapon for this battle is [[wiki:TestDrivenDevelopment|TestDrivenDevelopment]]. 
-
-'''ADVERSARY #2:  CruftMonster'''.  You wrote some code awhile back.  You're not sure how it works anymore, so you don't want to change it, right?  You pussy-foot around it, as if treading on thin ice of the deep lake in which this monster resides, worried it will crack at any moment.  That's called cruft.  I'm assuming brevity is a shared value in this guide.  You're a programmer, not a shill working for LOC, right?  So, bite the bullet. [[Dissolving barriers|Guided meditation here]].  Hidden gotcha here?  Believing in all your working code.  Nothing spells "cruft" like True Believers.
-
-The best weapon for this battle is [[wiki:RefactorMercilessly|RefactorMercilessly]] which you can draw out of your bag of ExtremeProgramming.  
-
-BTW, the false prophets mentioned at the start are like something incomplete.  They are as demons enslaved by these enemies who now feed off of new meat -- best keep your distance.  This short little guide is aimed to be everything you need.
-
-It is always best not to enter an arena unprepared.  Without exaggeration, these two have captured many lost souls.  Those who succumb to the first, hardly make it out of Scripty -- that mythical land where computers run like magic.  They never even know they've been victimized.  Those who succumb to the ''second'' -- help me Thor -- rarely, if ever, come back.  They curl over and merge into their cubicle, like pupae.  Got it?
-
-=== Friends ===
-
-After many decades of wrestling with these enemies in the field, some powerful allies have emerged.  Keep them close to you at all times.  They should work on you even when ''your'' work seems done.  Despite their name, you shouldn't assume they're friendly.  They are primal forces for forging YOU, the Apprentice.  The value of the allies exists (and can be used) independently of my linked commentary.  Treat them well and they'll stay lustrous.  Used properly, the allies harness the opposing forces and hone you into a Master....
-
-Being somewhat independent of your personal thoughts, the allies are "crucibles" -- they exist in a complex contradiction that YOU as the programmer must resolve.  They are [[wikipedia:koans|koans]].  There is no set of rules or guidebook in this terrain because you'll be forging the path, otherwise you'd earn nothing.  Meditate on them.
-
-'''Crucible #1: NameFu'''         :: [[ClotheYourData]] vs. [[DontContainTheUnknown|LeaveItNaked]]. <br>
-'''Crucible #2: LogicNinja'''     :: [[SeparabilityOfDomains]] vs. [[ZeroSuperfluousNames]]. <br>
-'''Crucible #3: ModularityDojo''' :: [[TightCoupling|Correctness]] vs. [[Brevity]].<br>
-'''Crucible #4: TRON'''           :: [[ReduceMemoryFootprint]] vs. [[MinimizeWork]].
-
-Now these, plus some knowledge of digital logic, are wholly sufficient for the adventurous programmer to master the craft.  But if you want a little more guidance, read on.
-
-== Coding ==
-
-So, the major tools for forging your program are '''[[Divide]]''', '''[[Conquer]]''', '''[[Synthesize]]''', and '''[[Optimize]]'''.  The word "conquer" should be considered in the sense of "ratiocination": the application of ''exact'' logic.  Apart from your programming environment (which should be a reflection of your relationship with these), there is nothing more.  Take the cross-product of each combination, and you have the complete toolkit.
-
-Those who put faith in abstractions have confused the path.  So let's get this straight:  you're on a [[wiki:VonNeumannArchitecture|vonNeumann machine]] not a [[wiki:SymbolicsMachine|Symbolics]].  That means computer programming consists of loading a simple programming language statement and any data that goes along with it, executing said statement (raising any errors or exceptions that occur upon such execution), and continuing forward excepting on some condition otherwise and repeating this sequence.  It's ''like'' a little [[wiki:TuringMachine|Turing Machine]], the basis for much of Computer Science, that.  It may or may not finish.  All that's to say:  Let's not go on a joy ride upon the language-du-jour or get too academic, 'k?  We will, at some point, be worried about memory and CPU performance as all good programmers should, we're just saving it to last -- just as Master [[wikipedia:Jon Bentley|Bentley]] taught us. 
-
-Also, don't lost sight of the fact that there aren't really any 1s and 0s running around in the machine.  Those are just helpful abstractions to develop consistent behaviors that can be pushed into computation.  They could have been made by red and blue lights -- whatever qualities pass the tests: distinguishable, passable, transformable, and storable -- the same things needed for defining a Turing Machine.  For our general-purpose computer, we need one more thing:  repeatable.  Like a billions times.
-
-=== The Outer Process ===
-
-The full stack for coding consists of various layers from the abstract to the concrete.  From the top, you have the '''Tog, the Programmer --> Interpreter --> Compiler --> Hardware'''.  The word "compiler" has been a bit ambiguous, much like "interpreter", which in this context is not to be equated with "interpreted languages", but more like "parser".  
-
-For the four terms listed previously, each encloses something, like this (respectively):  '''''concepts -->  expressions -->  imperative statements --> digital logic'''''.  Tog is composed of concepts, the Interpreter of expressions, the Compiler of imperative statements, and the Hardware of digital logic.  The force that links User to Interpreter is called '''programming''', from Interpreter to Compiler is the '''lexer''', and from the Compiler to the Hardware you have the '''loader''' at program execution which is generally determined by your Operating System or environment.  Beyond that, should be the unwavering execution of physical law.
-
-An ''assembler'' is a low-level compiler in this definition, taking imperative instructions (''not'' expressions note) like "MOV AX, 1" and putting it into machine code (like 0x0A01).  This binary machine code operates through the logic gates on the CPU in whatever complex ways the manufacturer has stamped upon it and specified.  That whole endeavor is an art in itself, called "computer engineering".  Additionally, an interpreted language like Apple BASIC has to be compiled at the point you type "RUN".  This is true regardless of whether the language is called an interpreted language because the CPU can't process and never sees ASCII characters (like "GOTO 100"), it only deals with 1s and 0s (or *ultimately* voltage gradients).
-
-So that's the stack.  Now what do you do?
-
-=== Gathering the Four Forces ===
-
-'''Divide''' and '''Conquer''' you know by now and are the basics of every computer science course.  Let's understand the other two.  What does OOP get you, for example?  ''Modularity''.  This was gained by named functions (and files) previously.  Include data with your functions and you have ''encapsulation''.  Put a name on it and you have an ''object''.  OOP begins there. 
-
-This is part of what I mean with '''Synthesize'''.  You're building higher and higher level abstractions that hold together ''conceptually''.  Each ''function'', ''routine'', ''class'', and ''object'' represents a solution and higher-order synthesis from what came before.  It has rather peaked with the [[wiki:ObjectOrientedProgramming|ObjectOrientedProgramming]] paradigm, but the covert purpose of this manual is to [[Gospel of Object Oriented Programming|get beyond that plateau]] and make a [[wiki:DataEcosystem|DataEcosystem]].
-
-'''Optimize''' was also always there, but it went as a generally-unspoken value among the masters.  With high-level languages and web programming, optimization seems to have gone extinct, but it remains the true sign of a genuine master.  In isolation, optimization is a false peak.  It is seductive because it's so concrete, so measurable.  But these four tools should be seen as mutual-aids and paired on two separate axiis.  Your program should be the circle that encloses them.  The four allies are related but stay on the outside putting pressure inwards.
-
-Note that:  '''the four allies and these four tools are related'''. The [[wiki:UnifiedDataModel|Grand Process]] of mastering the machine has already started in several ways.  
-
-# Your language designer already ''divided'' the problem of getting computers to do your bidding and you have learned how to command it. 
-# Secondly, the history of computing has already ''conquered'' the whole domain by separating I/O from Processing in order to make a [[wiki:GeneralPurposeComputer|General Purpose Computer]].  This is a giant help and saves you buttloads of time wiring I/O junctions to your panels. 
-# The document you have here is your path to ''optimize'' the process of utilizing the machine to it`s full potential.
-# Lastly, '''<u>you</u>''' are the ''synthesis'' who's going to make it happen!
-
-=== Power Up ===
-
-Practically, there can be several different "breakdowns" of how you go about structuring your program, but if you're constraining yourself to a particular programming language, chose the axis in which your language was designed: ''concurrent'' vs. ''sequential'', ''procedural'' vs. ''functional'', ''iterative'' vs. ''recursive'' dimensions, ''et cetera''.  If you're ''not'' constraining yourself, choose Python/C and make it easy on yourself.
-
-Understand how to construct expressions in your language.  Understand how to join these "sentences" together to tell the logical story you wish to inform the computer.  Learn how to save that, compile it, and run it.  Know that, just like in literature, there can be several ways to fashion a sentence and say the same thing, but pick the best way:  '''clever''', '''precise''', '''brief''', and '''accurate'''.  For Object Oriented Programmers, you should check out the [[Gospel of Object Oriented Programming|the Gospel]], so you can be sure of salvation. 
-
-In essence, your language should constrain you at the '''bottom''' by forcing syntactically-valid expressions while YOU constrain your program at the '''top''', keeping the purpose for your program in mind.  That leaves the ''middle'' with the most degrees of freedom.  So the first thing to do is to start there, writing boilerplate.  If your language is as good as Python, you can write your tests first (all the behavior you ''want'' to happen for it to be considered passable) and save the first program that will run.  If it doesn't give you the right result, you've gained some knowledge and must go back and correct it.  Continue [[Talk:Divide|fixing your program]] until it passes all of your tests.  The general idea is that you're going to keep [[Conquer|constraining yourself]] by [[SeparabilityOfDomains|dividing]] the problem with your [[TightCoupling|tests]], while the design of the language keeps [[Divide|constraining you at the bottom]] forcing you to conquer your [[Optimize|logic]].  In the middle, you [[Talk:Synthesize|encapsulate]] -- forming categorical groupings (named functions, classes, modules) -- and [[optimize|hone]] your code towards greater precision until it works ''and'' becomes a [[ZeroSuperfluousNames|work of art]] that other programmers can appreciate and re-use.  You're mastering processing, memory storage, and inter-function communication (passing data back and forth from other functions, etc).  This scales from the CPU to larger units like a fractal until you're at the top and can just send the data: "run" and like a chain of dominoes, it goes.  That's the whole process in a paragraph.  Click on each link for the tour.
-
-=== Cooling Down ===
-
-You may have heard of [[wiki:TestDrivenDevelopment|TestDrivenDevelopment]], but the real win is with tools like Python's [[wiki:DocTests|DocTest]]s.  The '''goal''' is re-useable code -- that means ''trustable'' code and readable examples are other programmers` best path to understand what your code is supposed to do.  Because when you've got an ecosystem of data and code, you don't want to have to wonder about the logic in someone else's objects.  Doctests give you that '''and''' you get code-testing as a bonus -- truly great.  
-
-Note that I haven't said anything about '''revision management''' (where I'd recommend '''svn''' since it has the best partnership with the allies) or '''code editors''' (SublimeText allows the best high-level view of your code) because it may or may not be how the allies work with you.  Remember they are what's going to hone you into a master -- not the language and not your tools.  Revision Management helps you with [[SeparabilityOfDomains]] and [[TightCoupling]], but those are only half of two different crucibles.  They can also help you with [[Talk:Optimize|CRUCIBLE 4]].  You have to figure out whether that's your path or not.
-
-As for software versioning, use major numbers for incompatible changes only and the minor numbers on the right of the decimal for minor, ''compatible'' changes.  Stick with this and there's less explaining to do.  You can have any number of digits to the right of the decimal point, so you won't run out of minor versions.
-
-When you apply the concept of using and understanding the allies while you code, you'll see that the four allies are perfectly correlated, respectively, to these four processes and have always been working on the programmer's soul.  Any stagnation you have is because you've let one of the enemies into your practice.  If you find yourself, at a programming or personal impasse, explore the links under "adversaries".  But, when you're looking for an environment for other like-minded coders, to master your techniques and work on some awesomeness, look into [[hackerspaces]].  Or, perhaps drop it all for awhile and [[Zen Guide on Motive Design|work on an engine]] or [[Hack the Law]].  Ultimately, '''programming is just a bridge''', a means to an end where computers may not even be [[New World Order|necessary anymore]].  It's at that point (and that point only) that you have to decide whether you've reached the end of your path.
-
-Lather, rinse, repeat...
-
-== Conclusions ==
-
-You have working code.  It's documented; includes tests so others know it will work as ''they'' expect.  It has reusable functions, objects, and/or modules, demarcated from internal functions and objects by some syntactical flourish, and it does something interesting or useful.   So...
-
-The right outcome of the battle between You and RushingToTheFinish is '''Maintainability''' (of your code) and personal '''Reserve'''.<br>
-The right outcome of the battle between You and the CruftMonster is '''Parsimony''' (read: simplicity + harmony) and personal '''Mastery'''.
-
-If you make it to the end of this long road, you'll have found that the enemies and techniques of programming are applicable to life itself:  don't rush and beware of your own cruft.  You will have achieved '''Elegance''' and have become the '''Victor'''! 
-
-''Now sacrifice your Amulet of Yendor and let's go!''
-
-== Attributions ==
-
-Special thanks Steve Summit who wrote the [https://www.eskimo.com/~scs/C-faq.top.html C FAQ], to the denizens of RefactorMercilessly, [[wiki:TimPeters|TimPeters]] for imbibing Python with some powerful Zen via [[wiki:DocTests|DocTest]]s, [[wikipedia:Bjarne Stroustrup|Bjarne Stroustrup]] for providing me with the concept of encapsulation, [[wikipedia:Niklaus Wirth|Niklaus Wirth]] for the concept of modular programming, and many other old-school programmers who lit the Way.  And, of course the Tao te Ching.  WikiWords and eXtreme Programming are documented at the wikiwikiweb:  [http://c2.com/cgi/wiki].
+Here endeth the lesson. Please return to your seats. 
