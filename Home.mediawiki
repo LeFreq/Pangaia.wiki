@@ -1,5 +1,7 @@
 The real [[Home2|home page is here]].  But put your finger to the wind and listen to this...
 
+GOSPEL OF OBJECT-ORIENTED PROGRAMMING (GOOP) (old version)
+
 '''OOP''' has gotten very confused. Besides reaching a plateau of "everything is an object" which it doesn't seem to know how to get itself beyond, it has never reached even it`s noble goals of re-useable code. That had been one of the goals of OOP, not theoretical purity. 
 
 This page is to help sort out the confusion that you undoubtedly have, because the whole field is confused. Most programmers thought you should simulate real-word objects (Square is-a Shape), but most programs are not simulations. No, the real value of OOP in the age of the internet is going to be massive amounts of data processing (exabytes) into elegant ontologies of knowledge & classes. In other words: data itself is the gold we're looking for -- the fundamental value-unit. 
@@ -25,7 +27,7 @@ This page is to help sort out the confusion that you undoubtedly have, because t
 
 Any bias towards the language in the foregoing of Python is due to the fact that it is the furthest along in providing the tools for a data ecosystem. So please overlook such bias as any language that offered similar ease would be equally chosen for the host environment. 
 
-So to clear up some long-standing confusion: a "class" is a "type" until it's instantiated into an "object". In come languages (like Python), a "type" is a "class". Metatypes (aka metaclasses) are classes that take other classes and spit out another classes. These classes have to be initialized to be used. Metaobjects are objects that hold other objects (aka containers). In some languages they are already initialized by special syntax, like "[]" symbols. This is an important new term to distinguish object relations in languages where "everything is an object". 
+So to clear up some long-standing confusion: a "class" is a "type" until it's instantiated into an "object". In come languages (like Python), a "type" is a "class". Metatypes (aka metaclasses) are classes that take other classes and spit out another classes. These classes have to be initialized to be used. Metaobjects are objects that hold other objects (aka containers). In some languages they are already initialized by special syntax, like "[]" symbols.  This gospel does not pertain to such meta-objects.  (In such cases ''two'' more methods may be necessary -- probably ONE.)  This is an important new term to distinguish object relations in languages where "everything is an object". 
 
 If all this is a bit much for you, steer back to the OneTruePath. If it's not, get ready for the next Object Revolution! 
 
