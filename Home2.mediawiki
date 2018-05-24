@@ -42,7 +42,7 @@ You need to have a [[Statement of Purpose|plan]].  Your members are:
 * smart and creative '''high-schoolers''' with time on their hands,
 * '''college students''' looking for a good space to build projects, 
 * '''crafts(wo)men''' of various trades that otherwise don't have access to major tools and could use a social environment rather than work alone in their garage, and
-* '''artists/misfits''' of various types that have been marginalized or cast-aside from the existing make-them-productive-through-dominance paradigm. 
+* '''artists/misfits''' of various types that have been marginalized or cast-aside from the existing dominance paradigm. 
 
 Site location should be near college or cultural centers (ideally) or impoverished areas where warehouse space is available.  Access to public transportation centers or bike paths is good.  Buildings should have windows, open and reconfigurable architecture, electrical/water/phone/data/sewage service, heating system for colder geographies, and a bathroom.  A static IP address for a Internet server is ideal.  Fiber if you can get it.
 
