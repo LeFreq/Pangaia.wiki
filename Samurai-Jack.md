@@ -8,7 +8,7 @@ It is said that he was so good, he once transformed a whole OS and applications 
 
 Once he transformed a hardware fault into his own brand of "simple" software fix.  He had to simulate reality.
 
-That all I can get out for now about the legend.  
+That all I can get out for now about the myth and the legend.  
 
 
 
