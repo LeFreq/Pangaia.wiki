@@ -2,7 +2,7 @@ Samurai Jack was trapped in the future until he finished his karma.
 
 Samurai Jack was an elite coder.
 
-Samurai Jack was SO good, he once turned a O(n^3) problem into a O(1) problem.  The answer was 4.  Four parameters to a function are as many as you'll EVER need to ANY programming problem.  With the possible exception of meta-programs, like writing a compiler.
+Samurai Jack was SO good, he once turned a O(n^3) problem into a O(1) problem.  The answer was 4.  Four parameters to a function are as many as you'll EVER need to ANY programming problem.  With the possible exception of meta-programs, like writing a compiler\, where the answer was five.
 
 It is said that he was so good, he once transformed a whole OS and applications into a single executable, because "you didn't need to do all of that other stuff".  The nature of data is interconnected.  All data, apart from pseudo-random numbers (or logical chaos), is related to the real world, so he defined a unified epistemic model and applied everything in the world to it.  Three dimensions of visualization was all that it took.
 
