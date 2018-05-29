@@ -6,7 +6,7 @@ Samurai Jack was SO good, he once turned a O(n^3) problem into a O(1) problem.  
 
 It is said that he was so good, he once transformed a whole OS and applications into a single executable, because "you didn't need to do all of that other stuff".  The nature of data is interconnected.  All data, apart from pseudo-random numbers (or logical chaos), is related to the real world, so he defined a unified epistemic model and applied everything in the world to it.  Three dimensions of visualization was all that it took.
 
-Once he transformed a hardware fault into a simple software workaround.
+Once he transformed a hardware fault into his own brand of "simple" software fix.
 
 That all I can get out for now about the legend.  
 
