@@ -2,13 +2,21 @@ Samurai Jack was trapped in the future until he finished his karma.
 
 Samurai Jack was an elite coder.
 
-Samurai Jack was SO good, he once turned a O(n^4) problem into a O(1) problem.  The answer was "yes".  In our world, four parameters to a function are as many as you'll EVER need to ANY programming problem.  With the possible exception of meta-programs, like writing a compiler, where the answer is five.
+Samurai Jack was SO good, he once turned a O(n^4) problem into a O(1) problem.  The answer was "yes".  
 
-It is said that he was so good, he once transformed a whole OS and applications into a single executable, because "you didn't need to do all of that other stuff".  The nature of data is interconnected.  All data, apart from pseudo-random numbers (or logical chaos), is related to the real world, so he defined a unified epistemic model and applied everything in the world to it.  Three dimensions of visualization was all that it took.
+Translation:  Four parameters to a function are as many as you'll EVER need to ANY programming problem.  With the possible exception of meta-programs, like writing a compiler, where the answer is five.
 
-Once he transformed a hardware fault into a simple software fix.  He had to simulate reality.
+It is said that he was so good, he once transformed a whole OS and applications into a single executable, because "you didn't need to do all of that other stuff".  
 
-When he was asked to create a data sharing system for the planet's exabytes of data, he turned in a program consisting of only 4 functions.  Those functions took only one piece of data.  The world is still looking to understand how it works.
+Translation:  The nature of data is interconnected.  All data, apart from pseudo-random numbers (or logical chaos), is related to the real world, so he defined a unified epistemic model and applied everything in the world to it.  Three dimensions of visualization was all that it took.
+
+Once he transformed a hardware fault into a simple software fix.  
+
+Translation:  Sometimes you can merely *simulate* reality to solve a problem.
+
+When he was asked to create a data sharing system for the planet's exabytes of data, he turned in a program consisting of only 4 functions.  Those functions took only one piece of data.  
+
+Translation:  The world is still looking to understand how it works.
 
 That all I can get out for now about the myth and the legend.  
 
