@@ -2,7 +2,7 @@ Samurai Jack was trapped in the future until he finished his karma.
 
 Samurai Jack was an elite coder.
 
-Samurai Jack was SO good, he once turned a O(n^4) problem into a O(1) problem.  The answer was "yes".  
+Samurai Jack was SO good, he once turned a O(n^4) problem into a O(1) problem.  The answer was simply "yes".  
 
 Translation:  Four parameters to a function are as many as you'll EVER need to ANY programming problem.  With the possible exception of meta-programs, like writing a compiler, where the answer is five.
 
