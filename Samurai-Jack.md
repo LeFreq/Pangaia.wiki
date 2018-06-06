@@ -18,7 +18,7 @@ When he was asked to create a data sharing system for the planet's exabytes of d
 
 Translation:  The world is still looking to understand how it works.  *...but workses it does....*
 
-That all I can get out for now about the myth and the legend.  
+That all I can get out for now about the myth and the legend.  Seriously, we are wasting a lot of time in this world.
 
 
 
