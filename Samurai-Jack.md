@@ -16,7 +16,7 @@ Translation:  Sometimes you can merely *simulate* reality to solve a problem.
 
 When he was asked to create a data sharing system for the planet's exabytes of data, he turned in a program consisting of only 4 functions.  Those functions took only one piece of data.  
 
-Translation:  The world is still looking to understand how it works.
+Translation:  The world is still looking to understand how it works.  *...but workses is does....*
 
 That all I can get out for now about the myth and the legend.  
 
