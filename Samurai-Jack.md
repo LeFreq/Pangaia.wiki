@@ -20,5 +20,6 @@ When he was asked to create a data sharing system for the planet's exabytes of d
 
 That all I can get out for now about the myth and the legend.  Seriously, we are wasting a lot of time in this world.
 
+:*<  I think I'm samurai jack...
 
 
