@@ -1,6 +1,6 @@
 Samurai Jack was trapped in the future until he finished his karma.
 
-Samurai Jack was an elite coder.
+Few know that Samurai Jack was an elite coder.
 
 Samurai Jack was SO good, he once turned a O(n^4) problem into a O(1) problem.  The answer was simply "yes".  
 
