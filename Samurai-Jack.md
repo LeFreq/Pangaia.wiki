@@ -4,7 +4,7 @@ Few know that Samurai Jack was an elite coder.
 
 Samurai Jack was SO good, he once turned a O(n^4) problem into a O(1) problem.  The answer was simply "yes".  
 
-**Translation:** Four parameters to a function are as many as you'll EVER need to ANY programming problem.  With the possible exception of meta-programs, like writing a compiler, where the answer is five.
+**Translation:** Four parameters to a function are as many as you'll EVER need to ANY programming problem.  With the possible exception of meta-programs, like writing a compiler, where the answer is five.  UPDATE:  hardware interface programs also count, where you should need 
 
 It is said that he was so good, he once transformed a whole OS and applications into a single executable, because "you didn't need to do all of that other stuff".  
 
@@ -12,7 +12,7 @@ It is said that he was so good, he once transformed a whole OS and applications 
 
 Once he transformed a hardware fault into a simple software fix.  
 
-**Translation:**  Sometimes you can merely *simulate* reality to solve a problem.
+**Translation:**  Sometimes you can *simulate* reality to solve a problem.
 
 When he was asked to create a data sharing system for the planet's exabytes of data, he turned in a program consisting of only 4 functions.  Those functions took only one piece of data.  
 
