@@ -5,7 +5,7 @@ The personal computers and the Internet has taken programming and data processin
 
  Otherwise, this guide is language-neutral to give maximal degrees of freedom for experimentation.  It does, therefore assume an iterative hardware architecture--the most readily available to schmoes and royality alike.
 
-What makes good code?  Efficiency, Cognitive Abstraction, Readability, Correctness.
+What makes good code?  Efficiency, high-level Abstraction, low-level Readability, Correctness.
 
 You think there's something else?  No there is not.  Cost to deliver is already wrapped into the equation because code that answers these four items is cheaper in the long run.
 
