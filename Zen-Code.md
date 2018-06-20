@@ -10,7 +10,6 @@ What makes good code?  Efficiency, high-level Abstraction, low-level Readability
 You think there's something else?  No there is not.  Cost to deliver is already wrapped into the equation because code that answers these four items is cheaper in the long run.
 
 
-I'll lay out what each of these mean.  Optimiz
 
 Mark Janssen,
 Gothenburg, Nebraska
