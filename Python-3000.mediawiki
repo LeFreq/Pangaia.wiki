@@ -8,7 +8,7 @@ To be included for Python3000:
 
 *All methods which are guaranteed to return unique items should return a set (not a list) to communicate that. (GuidoVanRossum has acknowledged this one.)
 **        the dir() built-in.
-**        locals(), globals() # this should  be special cases of dir(); 
+**        locals(), globals() # this should  be special cases of dir() with locals and globals as objects to dir on; 
 *   Use is for type checking rather than isinstance(). "if n is int and n>2: [...]"
 **        Add to PEP8: the python style guide. 
 *   Fix the relationship between bytes, str, and unicode. (See thread in python-ideas re: bytestring type). It's all forked up in Python3.
