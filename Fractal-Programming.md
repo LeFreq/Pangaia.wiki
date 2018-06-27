@@ -1,0 +1,1 @@
+'''Fractal Programming''' comes from the idea that everything is connected.  That all data relates to other data, so it should take some logarithmic amount of code to express a lot of complexity.
