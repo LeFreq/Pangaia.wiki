@@ -87,6 +87,7 @@ To be included for Python3000:
     Consider capitalization of keywords, to distinguish them visually from variable names
         Would allow reuse of keywords for variable names: ex. SORT as a keyword vs. sort as a variable name)
 * DataEcosystem: dir, help, test, run.
+* Distinguish between meta-objects (holders/containers of other objects), meta-types (outputs a specialized type), imitation types (like rational or long that imitate the function/properties of machine types), regular objects.
 
 Full disclaimer, this is all towards LanguageIsAnOs and UnifiedDataModel, possibly to take over the world. -- MarkJanssen
 
