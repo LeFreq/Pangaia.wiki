@@ -13,7 +13,7 @@ To be included for Python3000:
 **        Add to PEP8: the python style guide. 
 *   Fix the relationship between bytes, str, and unicode. (See thread in python-ideas re: bytestring type). It's all forked up in Python3.
 *    Use & to indicate self-reference in class methods. Dissipates the old argument for needing to type it. See NameConceptualUnits.
-*    Use operator ^ rather than a function for super calls.
+*    Use operator ^ rather than a function for super calls. #does this even make sense any more with the GOOP?
 *    Rename the built-in len() to size() to generalize to containers that aren't necessarily linear (as the name would imply). A Tree for example.
     Bring back compares of unsimilar objects. Double-quoted strings should be highest priority, and sets the lowest. This is based on how the TuringMachine must relate to the underlying hardware.
     Make the File object more abstract.
