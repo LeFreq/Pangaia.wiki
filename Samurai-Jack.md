@@ -21,4 +21,4 @@ When he was asked to create a data sharing system for the planet's exabytes of d
 That all I can get out for now about the myth and the legend.  Seriously, we are wasting a lot of time in this world.
 
 
-
+Who wrote this?  This is me or my humor... WTF?  
