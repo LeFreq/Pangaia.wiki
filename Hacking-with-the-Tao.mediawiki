@@ -2,7 +2,11 @@ Zen Code (aka "Hacking with the Ta0")
 v.20151208 by \0xDynamite
 see also http://wiki.hackerspaces.org/Hacking_with_the_Tao 
 
-
+[[STUB]] Need to integrate this knowledge:
+A circle with four points: architect, management, engineering, construction
+These four points: readability, correctness, efficiency, modularity
+on two axiis:  re-useabiltiy (readabie and modular); elegance (correct and efficient)
+one-meta:  Zen.
 
 Table of Contents
 ◦Audience
