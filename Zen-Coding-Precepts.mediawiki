@@ -1,5 +1,6 @@
 #Write code that you would write naturally.  Don't overthink.
+#Think in terms of modularity so that you can re-use common idioms.
+#Examine boundary cases, to pressure yourself to understand the problem domain.
 #When you get to a roadblock, do some research, talk to colleagues, divide and conquer.
-#If you have aspirations that you don't know how to express, change positions.
-#If you find that your natural code doesn't pass the mustard, step back a 1000 miles and look at the architecture of data flows.
-#
+#If you have aspirations that you don't know how to express, change positions.  Try management or a different job.
+#Finarlly, if you find that your natural code doesn't pass the mustard, step back a 1000 miles and look at the architecture of data flows.
