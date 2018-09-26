@@ -1,3 +1,5 @@
+This project is spawn off work done to create [[Artificial Intelligence|AI]] using a self-generating, self-organizing network of "neurons".  Because AI deals with many key concept related to epistemology and metaphysics, this work can be re-applied to other domains, like economic theory and social intelligence, etc.
+
 The real [[Home2|home page is here]].  But put your finger to the wind and listen to this...
 
 ==GOSPEL OF OBJECT-ORIENTED PROGRAMMING (GOOP)==
