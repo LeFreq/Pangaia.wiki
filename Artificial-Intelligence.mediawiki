@@ -1,0 +1,10 @@
+[[Information Theory]] is the underlying key concept behind understanding AI. 
+
+eye hexagonal triplets --> clump into larger regions (fovea).  Peripheral areas apparently are grouped separately.
+
+To generate a full AI, the researcher must ask and answer the following four questions:
+
+# What event creates a new neuron?
+#
+#
+#
