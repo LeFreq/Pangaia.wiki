@@ -1,5 +1,0 @@
-Information Theory, pioneered at Bell Telephone, is the study of information turned into quantifiable units of data.  
-
-In Claude Shannon's formulation of information, the more improbable a piece of data is, the more information or meaning it has.  While is seems contradictory to most definitions of signal and noise, the fact is that noise is highly meaningful (representing, for example, a star's explosion 100 million years ago), but generally this unwanted "signal" is considered noise, because while it is improbable, it is generally undesirable data.
-
-So the AI researcher, just like biology, presents carefully separated data, like visual inputs, separated from audio inputs, separated from finance reports (a data base sense organ one could build), the complete works of Shakespeare (a text input sense organ, one could build), etc.
