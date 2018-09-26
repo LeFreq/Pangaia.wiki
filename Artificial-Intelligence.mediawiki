@@ -5,6 +5,6 @@ eye hexagonal triplets --> clump into larger regions (fovea).  Peripheral areas 
 To generate a full AI, the researcher must ask and answer the following four questions:
 
 # What event creates a new neuron?
-#
-#
-#
+# What event links neurons together?
+# What event groups neurons together to form a superneuron?
+# What event initiates output?
