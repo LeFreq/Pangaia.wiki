@@ -36,4 +36,5 @@ A diversion:
 C++ encouraged a form of IS that was rooted to abstract objects (a Square is a ''Shape'', but shape had no representation in the machine types) and the programmer had to stay loyal to the '''data'''.  For a true data ecosystem, however, ''it's the data gets passed around'' -- not objects.  C++ style is best left to simulations.  Objects in a data ecosystem should be rooted to ''concrete'' types, extending them to make ever greater '''types''', forming a tower of data-handling awesomeness.  
 
 For example, a Rational is-an Integer.  A Rational isn't an Integer in the C++ way, nor in the predicate calculus kind of way, but it IS in the sense of using and simulating all of an integer`s operations (add, subtract, etc).  In this from of "IS", the programmer stays loyal to the API (the functions).  Functions were always what defined what the object was anyway.
-
+----
+GetState could be a function made from the system itself, rather than a method in the objects.  Although, a method may be necessary to override the system state, in which case, the system state should not be bypassed, but provided in some way.
