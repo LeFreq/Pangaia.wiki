@@ -5,3 +5,10 @@ There are only three rules which have stood the test of radical culture:
 # The Internet is civilization`s last hope:  use it or lose it.
 
 That's it.  Anything else and you will pollute the purity of it. 
+
+Further, there are four corners to the Internet revolution that you have to understand:
+
+# content, not appearances -- no one cares what you look like
+# tall protocol stack forms (tech and social) network resiliency
+# radical collaboration (the WikiWay)
+# hypertext (and P2P networks), linking content around the world.
