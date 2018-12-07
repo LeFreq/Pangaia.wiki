@@ -1,0 +1,1 @@
+Gaia is the Greek word to represent Earth.  It is affiliated with the goddess.  Here on this project it is reference to James Lovelock's Gaia hypothesis, regarding the Earth as a self-organizing system.
