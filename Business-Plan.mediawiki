@@ -28,7 +28,7 @@ What kind of projects are envisioned?  [[Education reform|Teaching]] system admi
 build-by date (days to build), member-materials-EQC., supply-side (labor+materials) estimate, time-to-sell (floor-days), retail demain-side estimate, project-fails (member breaks X), item fails after sale?
 gravity: who holds the item?
 
-Consider this.  People can come in from across the local area and, if they don't want to build something they need themselves, they can:
+Imagine this.  People can come in from across the local area and request jobs get done by the local boyz and girls of the Club, where they can provide community ''value'' as independent freelancers, instead of sucking it for the Man.
 * request an idea be built, no money need be given, the space builds the idea, two or more members decide on the price ("inspected and priced by _"), and the customer is notified.  If customer declines on the price, the item is put in the front for retail sales.  House keeps 10% for not satisfying customer.  If item doesn't 
 * ask for a repair, gets estimate from two or more members, ....
 * customer puts up 50% of estimated costs and can require member X to build in Y days, project gets built, customer can examine project during work and decline the result, but if project sells within #(hours_required_build) x 2 weeks for original estimate, no money is given back, otherwise 10% of the difference in sell-price is given back.  If it doesn't sell within the specified amount of time, customer can have project at the 50% cost.
