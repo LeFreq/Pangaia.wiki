@@ -61,4 +61,4 @@ Input messages from OS:
 * 265 objects on system. (when another node does a dir on you).
 * 715 objects copied.
 * Startup done.  1032 objects.  Would you like to test objects now (Y/n)?
-* Done.  (Set without any parameters, saves memory objects to disk (flush to disk).)
+* Done.  (SET without any parameters, saves memory objects to disk (flush to disk).)
