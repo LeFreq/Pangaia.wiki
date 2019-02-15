@@ -1,10 +1,19 @@
-[[Information Theory]] is the underlying key concept behind understanding AI. 
+The key to making AI is to understand the fundamental dynamics information input and it's assemblage into higher orders of form.  The AI theorist has to answer four fundamental questions.
 
+[[Information Theory]] is key to understanding AI, as it deals with the quantification of knowledge.  This is a major breakthrough for AI.  Without this understanding, you are left with semantics and meaning and you can never get anywhere.
+
+To AI researcher must ask and answer the following four questions:
+
+# A datum enters the arena of your neural net.  What event creates a new neuron?
+# Two data arrive closely linked in time.  What event links neurons together or modifies this connection?
+# Data repeats itself. What event groups neurons together to form a superneuron?
+# Action values reach past a threshold.  What event initiates output?
+
+This builds the network.  Then, to add the interactive element:
+
+* Neurons hold the light of consciousness.  How does these action potentials get encoded in the neural data structures?
+*Light propagates around as a flow in the network, splitting and reforming in a complex dynamic as it runs around the graph.  What event trips neurons into "firing"?
+*A neuron gets overloaded.  What event trips motor output? 
+*
+----
 eye hexagonal triplets --> clump into larger regions (fovea).  Peripheral areas apparently are grouped separately.
-
-To generate a full AI, the researcher must ask and answer the following four questions:
-
-# What event creates a new neuron?
-# What event links neurons together?
-# What event groups neurons together to form a superneuron?
-# What event initiates output?
