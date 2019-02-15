@@ -17,3 +17,5 @@ This builds the network.  Then, to add the interactive element:
 *
 ----
 eye hexagonal triplets --> clump into larger regions (fovea).  Peripheral areas apparently are grouped separately.
+
+Item #4, thresholds are related to the limit of storage potentials.  As neurons get worked, these storage potentials get larger, so the trip
