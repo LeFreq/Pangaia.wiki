@@ -7,6 +7,7 @@ A circle with four points: architect, management, engineering, construction
 These four points: readability, correctness, efficiency, modularity
 on two axiis:  re-useabiltiy (readabie and modular); elegance (correct and efficient)
 one-meta:  Zen.
+Four quadrants of use:  math, data-visual processing, epistemology, metaphysics.
 
 Table of Contents
 ◦Audience
