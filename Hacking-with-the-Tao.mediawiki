@@ -15,7 +15,7 @@ Programmers and coding generally fall into one of these four rough categories:
 #participating in the programmer ecosystem (Free code, ObjectOrientedProgramming), 
 #performance-based for scientific computing, 
 #secure databases for business use, and 
-#fun and learning (toy problems and such). 
+#fun and learning (toy problems, games, and such). 
 
 This guide is mainly for those in camp #1. The rest of you will have to wait until you realize that's where you want to be. The proliferation of personal computers has taken the notion of programming out of the enterprise and the Internet has taken networking out of the university lab. The computer program becomes not just for users of the application, but for all those who may want to modify and re-use the code. Object-Oriented Programming was borne out of this. If you're coming from shell programming or Jabbascript, this guide is for programmers--not broegrammers: get onto the OneTruePath: this guide will confuse you. (That link is also good if you're a beginner.) 
 
