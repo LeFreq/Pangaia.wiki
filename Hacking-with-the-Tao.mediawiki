@@ -4,10 +4,10 @@ see the original version at http://wiki.hackerspaces.org/Hacking_with_the_Tao or
 
 [[STUB]] Need to integrate this knowledge:
 A circle with four points: architect, management, engineering, construction
-These four points: readability, correctness, efficiency, modularity
+These four ideals: modularity, readability, efficiency, correctness, 
 on two axiis:  re-useabiltiy (readabie and modular); elegance (correct and efficient)
 one-meta:  Zen.
-Four quadrants of use:  math, data-visual processing, epistemology, metaphysics.
+Four quadrants of use:  epistemology, metaphysics, data-visual processing, math.
 
 Audience 
 
