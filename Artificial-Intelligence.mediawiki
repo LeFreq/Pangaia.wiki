@@ -18,6 +18,20 @@ This builds the network.  Then, to add the interactive element:
 
 Data structure:  the fractal graph, but does one should use a meta-class?  No.
 ----
+
+# Understand your inputs.  If you have serial or time sequenced data, you should decompose it into the least-sized, most recognizable inputs that you can.  Like, for example, frequency spectra for audio signals.  This is more recognizable than phase data in a standard audio feed (although use both if you want to perceive the spatial data).  Or, if stock market data, buy times and price, rather than price alone.  Phased audio data is useful for stereo audio, where something like wave interference then provides the highest amount of data.
+# Next, get the MAXimum amount of correlated data (1 causal step -- the AI has to figure out others).  For data arriving at the same time, these are labeled (with location perhaps or time stamped) chunks in a ordered sequence.
+# Assign a label to each node created.  For example "440Hz" for an audio input.  If you use a secondary input (for example a visual wavelet form for an audio one), you can label it with that.
+# repeat in fractal fashion.  For the next layer, "time" is now slower.
+# When any two nodes fire at the same time, create a new node with a label appropriate 
+
+
+# A second process can go through all labels and look for patterns, where there is an error of some kind (or is a teacher better here?).  For example a clump-node spelled wrong because of particularities of how the data was gathered can be corrected and clean up a whole tree of nodes bvased on a suboptimal ordering.
+
+
+#For vision, each light at any pixel fades but turns into "food" which gets sensed in a different fashion, leaving change as the primary element.  That means there are two dimensions to visual data: fixed light sources and moving ones (deltas between neurons).
+
+----
 eye hexagonal triplets --> clump into larger regions (fovea).  Peripheral areas apparently are grouped separately.
 
 Item #4, thresholds are related to the limit of storage potentials.  As neurons get worked, these storage potentials get larger, so the trip
