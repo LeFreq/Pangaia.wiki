@@ -20,3 +20,5 @@ There are three other tones for encoding map or location data (so as to be parsa
 Ultimately, the human comm codes could have sophisticated series of ups and downs with order or length being the criteria for looking up meaning in a predetermined table of meanings.  For example the first hcomm code could indicate primary reaction, but then the next series could be defined.  
 
 A question is indicated by a regular series of rise and falls, mirroring the Force itself as "Unknown".
+
+Two to three alphabetic codes designate the source of origin (vendor) name of a robot (giving 400+ vendors).  Two to 6 other human-readable symbols give the unique name of each device.  These two sections should be separated by a hyphen (which should be unusable as a symbol otherwise)
