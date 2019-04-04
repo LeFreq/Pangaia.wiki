@@ -21,4 +21,4 @@ Ultimately, the human comm codes could have sophisticated series of ups and down
 
 A question is indicated by a regular series of rise and falls, mirroring the Force itself as "Unknown".
 
-Two to three alphabetic codes designate the source of origin (vendor) name of a robot (giving 400+ vendors or device "types" (drone, cyborg, etc.)).  Two to 6 other human-readable symbols give the unique name of each device.  These two sections should be separated by a hyphen (which should be unusable as a symbol otherwise)
+Two to three alphabetic codes designate the source of origin (vendor) name of a robot (giving 400+ vendors or device "types" (drone, cyborg, etc.)).  Two to 6 other human-readable symbols give the unique name of each device.  These two sections should be separated by a hyphen (which should be unusable as a symbol otherwise).
