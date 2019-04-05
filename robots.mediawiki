@@ -29,3 +29,5 @@ There are four dimensions to encode sound for the robot:
 # duration
 # relation to other sounds
 Between these three there is a very wide range of meanings that can be assigned from/to your robot.
+----
+Imagine a small robot about 6" high roving a library alerting patrons that library is about to close, scouting for books that need reshelved?, interacting with kids, answering basic questions or inferring them (upon hearing a child's voice, it could alert "the kids section is downstairs"), giving directions to fire exits, showing patrons where the OPACs/bathrooms/referencedesk are (patron: "P1:  where is the library terminal?" possibly scanning using the networked information like r2d2: "there is an available terminal upstairs to the right.").
