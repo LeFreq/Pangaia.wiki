@@ -40,3 +40,5 @@ A robot trained to recognize objects visually can do a lot more:
 * point out trash.
 
 If such a rover had cameras or RFID tags it could scan a book placed upon it and route it back to its shelving area.  If it the library had color coded books, it could spend free time looking for misshelved books.
+
+If it could fly, it could scan books for misshelves items (a search function).
