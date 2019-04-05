@@ -28,4 +28,4 @@ There are four dimensions to encode sound for the robot:
 # amplitude
 # duration
 # relation to other sounds
-Between these three there is a very wide range of meanings that can be assigned from your robot.
+Between these three there is a very wide range of meanings that can be assigned from/to your robot.
