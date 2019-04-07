@@ -6,6 +6,13 @@ Flow networks are the key to this project`s AI.  Even with 10 neurons in a DCG h
 
 One a graph configuration becomes stable (in this project that means repeats = 2), a new "meta" neuron (with a name placed by the teacher, should they get wise to what the graph represents) is created.
 
+The number 2 is used because the universe hardly repeats itself, when it does it is called "information".  If this starts consuming too much memory, the program can cull neurons that haven't had more than one activation and are old.
+
+Neuron class should include:
+*date created, 
+*date last activated, 
+*number of activations
+
 
 
 
