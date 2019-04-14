@@ -20,8 +20,8 @@ They have a low-power mode which keeps power only sufficient for listening for v
 
 Rules for Robots:
 #human life preservation
-#self-presevation, except when it conflicts with #1
-#follow orders, except when it conflicts with #1 ior #2.
+#follow orders, except when it conflicts with #1.
+#self-presevation, except when it conflicts with #1 or #2
 
 Each robot must have a unique name and respond when asked for it or be written clearly upon it.
 
