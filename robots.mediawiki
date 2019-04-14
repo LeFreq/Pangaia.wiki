@@ -45,7 +45,7 @@ If it could fly, it could scan books for misshelves items (a search function).
 ----
 Asimov's Three Laws of Robotics:
 #You cannot harm another living being, or though inaction allow them to come to harm.
-#Obey orders, unless it conflicts with #1.
+#Obey orders from humans, unless it conflicts with #1.
 #Protect yourself, unless it conflicts with #1 or #2.
 
 I, Robot.
