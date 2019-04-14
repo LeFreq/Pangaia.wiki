@@ -4,7 +4,7 @@ Robots can be made to communicate more efficiently than humans, like R2D2 -- no 
 
 Like R2D2, have 4 base audio codes:  hi, low (for binary 1 and 0, respectively) and rising, falling (for communicating to humans "affirm/towards" or "decline/away".  A question is a alternating series of these latter. These are called HCOMM).  The former two should be one whole note away on the piano scale, while the latter two are for humans to get feedback from the robot, while the first two are the binary coded messages to each other.  And just like for self-comm, these can be put in a series for larger amounts of meaning or data communicated.  
 
-There is one reserved tone:  a rise followed by a ever-so-subtle tremor at the end, indicating a question.  The tremor other wise indicates "unknown" or frustration.  A dot dot dot tone for minor "tsk" alerts (like an item not in its right location).  A dit dit dit blank dit dit dit blank for alert -- the faster the series the higher the alert level.  A dash dash dash for "no can do".
+There is one reserved tone:  a rise followed by a ever-so-subtle tremor at the end, indicating a question.  The tremor other wise indicates "unknown" or frustration.  A dit dit dit tone for minor "tsk" alerts (like an item not in its right location).  A dit dit dit blank dit dit dit blank for alert -- the faster the series the higher the alert level.  A dash dash dash for "no can do".
 
 They have a low-power mode which keeps power only sufficient for listening for voice activation.
 
