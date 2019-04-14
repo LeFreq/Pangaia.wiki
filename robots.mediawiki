@@ -8,7 +8,7 @@ Like R2D2, have 4 base audio codes (+ silence) from which all communications wit
 * rising (affirm) 
 * falling (deny).  
 
-The last two are called HCOMM (or human communications), the first two are for R2R (robot-to-robot communications).  The R2R codes should be a mere 1 whole note away on the piano scale (and should be Huffman encoded for easier transmit and receive, possibly with redundancy).  Both HCOMM and R2R can be put in series to communicate larger amounts of meaning or data.  If an R2R tone is slow, either transmission is low-quality or it has changed to a HCOMM code (see below).
+The last two are called HCOMM (or human communications), the first two are for robot-to-robot communications.  The R2RCOMM codes should be a mere 1 whole note away on the piano scale (and codes should be Huffman encoded for easier transmit and receive, possibly with redundancy).  Both HCOMM and R2R can be put in series to communicate larger amounts of meaning or data.  If an R2R tone is slow, either transmission is low-quality or it has changed to a HCOMM code (see below).
 
 Secondary audio codes are as follows:
 * an alternating series of rising and falling at the end of of a communication (question) or not (meaning "unknown" or frustration).
