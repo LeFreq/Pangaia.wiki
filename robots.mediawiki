@@ -50,6 +50,9 @@ Asimov's Three Laws of Robotics:
 
 I, Robot.
 
+Also, the 0th law:
+* A robot cannot harm humanity.
+
 Consider:
 * Two humans trying to harm one another.
 ----
