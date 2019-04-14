@@ -54,3 +54,5 @@ Consider:
 * Two humans trying to harm one another.
 ----
 A roaming robot can protect itself through evasion, diversion, negotiation, or attack.  For attack a high-voltage, tazer-like device can be used.
+
+The robot should have a mechanism for righting itself or protecting from falls.  A pressurized sack can deploy to protect the robot from all sides and be pumped back into its location for re-use.
