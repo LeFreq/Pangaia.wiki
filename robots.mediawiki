@@ -42,3 +42,15 @@ A robot trained to recognize objects visually can do a lot more:
 If such a rover had cameras or RFID tags it could scan a book placed upon it and route it back to its shelving area.  If it the library had color coded books, it could spend free time looking for misshelved books.
 
 If it could fly, it could scan books for misshelves items (a search function).
+----
+Asimov's Three Laws of Robotics:
+#You cannot harm another living being, or though inaction allow them to come to harm.
+#Obey orders, unless it conflicts with #1.
+#Protect yourself, unless it conflicts with #1 or #2.
+
+I, Robot.
+
+Consider:
+* Two humans trying to harm one another.
+----
+A roaming robot can protect itself through evasion, diversion, negotiation, or attack.  For attack a high-voltage, tazer-like device can be used.
