@@ -8,7 +8,9 @@ Like R2D2, have 4 base audio codes (+ silence) from which all communications wit
 * rising (affirm) 
 * falling (deny).  
 
-Square waveforms for R2RCOM make it clearer but then you must specify the physical limit for detecting the rise and fall of the square edge, so they're not confused with the HCOMM.  The last two are called HCOMM (or human communications), the first two are for robot-to-robot communications.  The R2RCOM codes should be a mere 1 whole note away on the piano scale (and codes should be Huffman encoded for easier transmit and receive, possibly with redundancy).  Both HCOMM and R2R can be put in series to communicate larger amounts of meaning or data.  If an R2R tone is slow, either transmission is low-quality or it has changed to a HCOMM code (see below).
+Square waveforms for RCOM make it clearer but then you must specify the physical limit for detecting the rise and fall of the square edge, so they're not confused with the HCOMM.  The last two are called HCOMM (or human communications), the first two are for robot-to-robot communications.  The RCOM codes should be a mere 1 whole note away on the piano scale (and codes should be Huffman encoded for easier transmit and receive, possibly with redundancy).  Both HCOMM and RCOM can be put in series to communicate larger amounts of meaning or data.  If an RCOM tone is slow, either transmission is low-quality or it has changed to a HCOMM code (see below).
+
+DRAFT:  RCOM  should use silence only to designate an end to present transmission.  Hi and Low tones can continue to indicate multiple such tones.  This means that timing must be standardized across robots.  Note bene:  this issue suggests that longer messages are transmitted more often, but a properly coded Huffman set of tones that are updated would allow robots to have short messages.  A sentinel ACK tone would have to be many (~24 bits) long.
 
 Secondary audio codes are as follows:
 * an alternating series of rising and falling at the end of of a communication (question) or not (meaning "unknown" or frustration).
