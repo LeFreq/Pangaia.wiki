@@ -1,4 +1,4 @@
-Currency is created in the system by giving opinions, via a simple vote up or down.   This counts as the individual unit of '''work''' and is ''real'' value. you get "paid for" in the new units.  I say "paid" in quotes because the currency is like play currency in a monopoly game -- it's meant to stay in the game, not get used or traded outside of it.
+Currency is created in the system by giving opinions, via a simple vote up or down.   This counts as the individual unit of '''work''' and is ''real'' value that you get "paid for" by marking your own game piece.  I say "paid" in quotes because the currency is like play currency in a monopoly game -- it's meant to stay in the game, not get used or traded outside of it.
 
 Because of this unit value of work, you cannot simply write "20pts" on a posted idea at once.  You must wait some PRIME number of seconds, before marking another vote (or count to yourself in intervals of the prime and mark it all at once -- but you must use a different prime number each time you use this technique).
 
