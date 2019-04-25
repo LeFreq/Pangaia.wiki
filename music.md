@@ -6,3 +6,6 @@
 * Massive Attack - Paradise Circus (Gui Boratto Remix)
 *The Chemical Brothers - Got To Keep On (Official Video)
 * fluke zion extended version (note: shared with JusticeLeague)
+* Julian Winding - The Demon Dance (From THE NEON DEMON OST)
+* Fischerspooner - Emerge
+* Soulwax - Krack
