@@ -4,3 +4,5 @@
 * The Doors – Riders On The Storm (Deep House Remix)
 * Body Rockers - I like the way you move
 * Massive Attack - Paradise Circus (Gui Boratto Remix)
+*The Chemical Brothers - Got To Keep On (Official Video)
+* fluke zion extended version (note: shared with JusticeLeague)
