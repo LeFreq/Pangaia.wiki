@@ -1,3 +1,5 @@
+Part of [[Hacking with the Tao]].
+
 Group variable declarations where they are used.  MinimizeDependencies though might mean you put all declarations at the top of your file so that ???
 ---
 Use asserts for testing invariants that would crash your program or your logic.
