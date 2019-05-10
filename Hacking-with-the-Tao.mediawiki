@@ -7,7 +7,7 @@ NOTE:  This has yet to be re-formatted....  Please help.
 [[STUB]] Need to integrate this knowledge:
 *A circle with four points: architecture, management, engineering, construction
 *These four ideals: modularity, readability, efficiency, correctness, 
-*Four quadrants of use:  epistemology, metaphysics, data-visual processing, math.
+*Four quadrants of use:  [[PositionOS:epistemology|]], metaphysics, data-visual processing, math.
 *on two axiis:  re-useabiltiy (readabie and modular); elegance (correct and efficient)
 *one-meta:  Zen.
 
