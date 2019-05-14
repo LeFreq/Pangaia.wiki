@@ -19,8 +19,9 @@ Secondary audio codes are as follows:
 * a dit dit dit (binary 1 or 0) for minor "tsk" alerts (your mug is misplaced).  If low, then do something about it is suggested.  If high, then simple courtesy alert.
 * a dit dit dit <blank> dit dit dit for alerts that need your attention that come from a higher priority command.  The faster the series the higher the alert level.
 * a dash dash dash for "no can do".
-* rise then fall:  "oh oh"
+* slow rise then fall:  "oh oh"
 * fall then rise: "do you think so?"
+* fast rise then fall:  "attention! Hey!"
 
 They have a low-power mode which keeps power only sufficient for listening for voice activation.
 
