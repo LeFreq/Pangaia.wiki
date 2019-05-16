@@ -7,4 +7,4 @@ But if you find a doll in the sea of infinity, because of the amount of order ne
 
 But if you find ''two'' such dolls in the sea of infinity, have you not found something much more improbable?  For if the space was infinite, then is not the probability of finding something ''again'' nearly zero?  So one can say with some certainty that the probability of the universe and it`s consistency is nearly zero.
 
-I = - p<sub>i</sub> log<sub>2</sub> p<sub></sub>
+I = - p<sub>test</sub> log<sub>2</sub> p<sub>test</sub>
