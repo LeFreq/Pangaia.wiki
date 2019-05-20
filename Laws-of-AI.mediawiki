@@ -22,6 +22,6 @@ Aeons of robotics:
 # Third aeon:  consciousness or action with the data, can answer own questions.  HAL of 2001: Space Odyssey
 # Fourth aeon:  Complex motion, based on self-learning, C3PO
 # Fifth aeon:  fully humanoid:  including digestion, has olfactory system.  "Data" of Star Trek
-
+# A rejected "sixth" aeon of robotics that include emotion and feelings is rejected because you're no longer building robots, but living beings.
 
 Third aeon is marked by question generation, there's a lack of perfect fit in to a network of a piece of data (like neurotransmitter)
