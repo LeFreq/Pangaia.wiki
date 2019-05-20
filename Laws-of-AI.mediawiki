@@ -17,7 +17,11 @@ LAWS of AI:
 #For vision, each light at any pixel fades but turns into "food" which gets sensed in a different fashion, leaving change as the primary element.  That means there are two dimensions to visual data: fixed light sources and moving ones (deltas between neurons).
 ----
 Aeons of robotics:
-# First aeon:  sorting data into knowledge.  Queryable by a master.  Simple motion based on hand-coded rules. ANN with back-prop learning.
-# Second aeon:  consciousness or action with the data, can answer own questions.  HAL of 2001: Space Odyssey
-# Third aeon:  Complex motion, based on self-learning, C3PO
-# Fourth aeon:  fully humanoid:  including digestion.  "Data" of Star Trek
+# First aeon: crude, generally hand-coded rule systems.  Expert systems.
+# Second aeon:  sorting data into knowledge.  Queryable by a master.  Simple motion based on hand-coded rules. ANN with back-prop learning.
+# Third aeon:  consciousness or action with the data, can answer own questions.  HAL of 2001: Space Odyssey
+# Fourth aeon:  Complex motion, based on self-learning, C3PO
+# Fifth aeon:  fully humanoid:  including digestion, has olfactory system.  "Data" of Star Trek
+
+
+Third aeon is marked by question generation, there's a lack of perfect fit in to a network of a piece of data (like neurotransmitter)
