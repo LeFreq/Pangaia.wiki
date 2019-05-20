@@ -24,7 +24,7 @@ Aeons of robotics:
 # Fifth aeon:  fully humanoid:  including digestion, has olfactory system.  "Data" of Star Trek
 # A rejected "sixth" aeon of robotics that include emotion and feelings is rejected because you're no longer building robots, but living beings.
 
-*What distinguishes first and second aeons is human or machine-made rules.
+*What distinguishes first and second aeons is human vs. machine-made rules.
 *The distinguishing feature between second and third aeons of AI is whether the rules have an additional dimension of activity due to recurrance and feedback from itself and the world at large.
 *Third and fourth aeon is marked by question generation, due to a lack of perfect fit in the network of a piece of data (like neurotransmitter)
 *Fourth and fifth aeon is marked by sensory ability capable of digesting its own levels of order, like olfactory.
