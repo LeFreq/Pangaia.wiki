@@ -21,7 +21,9 @@ Secondary audio codes are as follows:
 * a dash dash dash for "no can do".
 * slow rise then fall:  "oh oh"
 * fall then rise: "do you think so?"
-* fast rise then fall:  "attention! Hey!"
+* fast rise then fall:  "attention! Hey, you're getting my sensors dirty!"
+
+Roving robots may even emit sounds to communicate items identified, in order that a human might correct them during transit and update their neural net.
 
 They have a low-power mode which keeps power only sufficient for listening for voice activation.
 
