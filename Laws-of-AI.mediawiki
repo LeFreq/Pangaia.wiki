@@ -18,7 +18,7 @@ LAWS of AI:
 ----
 Aeons of robotics:
 # First aeon: crude, generally hand-coded rule systems.  Expert systems.
-# Second aeon:  sorting data into knowledge.  Queryable by a master.  Simple motion based on hand-coded rules. ANN with back-prop learning.
+# Second aeon:  sorting data into knowledge.  Queryable by a master.  Simple motion based on hand-coded rules. ANN with back-prop learning or simple self-generating, self-organizing systems.
 # Third aeon:  consciousness or action with the data, can answer own questions.  HAL of 2001: Space Odyssey
 # Fourth aeon:  Complex motion, based on self-learning, C3PO
 # Fifth aeon:  fully humanoid:  including digestion, has olfactory system.  "Data" of Star Trek
