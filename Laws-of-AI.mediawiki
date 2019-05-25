@@ -18,14 +18,14 @@ LAWS of AI:
 ----
 Aeons of robotics:
 # First aeon: crude, generally hand-coded rule systems.  Expert systems.  Hero of Heathkit.
-# Second aeon:  sorting data into knowledge.  Queryable by a master.  Simple motion based on hand-coded rules. ANN with back-prop learning or simple self-generating, self-organizing systems.
+# Second aeon:  sorting data into knowledge.  Some level of self-organization.  Simple motion based on hand-coded rules. ANN with back-prop learning or other self-generating, self-organizing systems.
 # Third aeon:  consciousness or action with the data, can answer own questions.  HAL of 2001: Space Odyssey
 # Fourth aeon:  Complex motion, based on self-learning, C3PO
 # Fifth aeon:  fully humanoid:  including digestion, has olfactory system.  "Data" of Star Trek
 # A rejected "sixth" aeon of robotics that include emotion and feelings is rejected because you're no longer building robots, but living beings.
 
-*What distinguishes first and second aeons is human vs. machine-made rules.
-*The distinguishing feature between second and third aeons of AI is whether the rules have an additional dimension of activity due to recurrance and feedback from itself and the world at large.
-*Third and fourth aeon is marked by question generation, due to a lack of perfect fit in the network of a clump of data. (like neurotransmitter)
-*Fourth and fifth aeon is marked by sensory ability capable of digesting its own levels of order, like olfactory.
-*Fifth and sixth aeon is marked by the distinction of machine vs. life.
+*What distinguishes first and second aeons is human vs. machine-made rules. (self-organization).
+*The distinguishing feature between second and third aeons of AI is whether the rules have an additional dimension of activity due to recurrance and feedback from itself and the world at large. (self-reflectance)
+*Third and fourth aeon is marked by question generation, due to a lack of perfect fit in the network of a clump of data. (like neurotransmitter).  Mind senses discord in data.
+*Fourth and fifth aeon is marked by sensory ability capable of digesting its own brand of order, like olfactory.
+*Fifth and sixth aeon is marked by the distinction of machine vs. life.  You've made life itself.
