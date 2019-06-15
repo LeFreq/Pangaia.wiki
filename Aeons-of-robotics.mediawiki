@@ -1,5 +1,5 @@
 Aeons of robotics:
-* Zeroth aeon: crude, generally hand-coded rule systems.  Expert systems.  Hero robot of Heathkit.
+* 0th aeon: crude, generally hand-coded rule systems.  Expert systems.  Hero robot of Heathkit.
 * First aeon:  sorting data into knowledge.  Some level of self-organization.  Simple motion based on hand-coded rules. ANN with back-prop learning and most present AI.
 * Second aeon:  self-generating, self-organizing networks of knowledge.  Recurrency: data feeding back into itself.  The present state of this project (previously called "ISAAC").
 * Third aeon:  consciousness or action with the data, can answer own questions.  HAL of 2001: Space Odyssey
