@@ -18,7 +18,9 @@ This builds the network.  Then, to add the interactive element:
 
 Data structure:  the fractal graph, but does one should use a meta-class?  No.
 ----
-See [[Laws of AI]].
+See also: 
+*[[Laws of AI]]
+*[[Aeons of Robotics]]
 ----
 eye hexagonal triplets --> clump into larger regions (fovea).  Peripheral areas apparently are grouped separately.
 
