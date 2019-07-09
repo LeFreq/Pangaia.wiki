@@ -85,6 +85,8 @@ A roaming robot can protect itself through evasion, diversion, negotiation, or a
 The robot should have a mechanism for righting itself or protecting from falls.  A pressurized sack can deploy to protect the robot from all sides and be pumped back into its location for re-use.
 
 An antennae can connect robot to its point of origin for returns, command updates, or software upgrades.
+
+Speaking robots can use extra abilities to replay events heard through the memories of the neural net.  They don't have to be limited to vocal chords.
 ----
 Range rovers, robots for helping county parks, for example:
 * fetch: collect logs/sticks, water, 
