@@ -3,7 +3,7 @@ Aeons of robotics:
 * Second aeon:  sorting data into new information.  Some level of self-organization.  Simple motion based on either hand-coded rules or simple feedback mechanisms. ANN with back-prop learning, subsumption architecture, and the present state of AI.
 * Third aeon:  self-generating, self-organizing networks of knowledge.  Recurrency: data feeding back into itself.  The present state of this project (formally named "ISAAC").
 * Fourth aeon:  consciousness or action with the data, can answer own questions.  HAL of 2001: Space Odyssey
-* Fifth aeon:  Complex motion allowing much more data gathering (and thereby organizing) capability, based on self-learning and proprioceptive-sensory feedback, C3PO
+* Fifth aeon:  Complex motion allowing much more data gathering (and thereby organizing) capability, based on self-learning and proprioceptive-sensory feedback, C3PO of Star Wars
 * Sixth aeon:  fully humanoid:  including digestion, has olfactory system.  "Data" of Star Trek
 * A rejected "seventh" aeon of robotics that include emotion and feelings is rejected because you're no longer building robots, but living beings.
 ----
