@@ -5,7 +5,7 @@ Aeons of robotics:
 * Fourth aeon:  consciousness or action with the data, can answer own questions.  HAL of 2001: Space Odyssey
 * Fifth aeon:  Complex motion allowing much more data gathering (and thereby organizing) capability, based on self-learning and proprioceptive-sensory feedback, C3PO of Star Wars
 * Sixth aeon:  fully humanoid:  including digestion, has olfactory system.  "Data" of Star Trek
-* A rejected "seventh" aeon of robotics that include emotion and feelings is rejected because you're no longer building robots, but living beings.
+* A rejected "seventh" aeon of robotics that includes emotion and feelings is rejected because you're no longer building robots, but living beings.
 ----
 *What distinguishes 1st and 2nd aeons is human vs. machine-made rules. (self-organization).
 *The distinguishing feature between 2nd and 3rd is the machine-made rules
