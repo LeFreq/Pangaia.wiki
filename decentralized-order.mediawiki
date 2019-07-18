@@ -5,4 +5,4 @@ There are three components:
 *[[user-ranking]], and
 *[[probabilistic chooser|probabilistic presentation]].
 
-Community members or outsiders can vote on every contribution ([[per-revision voting|per-item voting]]), up or down.  These votes get tabulated with registered users as [[user-ranking]].  Then, in order to prevent positive feedback loops from "first posts" or temporarily highest voted items, a [[probabilistic presentation]] algorithm is used to randomized the pages.
+Community members or outsiders can vote on every contribution ([[per-revision voting|per-item voting]]), up or down.  These votes get tabulated with registered users as [[user-ranking]].  Then, in order to prevent positive feedback loops from "first posts" or temporarily highest voted items, a [[probabilistic chooser]] algorithm is used to randomized the pages.
