@@ -10,3 +10,4 @@ Given the following items and vote percentages:
 
 The algorithm will display the last one at the top 10% of the time, allowing more votes to accumulate on an otherwise bottom post.
 
+See [[decentralized community ]]
