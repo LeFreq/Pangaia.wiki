@@ -1,4 +1,4 @@
-The powerful thing about this project is the solution to decentralized community management.  That means no editors (apart from abuse), no censorship, no preferences based on personal philosophies at all.
+The powerful thing about this project is the solution to decentralized, large-community management.  That means no editors (apart from abuse), no censorship, no preferences based on personal philosophies at all.
 
 There are three components:
 * [[per-revision voting|per-item voting]]
