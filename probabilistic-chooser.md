@@ -1,8 +1,8 @@
 In order to avoid positive feedback loops on first posts and temporarily highest ranked posts, page output is randomized based on an algorithm that rewards high posts without being deterministically based so that they're always first.
 
-This is explained in a gist:  probabilistic chooser.
+This is explained in a gist:  probabilistic chooser.  It basically uses the techniques in Genetic Algorithms for gene selection.
 
-Basically, given the following items and vote percentages:
+Given the following items and vote percentages:
 *"I'm the best!!": 40%
 *"This is really good": 30%
 *"I like this one": 20%
