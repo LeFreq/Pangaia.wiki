@@ -1,0 +1,3 @@
+Fractal modularity is a super powerful [[fractal graph|method of organizing]] complex data/functions.  It is a type of ontology and is shaped like a tree starting at some core, generic concept and branching out to more specialized functions with several layers.
+
+[[AI]] uses it to build higher cognitive structures starting from simple data input primitives and PositionOS uses it to form the perfect ontology of data structures for [[GOOP|OOP]].
