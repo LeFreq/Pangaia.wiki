@@ -16,7 +16,7 @@ In R2, there is a single red-blue circular light code.  When blue it is in acqui
 
 DRAFT:  RCOM  should use silence only to designate an end to present transmission.  Hi and Low tones can continue to indicate multiple such tones.  This means that timing must be standardized across robots.  Note bene:  this issue suggests that longer messages are transmitted more often, but a properly coded Huffman set of tones that are updated would allow robots to have short messages.  A sentinel ACK tone would have to be many (~24 bits) long.  Update:  No.  Silence could be used in the ACK tone and bracket an ACK standard used by all robots:  HI-LO when talking to humans, and LO-HI when ACK to another robot (RCOM). 
 
-Humans should repeat any non-lingual COM it believes the unit said (in human language) to cross-check for errors.
+Humans should repeat any non-lingual COM it believes the unit said (in human language) to cross-check for errors.  Non-lingual COM are for units who are task-driven.  Human language droids are for social, academic, business settings.
 
 Secondary audio codes are as follows:
 * an alternating series of rising and falling at the end of of a communication (question) or not (meaning "unknown" or frustration).
