@@ -95,3 +95,5 @@ Range rovers, robots for helping county parks, for example:
 * report:  shows log (tasks on queue), items uncategorized,
 * music: (apropos to tasks on hand, logs, ambient barometric pressure)
 * halt/clear report/clear tasks (with keyword):
+----
+A set of predicates form a constraint system for the robot to maneuver in the world.  Pattern matching allows new synthesis of ideas for the self-formation of new predicates.  These predicates remain tentative with a less than unity trust value.
