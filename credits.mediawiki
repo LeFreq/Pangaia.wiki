@@ -1,5 +1,7 @@
 There's some significant credit:
 
+* Cathy Nichols (introducing me to computers)
+* my mom (who told me that "computers are never wrong" -- that started some thinking on the subject)
 * Marvin Minsky and the MIT AI group
 * Rodney Brooks
 * Alan Newell and ?
