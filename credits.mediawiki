@@ -1,0 +1,10 @@
+There's some significant credit:
+
+* Marvin Minsky and the MIT AI group
+* Rodney Brooks
+* Alan Newell and ?
+* David? McCollough
+* Hopfield
+* Bayesian networks and expert systems, who?
+*neural networks and fuzzy logic, who?
+* Stanley Kubrick and 2001's HAL.
