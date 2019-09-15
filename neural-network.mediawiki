@@ -1,4 +1,4 @@
-So,
+So, should a clump
 
 Neuron:
 * action attribute
@@ -10,3 +10,5 @@ A meta-class for clumps which hold sub-objects within it.
 
 NeuronMeta(subneuronlist) => new object composed via inheritance of perce
  a struct or object containing action potential, possibly input list, output list
+
+Is-A vs. Has-A
