@@ -1,0 +1,12 @@
+So,
+
+Neuron:
+* action attribute
+* input list
+* output list
+* id
+
+A meta-class for clumps which hold sub-objects within it.
+
+NeuronMeta(subneuronlist) => new object composed via inheritance of perce
+ a struct or object containing action potential, possibly input list, output list
