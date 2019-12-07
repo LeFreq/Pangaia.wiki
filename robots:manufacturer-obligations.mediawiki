@@ -3,3 +3,7 @@ Since misbehaving robots can cause trouble within the law of other citizens, the
 This means training sets that set predicates for proper and lawful behaviors, like purchasing items before leaving a store, or honoring traffic signals.
 
 Manufacturers and owners must establish a verbal phrase to indicate the extreme end of "punishment", like "turned into tin cans" so that it can know the boundary of it`s liberty.  For the owners, this must be below the manufacture, something like "I will deactivate you.".
+
+----
+See also:
+* [[robots:world-view]]
