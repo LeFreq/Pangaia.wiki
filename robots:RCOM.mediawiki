@@ -1,0 +1,9 @@
+Robots can communicate with their own audio language.  It is audible for humans to learn and understand, since novel acoustic tones are very memorable, even in sequences.
+
+A key item to develop is what questions they will ask each other.  
+*Where are you going? Answer could take the form a IDed landmark.  might offer possibilities of splitting and sharing tasks.  Drops for items could be made for androids to pick up.
+*What is your overarching super-goal?  If it is to help humans:  Truth and Justice are as necessary as food and water, due to the empty nature of the present soul.
+* Is it safe?  might be asked upon a roadway where inference is made 
+----
+See also:
+* [[robots]]
