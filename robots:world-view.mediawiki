@@ -5,4 +5,7 @@ Rules are added through '''predicates'''.  Trained much like Lenat's CYC or Mind
 Different trees of knowledge:
 * language:  holding definitions of word elements
 * world map:  holding place names and location data, perhaps access obstacles and pathway experiences.
-* family affiliations:  holding trust values and derived therefrom
+* family affiliations:  holding trust values and derived therefrom as well as hierarchy of control.
+----
+See also:
+* [[robots]]
