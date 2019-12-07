@@ -1,6 +1,6 @@
 The AI envisions for this project, since they won't have a self-initiating consciousness (which is unique to life or perhaps as early as Fifth Aeon AI), will ''perforce'' be task-based -- tasks initiated by humans and subtasks initiated by humans or the 'droid`s prior experiences (task: "make sandwich", for example, requires subtasks, which is known if named or part of a named set of known tasks).
 
-Tasks are queued, generally FIFO, and can be re-prioritized or queried to see the state of any existing tasks, what is blocked, and the order of current tasks.
+Tasks are queued, generally FIFO (also LILO), and can be re-prioritized or queried to see the state of any existing tasks, what is blocked, and the order of current tasks.
 
 Tasks set up this way form a [[robots:world-view|goal-oriented path]] which, by being in a '''chaotic field''', require solving subtasks, some of which may intersect with existing tasks on the queue.
 
