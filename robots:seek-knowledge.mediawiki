@@ -1,4 +1,4 @@
-Robots can answer question from it's [[robots:world-view|knowledge base]] or, in absence of that, seek them.
+Robots can answer question from its [[robots:world-view|knowledge base]] or, in absence of that, seek them.
 
 Like tasks, seeking answers requires, honing definitions for answerability.  So, for example, a user might ask "Who is the head of Corusant?" and the droid can look it up (if known), seek clarification, or seek the knowledge from a programmable set of knowledge sources.
 
