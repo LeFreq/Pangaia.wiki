@@ -5,6 +5,8 @@ Humans will have to adapt to the special needs of robot assistants.  Androids ar
 *[[robots:variables|adjustable]]
 *offer basic communications
 
+Droids should repeat what they think you want before they store it [[robots:task list|on task]] or leave your vicinity, using an algorithm for restating things while saying them towards the "highest-likelihood wrong" while technically correct.
+
 A typical conversation might go like:
 H: Get me a drink from the bar.
 A: I don't know the word "bar".
