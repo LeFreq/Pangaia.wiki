@@ -1,0 +1,22 @@
+Humans will have to adapt to the special needs of robot assistants.  Androids are 
+*[[robots:task list|task-oriented]]
+*[[priority driven]]
+*[[robots:world-view|path finders]]
+*[[robots:variables|adjustable]]
+*offer basic communications
+
+A typical conversation might go like:
+H: Get me a drink from the bar.
+A: I don't know the word "bar".
+H: Get me a drink from the saloon.
+A: I don't know the word "saloon".
+H: Say the words you have for "places to drink".
+A: "Fountain", "_",...
+H:  That's the one.
+A:  Which is "the one"?
+H:  The last one. <Store:  the last one in a list is "the one">
+A: You would like a drink from _?
+H: Yes.
+A: The _ lists 42 drink on tab.  Would you like one of these?
+H: Yes, the milken sweater.
+A: 
