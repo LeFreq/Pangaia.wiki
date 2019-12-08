@@ -4,6 +4,7 @@ This means training sets that set predicates for proper and lawful behaviors, li
 
 Manufacturers and owners must establish a verbal phrase to indicate the extreme end of "punishment", like "turned into tin cans" so that it can know the boundary of it`s liberty.  For the owners, this must be below the manufacture, something like "I will deactivate you.".
 
+Rule of the road:  Smaller robots must yield to larger robots, but not necessarily humans.
 ----
 See also:
 * [[robots:world-view]]
