@@ -6,7 +6,9 @@ Tasks set up this way form a [[robots:world-view|goal-oriented path]] which, by 
 
 Combine this with the ability for droids to communicate and query each other in their own language, provides some very [[robots:RCOM|novel possibilities]] of accelerated development and social efficiency.
 
-This is why droids must have their identity printed on their housing or querable from a human, both model and serial number.  This latter should be registered, otherwise the activation of radio homing will not occur.  If users do not learn how to command them properly, this just becomes the loss of the buyer and the droid becomes free-ranging and programmable by the general, qualified user.
+This is why droids [[robots:laws|must]] have their identity printed on their housing or querable from a human, both model and serial number.  This latter should be registered, otherwise the activation of radio homing will not occur.  If users do not learn how to command them properly, this just becomes the loss of the buyer and the droid becomes free-ranging and programmable by the general, qualified user.
+
+Besides physical tasks, droids can [[robots:seek knowledge|seek knowledge]].
 ----
 See also:
 *[[robots:world-view]]
