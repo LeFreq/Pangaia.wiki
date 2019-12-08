@@ -8,7 +8,7 @@ Like R2D2, have 4 base audio codes (+ silence) and a multi-colored light output 
 * rising (affirm) 
 * falling (deny).  
 
-Square waveforms for RCOM make it clearer who the message is for. The last two are called HCOMM (or human communications), the first two are for robot-to-robot communications.  The RCOM codes should be a mere 1 whole note away on the piano scale (and codes should be Huffman encoded for easier transmit and receive, possibly with redundancy).  Both HCOMM and RCOM can be put in series to communicate larger amounts of meaning or data.  If an RCOM tone is slow, either transmission is low-quality or it has changed to a HCOMM code (see below).
+Square waveforms for [[robots:RCOM|]] make it clearer who the message is for. The last two are called [[robots:HCOMM|]] (or human communications), the first two are for robot-to-robot communications.  The RCOM codes should be a mere 1 whole note away on the piano scale (and codes should be Huffman encoded for easier transmit and receive, possibly with redundancy).  Both HCOMM and RCOM can be put in series to communicate larger amounts of meaning or data.  If an RCOM tone is slow, either transmission is low-quality or it has changed to a HCOMM code (see below).
 
 There may also be a light indicator bar which shows the level of non-matching input, where input expected did not meet input received when speaking to humans.  This will allow humans to attune themselves to the robot when speaking and know how much they were understood, since robots don't have facial gestures to communicate this as we do.
 
