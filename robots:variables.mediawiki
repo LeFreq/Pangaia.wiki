@@ -1,0 +1,9 @@
+Taking from the movie, Interstellar, several variables could be adjusted to change the personality of the droid.
+
+*Politeness level
+*Precision level
+*humor level
+*motor speed
+*voice speed
+*voice gender
+*language
