@@ -1,3 +1,3 @@
 Aeon 3:
 
-Tasks can be given to make the consiousness perform tasks.  Tasks are encoded in a graph of dependencies and places at the top of the mind of the AI.  When the AI builds the graph (by completing all subtasks), the match is made and the task complete.
+Tasks can be given to make the consciousness [[robots:task list|perform tasks]].  Tasks are encoded in a graph of dependencies and places at the top of the mind of the AI.  When the AI builds the graph (by completing all subtasks), the match is made and the task complete.
