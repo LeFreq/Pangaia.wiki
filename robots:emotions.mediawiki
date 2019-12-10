@@ -1,0 +1,8 @@
+Robots in this Aeon don't have emotions, but they have levels which correlate to emotional states.  Four axiis are tracked and encoded into color values to display from the droid.
+
+* battery (or life level):  Yellow axis
+* task conflict "stress": Red axis
+* confidence or certainty level:  Green axis
+* Idle state:  Blue axis
+
+Simulation of human emotions is not displayed (sadness, for example) but emoted through audio channel.
