@@ -1,4 +1,5 @@
 [[STUB]]
+This document the property of Calrissian Logic and Electronics.
 
 LAWS of AI:
 # '''An AI is minimally composed of an input source, a processor, an output source, and a teacher.'''  This is just the foundation on which to build.  If you're missing an input source, you can't learn anything.  If you don't have a processing layer, you can't correlate data.  If you don't have an output layer, you won't know if you're learning anything.  If you don't have a teacher, the system won't correct itself when things go wrong.
