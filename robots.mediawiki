@@ -41,6 +41,12 @@ Rules for Robots:
 #follow orders, except when it conflicts with #1.
 #self-presevation, except when it conflicts with #1 or #2
 
+Alternate:
+#Must obey orders of owner, except where they may harm a human.
+#Must obey orders of other humans and robots, except where they may conflict with #1.
+#Must protect itself, except where it conflicts with #1, #2.
+
+
 A preliminary attempt at The States Laws for Robot Manufactures and owners/users:
 #Each robot must have a unique name and respond when asked for it or be written clearly upon it.
 #Robots should not try to emulate humans to the extent that they could pass as such.  Further, they should not attempt to denote a gender.
