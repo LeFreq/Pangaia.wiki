@@ -1,11 +1,11 @@
 The key to making AI is to understand the fundamental dynamics information input and it's assemblage into higher orders of form.  The AI theorist has to answer four fundamental questions.
 
-[[Information Theory]] is key to understanding AI, as it deals with the quantification of knowledge.  This is a major breakthrough for AI.  Without this understanding, you are left with semantics and meaning and you can never get anywhere.
+[[Information Theory]] is key to understanding AI, as it deals with the quantification of knowledge.  Information is it`s base.  This is a major understanding for AI.  Without this understanding, you are left with semantics and meaning and you can never get anywhere.
 
 To AI researcher must ask and answer the following four questions:
 
 # A datum enters the arena of your neural net.  What event creates a new neuron?
-# Two data arrive closely linked in time.  What event links neurons together or modifies this connection?
+# Two data arrive close together in space/time.  What event links neurons together or modifies this connection?
 # Data repeats itself. What event groups neurons together to form a superneuron?
 # Action values reach past a threshold.  What event initiates output?
 
