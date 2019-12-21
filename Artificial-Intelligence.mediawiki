@@ -9,7 +9,7 @@ To AI researcher must ask and answer the following four questions:
 # Data repeats itself. What event groups neurons together to form a superneuron?
 # Action values reach past a threshold.  What event initiates output?
 
-XXX ^^^This is not what I want to write...
+XXX ^^^This is not what I would want to write.  Isn't there anyone that can fund a non-profit "hackerspace" for developing key ideas that would lead to new socio-economic value?
 
 This builds the network.  Then, to add another element:
 
