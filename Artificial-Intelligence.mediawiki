@@ -9,7 +9,9 @@ To AI researcher must ask and answer the following four questions:
 # Data repeats itself. What event groups neurons together to form a superneuron?
 # Action values reach past a threshold.  What event initiates output?
 
-This builds the network.  Then, to add the interactive element:
+XXXThis is not what I want to write...
+
+This builds the network.  Then, to add another element:
 
 * Neurons hold the light of consciousness.  How does these action potentials get encoded in the neural data structures?
 *Light propagates around as a flow in the network, splitting and reforming in a complex dynamic as it runs around the graph.  What event trips neurons into "firing"?
