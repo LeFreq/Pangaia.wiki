@@ -6,3 +6,5 @@ Robots in this Aeon don't have emotions, but they have levels which correlate to
 * Idle state:  Blue axis => high availability
 
 Simulation of human emotions is not displayed (sadness, for example) but emoted through audio channel.
+----
+Separately, there may be a light grid, corresponding to memory banks used or active (like the squares in r2d2 head).
