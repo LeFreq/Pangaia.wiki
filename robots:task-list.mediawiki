@@ -12,5 +12,8 @@ This is why droids [[robots:laws|must]] have their identity printed on their hou
 
 Besides physical tasks, droids can [[robots:seek knowledge|seek knowledge]].
 ----
+Possible or expected TDL:
+* math predicate logic:  There exist location in KnownDestinations such that Path1(location) => Goal1.
+----
 See also:
 *[[robots:world-view]]
