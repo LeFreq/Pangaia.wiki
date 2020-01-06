@@ -3,7 +3,7 @@ Droids come pre-trained with a sophisticated "world view": a basic knowledge of 
 Rules are added through '''predicates'''.  Trained much like Lenat's CYC or Mindpixel's database.  "To purchase something requires money."  Each keyword can be looked up in its own database of preprogrammed predicates until it reaches the leaves at the bottom of it`s language tree where no more data exist and the robot can query for clarification of the word used when either a word-conflict arises or an absence of knowledge.
 ----
 Different trees of knowledge:
-* language:  holding definitions of word elements
+* language:  holding an organized tree of linguistic knowledge, downto definitions of word elements.
 * world map:  holding place names and location data, perhaps access obstacles and pathway experiences.
 * family affiliations:  holding trust values and derived therefrom as well as hierarchy of control.
 * and specially:  it`s task list:  a prioritized list of things it has yet to accomplish (a tree once subtasks to accomplish are made)
