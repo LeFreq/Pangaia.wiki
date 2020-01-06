@@ -6,6 +6,7 @@ Different trees of knowledge:
 * language:  holding definitions of word elements
 * world map:  holding place names and location data, perhaps access obstacles and pathway experiences.
 * family affiliations:  holding trust values and derived therefrom as well as hierarchy of control.
+* and specially:  it`s task list:  a prioritized list of things it has yet to accomplish (a tree once subtasks to accomplish are made)
 ----
 If a robot is caught breaking a law by a human, the human can take over ownership of the unit (or be given to scavengers for reclaimation and re-use).  This new owner can re-program the units objectives.  The owners task list is wiped or reviewed beforehand to see what caused the malfunction (misprogramming by the owner).
 ----
