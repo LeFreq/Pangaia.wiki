@@ -15,25 +15,38 @@ Besides physical tasks, droids can [[robots:seek knowledge|seek knowledge]].
 Possible or expected TDL:
 * math predicate logic:  ∃ location ∈ Set(KnownDestinations) | Path1(location) ⇒ Goal(Task1).
 
-Possible values after ∀, ∃:
+Possible values after ∀, ∃ ("simple nouns"?):
 * location (or route?)
 * task
 * person
 * tool
 
-Possible values after ∈:
+Possible values after ∈ (compound nouns?):
 * known_locations
 * tasklist
 * known_people
 * available_tools
 
-Possible values after ⇒:
-* Goal is one of new_subtask, new_tool, new_route, 
+These can be idempotent or lists of idempotent objects
+Example:
+* for_all Tasks, there_is_a Route toattain Goal.
 
-The robot arranges it's task list, from it's unordered human input to conform to this language.
+
+Possible values after ⇒:
+* Goal >is one of:< new_subtask, new_tool, new_route, person
+
+The robot arranges it`s task list, from it`s unordered human input to conform to this language.
 
 other math predicate symbols:
-∀∪∧∨¬
+* for_all : ∀
+* there_exists_a: ∃
+* x in X:  x ∈ X
+* such_that: |
+* union: ∪
+* and: ∧
+* or: ∨
+* not: ¬
+* to_attain: ⇒
 ----
 See also:
 *[[robots:world-view]]
