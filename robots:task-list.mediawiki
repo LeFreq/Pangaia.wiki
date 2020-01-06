@@ -18,8 +18,17 @@ Possible or expected TDL:
 Possible values after ∀, ∃ (idems):
 * location (or route?)
 * task
-* person
-* tool
+* intelligent object: a person (or "feeling" thing)
+* another droid
+* tool or an identifier of a tool (like a barcode; to give detail on tools for pleasing owners)
+
+Locations are starting points for routes.
+A Person can make a Tool.
+An intelligent object (robot or person) can be a tool.
+
+Stating an idem returns the set that composes it. 
+
+Following the [[Rule of Four]], there is a plus and minus one to the list:  goals and sensory input.
 
 Possible values after ∈ (idemsets):
 * known_locations
