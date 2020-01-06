@@ -1,4 +1,6 @@
-The AI envisioned for this project, since they won't have a self-initiating consciousness (which is unique to life or perhaps as early as Fifth Aeon AI), will ''perforce'' be task-based -- tasks initiated by humans and subtasks initiated by humans or the 'droid`s prior experiences (task: "make sandwich", for example, requires subtasks, which is known if named or part of a named set of known tasks).
+The AI envisioned for this project, since they won't have a self-initiating consciousness (which is unique to life or perhaps as early as Fifth Aeon AI), will ''perforce'' be task-based -- tasks initiated by humans and subtasks initiated by humans or the 'droid`s prior experiences (task: "make sandwich", for example, requires subtasks, which is known if named or part of a named set of known tasks).  Intelligent robots won't take the place of companionship so the only real use is as a task-servant.
+
+A task-based language is envisioned.
 
 Tasks are queued, generally FIFO (also LILO), and can be re-prioritized or queried to see the state of any existing tasks, what is blocked, and the order of current tasks.
 
