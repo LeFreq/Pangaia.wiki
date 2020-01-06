@@ -13,7 +13,27 @@ This is why droids [[robots:laws|must]] have their identity printed on their hou
 Besides physical tasks, droids can [[robots:seek knowledge|seek knowledge]].
 ----
 Possible or expected TDL:
-* math predicate logic:  There exist location in KnownDestinations such that Path1(location) => Goal1.
+* math predicate logic:  ∃ location ∈ Set(KnownDestinations) | Path1(location) ⇒ Goal(Task1).
+
+Possible values after ∀, ∃:
+* location (or route?)
+* task
+* person
+* tool
+
+Possible values after ∈:
+* known_locations
+* tasklist
+* known_people
+* available_tools
+
+Possible values after ⇒:
+* Goal is one of new_subtask, new_tool, new_route, 
+
+The robot arranges it's task list, from it's unordered human input to conform to this language.
+
+other math predicate symbols:
+∀∪∧∨¬
 ----
 See also:
 *[[robots:world-view]]
