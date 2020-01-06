@@ -15,19 +15,19 @@ Besides physical tasks, droids can [[robots:seek knowledge|seek knowledge]].
 Possible or expected TDL:
 * math predicate logic:  ∃ location ∈ Set(KnownDestinations) | Path1(location) ⇒ Goal(Task1).
 
-Possible values after ∀, ∃ ("simple nouns"?):
+Possible values after ∀, ∃ (idems):
 * location (or route?)
 * task
 * person
 * tool
 
-Possible values after ∈ (compound nouns?):
+Possible values after ∈ (idemsets):
 * known_locations
 * tasklist
 * known_people
 * available_tools
 
-These can be idempotent or lists of idempotent objects
+"Idems" are idempotent or a list of such idems.
 Example:
 * for_all Tasks, there_is_a Route toattain Goal.
 
