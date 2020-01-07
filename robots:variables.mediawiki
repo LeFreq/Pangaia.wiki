@@ -2,7 +2,7 @@ Taking from the movie, Interstellar, several variables could be adjusted to chan
 
 *'''[[robots:store and acquire knowledge|inquisitiveness]]''':  0.0 - 1.0; set to 0 will guess on all unknowns that user has not explicitly told.  1.0=ask on all unknowns.
 *'''curiosity''':  how much to acquire knowledge outside [[robots:task-list]].  0.0 - 1.0 (1.0: allow tasks to complete "randomly" as experiences dictate, child-like setting)
-*'''vagary''':  how much certainty to assign to a language item upon first use.  0.0 - 1.0 (1.0: assume word is understood at first encounter, really a function of TRUST(SPEAKER)).
+*?'''vagary''':  how much certainty to assign to a language item upon first use.  0.0 - 1.0 (1.0: assume word is understood at first encounter, really a function of TRUST(SPEAKER)).
 *'''politeness''' or "task-completion vs. tension-avoidance":  1.0 (ignore tasks when possible to avoid tension) to -1.0 (tasks only, no politeness).  0 => ignore tasks only when energy level sufficient to provide politeness
 * '''submissiveness''':  0.0 - 1.0; how much to ignore input from others when path-to-completion exists (could depend on amount of ambiguity at completion-node. @0.0 ambiguity and submission of 1.0 puts it right in the middle of '''listening''' vs. '''performing''' in the [[robots:basics|robot thought cycle]].  Assume '''perform''' until utterance is heard that could modify task).
 *'''required accuracy''':  how much energy/time to expend to cross-check all matches with other knowledge available during interactions.  When accuracy=1.0, time is spent on acquiring data until all words and tasks have vagary=0.0.  If accuracy=0.0, then the first match is used.
