@@ -7,6 +7,8 @@ Manufacturers and owners must establish a verbal phrase to indicate the extreme 
 Rule of the road:  Smaller robots must yield to larger robots, but not necessarily humans.
 
 Robots could also give up their "wisdom phrase" if asked.  This is the highest valued insight that the unit has figured out.  A smaller robot, blocked by a larger one, could ask what their highest wisdom aphorism is.   "Humans are sometimes wrong" is an example of one.
+
+Self-repairing robots can have redundant systems and mechanisms for replacing bad parts.  See [[robots:self-healing]].
 ----
 See also:
 * [[robots:world-view]]
