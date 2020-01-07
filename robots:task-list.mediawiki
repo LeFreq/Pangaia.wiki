@@ -12,50 +12,8 @@ This is why droids [[robots:laws|must]] have their identity printed on their hou
 
 Besides physical tasks, droids can [[robots:seek knowledge|seek knowledge]].
 ----
-Possible or expected TDL:
-* math predicate logic:  ∃ location ∈ Set(KnownDestinations) | Path1(location) ⇒ Goal(Task1).
+Possible or expected [[robots:store and acquire knowledge|TDL]].
 
-Possible values after ∀, ∃ (idems):
-* location (or route?)
-* task
-* intelligent object: a person (or "feeling" thing)
-* another droid
-* tool or an identifier of a tool (like a barcode; to give detail on tools for pleasing owners)
-
-Locations are starting points for routes.
-A Person can make a Tool.
-An intelligent object (robot or person) can be a tool.
-
-Stating an idem returns the set that composes it. 
-
-Following the [[Rule of Four]], there is a plus and minus one to the list:  goals and sensory input.
-
-Possible values after ∈ (idemsets):
-* known_locations
-* tasklist
-* known_people
-* available_tools
-
-"Idems" are idempotent or a list of such idems.
-Example:
-* for_all Tasks, there_is_a Route toattain Goal.
-
-
-Possible values after ⇒:
-* Goal >is one of:< new_subtask, new_tool, new_route, person
-
-The robot arranges it`s task list, from it`s unordered human input to conform to this language.
-
-other math predicate symbols:
-* for_all : ∀
-* there_exists_a: ∃
-* x in X:  x ∈ X
-* such_that: |
-* union: ∪
-* and: ∧
-* or: ∨
-* not: ¬
-* to_attain: ⇒
 ----
 See also:
 *[[robots:world-view]]
