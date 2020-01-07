@@ -1,12 +1,14 @@
-Android starts with one task:  match owner
+Android starts with one task:  FIND_OWNER.  The
 
-When task-list is empty, android enters primary "thought cycle" which means "acquire knowledge" (when [[robot:variables|curiosity]] > 0) or "find owner".
 
-If Owner variable is empty, add to task-list: acquire owner.
 
-Find-owner => if owner then goto owner, else aquire-owner.
+When task-list is empty, android enters primary "thought cycle" which means ACQUIRE_KNOWLEDGE (when [[robot:variables|curiosity]] > 0) or FIND_OWNER.
 
-Acquire-owner task:  if person visible ask: "Hello, are you my owner?"
+If Owner variable is empty, add to task-list: ACQUIRE-OWNER.
+
+FIND_OWNER => if OWNER then goto(OWNER), else ACQUIRE_KNOWLEDGE(find_owner).  Constructive, non-recursive operation.
+
+find_owner:  if person visible ask: "Hello, are you my owner?".   if YES, then task_complete(FIND_OWNER), else ACQUIRE_KNOWLEDGE
 
 Android '''thought cycle''' is one of:  '''acquire''' (receive input) -> '''ruminate''' (match with prior inputs or ask) -> '''printing''' (store knowledge in new nodes) -> '''return''' (back to acquiring or check tasks list if no inputs)
 
