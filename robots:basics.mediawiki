@@ -1,12 +1,16 @@
-ENQUEUE(FIND_OWNER)
+To avoid robots roaming around (more-or-less) uselessly and expending energy, units must have an OWNER.  If ¬OWNER, then =>OWNER.
 
-Android starts with one task (TASK_LIST):  FIND_OWNER
+(NOTE: =>, →, ENQUEUE are the same:  add to TASK_LIST.)
 
-=> "implies" ENQUEUE
+This implies that androids start with one task on their TASK_LIST:  =>OWNER (equivalent to "find owner!")
+
+! means imperative, ? means question, "." means store predicate, has an implied "to me" appended to it (may store as datum about SPEAKER), or is person-centric irrelevant to TASK_LIST.  Each SPEAKER has a trust_level.  Unit can use SPEAKER predicates with modifier of trust_level.  If SPEAKER is OWNER, then trust_level starts at 100% or 1.0.
+
+If trust_level results in DAMAGE, then trust_level *= doubtof(person).
 
 When ¬TASK_LIST, android enters primary thought cycle:  either ACQUIRE_KNOWLEDGE (when [[robots:variables|curiosity]] > 0) or FIND_OWNER.
 
-If Owner variable is empty, add to task-list: ACQUIRE-OWNER.
+
 
 FIND_OWNER => if OWNER then goto(OWNER), else ACQUIRE_KNOWLEDGE(find_owner).  Constructive, non-recursive operation.
 
