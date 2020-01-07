@@ -8,6 +8,8 @@ Radio feedback, if subscribed, can give droids access to a well-categorized, han
 * Geographical and building data
 
 In absence of using these, droids can be told about library sources (digital archives), knowledgeable individuals or specialized droids.
+
+Droids can be set for their level of [[robots:variables|inquisitiveness]].  For example, to ask on every unrecognized item to ask only task list has an ambiguity to never:  just guess everytime.
 ----
 Droids store knowledge in the language of math's 
 
