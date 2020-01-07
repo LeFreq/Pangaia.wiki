@@ -9,6 +9,13 @@ Radio feedback, if subscribed, can give droids access to a well-categorized, han
 
 In absence of using these, droids can be told about library sources (digital archives), knowledgeable individuals or specialized droids.
 ----
+Droids store knowledge in the language of math's 
+
+Symbols:
+* Biconditional (if and only if): ↔
+* conjunction: ^:
+* →
+XXXstub
 Knowldge is stored using predicate calculus (ex. ∃ location ∈ Set(KnownDestinations) | Path1(location) ⇒ Goal(Task1)).
 
 Possible values after ∀, ∃ (idems):
