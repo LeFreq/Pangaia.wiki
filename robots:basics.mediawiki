@@ -8,7 +8,7 @@ Find-owner => if owner then goto owner, else aquire-owner.
 
 Acquire-owner task:  if person visible ask: "Hello, are you my owner?"
 
-Android '''thought cycle''' is one of:  '''acquire''' (receive input) -> '''ruminate'' (match with prior inputs or ask) -> '''printing''' (store knowledge in new nodes) -> '''return''' (back to acquiring or check tasks list if no inputs)
+Android '''thought cycle''' is one of:  '''acquire''' (receive input) -> '''ruminate''' (match with prior inputs or ask) -> '''printing''' (store knowledge in new nodes) -> '''return''' (back to acquiring or check tasks list if no inputs)
 
 Owner is buyer unless unit has broken a law, then the owner is empty until new owner is set.
 
