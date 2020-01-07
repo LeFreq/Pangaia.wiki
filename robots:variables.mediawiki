@@ -6,6 +6,7 @@ Taking from the movie, Interstellar, several variables could be adjusted to chan
 *'''politeness''' or "task-completion vs. tension-avoidance":  1.0 (ignore tasks when possible to avoid tension) to -1.0 (tasks only, no politeness).  0 => ignore tasks only when energy level sufficient to provide politeness
 * '''submissiveness''':  0.0 - 1.0; how much to ignore input from others when path-to-completion exists (could depend on amount of ambiguity at completion-node. @0.0 ambiguity and submission of 1.0 puts it right in the middle of '''listening''' vs. '''performing''' in the [[robots:basics|robot thought cycle]].  Assume '''perform''' until utterance is heard that could modify task).
 *'''required accuracy''':  how much energy/time to expend to cross-check all matches with other knowledge available during interactions.  When accuracy=1.0, time is spent on acquiring data until all words and tasks have vagary=0.0.  If accuracy=0.0, then the first match is used.
+*'''protectiveness''':  ratio of inquisitiveness to protection from others.  1.0 = take no damage when possible, 0.0 accept damage if tasks get completed.  ???this shoudl be computed based on value of unit to value of tasks.
 *humor level
 *motor speed
 *voice speed
