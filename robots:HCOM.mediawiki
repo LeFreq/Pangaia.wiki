@@ -1,6 +1,6 @@
 Humans will have to adapt to the special needs of robot assistants.  Androids are 
 *[[robots:task list|task-oriented]] (first:  assist humans)
-*[[robots:store and acquire knowledge]]
+*[[robots:store and acquire knowledge|carriers of knowledge]]
 *[[robots:world-view|path finders]] (which can lead to inventiveness)
 *[[robots:HCOM|offer basic communications]]
 *[[robots:variables|adjustable]]
