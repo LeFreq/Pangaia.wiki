@@ -1,7 +1,7 @@
 Humans will have to adapt to the special needs of robot assistants.  Androids are 
 *[[robots:task list|task-oriented]]
 *[[priority driven]]
-*[[robots:world-view|path finders]]
+*[[robots:world-view|path finders]] (which can lead to inventiveness)
 *[[robots:variables|adjustable]]
 *offer basic communications
 
@@ -22,3 +22,5 @@ H: Yes.
 A: The _ lists 42 drink on tab.  Would you like one of these?
 H: Yes, the milken sweater.
 A: 
+
+Humans could consider communicating to droids using a musical flute to imitate the droid's [[robots:RCOM]].
