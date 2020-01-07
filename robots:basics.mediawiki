@@ -4,7 +4,7 @@ Android starts with one task (TASK_LIST):  FIND_OWNER
 
 => "implies" ENQUEUE
 
-When ¬TASK_LIST, android enters primary thought cycle:  either ACQUIRE_KNOWLEDGE (when [[robot:variables|curiosity]] > 0) or FIND_OWNER.
+When ¬TASK_LIST, android enters primary thought cycle:  either ACQUIRE_KNOWLEDGE (when [[robots:variables|curiosity]] > 0) or FIND_OWNER.
 
 If Owner variable is empty, add to task-list: ACQUIRE-OWNER.
 
