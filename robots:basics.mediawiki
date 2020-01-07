@@ -1,4 +1,4 @@
-To avoid robots roaming around (more-or-less) uselessly and expending energy, units must have an OWNER.  If ¬OWNER, then =>OWNER.
+To avoid robots roaming around (more-or-less) uselessly and expending energy, units must have an OWNER.  If ¬OWNER, then =>OWNER.  Since a variable slot should never be empty, if at any-time variables are NULL, then => implies add to task list.
 
 (NOTE: =>, →, ENQUEUE are the same:  add to TASK_LIST.)
 
