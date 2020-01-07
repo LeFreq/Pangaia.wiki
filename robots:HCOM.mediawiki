@@ -1,9 +1,9 @@
 Humans will have to adapt to the special needs of robot assistants.  Androids are 
-*[[robots:task list|task-oriented]]
-*[[priority driven]]
+*[[robots:task list|task-oriented]] (first:  assist humans)
+*[[robots:store and acquire knowledge]]
 *[[robots:world-view|path finders]] (which can lead to inventiveness)
+*[[robots:HCOM|offer basic communications]]
 *[[robots:variables|adjustable]]
-*offer basic communications
 
 Droids should repeat what they think you want before they store it [[robots:task list|on task]] or leave your vicinity, using an algorithm for restating things while saying them towards the "highest-likelihood wrong" while technically correct.
 
