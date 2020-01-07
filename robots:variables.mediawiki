@@ -1,6 +1,8 @@
 Taking from the movie, Interstellar, several variables could be adjusted to change the personality of the droid.
 
 *Politeness level
+*[[robots:seek and acquire knowledge|Inquisitiveness]]:  set to 0 will guess on all unknowns that user has not explicitly told.
+*service level:  how much to acquire knowledge outside task list or other commands. 
 *Precision level
 *humor level
 *motor speed
