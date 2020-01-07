@@ -15,3 +15,4 @@ Taking from the movie, Interstellar, several variables could be adjusted to chan
 Private:
 * Owner trust maximum: +0.0 - 1.0.
 
+Different units can start with a different owner trust value, based on the projected expertise of the owner, given the model they buy.  
