@@ -10,7 +10,7 @@ Combine this with the ability for droids to communicate and query each other in 
 
 This is why droids [[robots:laws|must]] have their identity printed on their housing or querable from a human, both model and serial number.  This latter should be registered, otherwise the activation of radio homing will not occur.  If users do not learn how to command them properly, this just becomes the loss of the buyer and the droid becomes free-ranging and programmable by the general, qualified user.
 
-Besides physical tasks, droids can [[robots:seek knowledge|seek knowledge]].
+Besides physical tasks, droids can [[robots:seek and acquire knowledge]].
 ----
 Possible or expected [[robots:store and acquire knowledge|TDL]].
 
