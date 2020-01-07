@@ -16,7 +16,7 @@ FIND_OWNER => if OWNER then goto(OWNER), else ACQUIRE_KNOWLEDGE(find_owner).  Co
 
 find_owner:  if person visible ask: "Hello, are you my owner?".   if YES, then task_complete(FIND_OWNER), else ACQUIRE_KNOWLEDGE
 
-Android '''thought cycle''' is one of:  '''acquire''' (receive input) -> '''ruminate''' (match with prior inputs or ask) -> '''printing''' (store knowledge in new nodes) -> '''return''' (back to acquiring or check tasks list if no inputs)
+Android '''thought cycle''' is one of:  '''acquire''' (receive input) -> '''ruminate''' (match with prior inputs or ask; i.e. "ascertain") -> '''printing''' (store knowledge in new nodes) -> '''return''' (back to acquiring or check tasks list if no inputs)
 
 Owner is buyer unless unit has broken a law, then the owner is empty until new owner is set.
 
