@@ -1,8 +1,12 @@
-To avoid robots roaming around (more-or-less) uselessly and expending energy, units must have an OWNER.  If ¬OWNER, then =>OWNER.  Since a variable slot should never be empty, if at any-time variables are NULL, then => implies add to task list.
+To avoid robots roaming around (more-or-less) uselessly and expending energy, units must have an OWNER.  OWNER slot begins empty, ∅.
+
+As in the C computer language, ¬∅ = T.
+
+If ¬''variable_name'', => ''variable_name''.  Since a variable slot should never be empty, if at any-time variables is ∅, then =>''variable_name'' implies "add to task list".
 
 (NOTE: =>, →, ENQUEUE are the same:  add to TASK_LIST.)
 
-This implies that androids start with one task on their TASK_LIST:  =>OWNER (equivalent to "find owner!")
+This implies that androids start with an implicit task on their TASK_LIST:  =>OWNER (equivalent to "find owner!")
 
 ! means imperative, ? means question, "." means store predicate, has an implied "to me" appended to it (may store as datum about SPEAKER), or is person-centric irrelevant to TASK_LIST.  Each SPEAKER has a trust_level.  Unit can use SPEAKER predicates with modifier of trust_level.  If SPEAKER is OWNER, then trust_level starts at 100% or 1.0.
 
