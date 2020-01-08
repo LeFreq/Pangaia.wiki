@@ -1,10 +1,8 @@
 To avoid robots roaming around (more-or-less) uselessly and expending energy, units must have an OWNER.  OWNER slot begins empty, ∅.
 
-As in the C computer language, ¬∅ = T.
-
-If ¬''variable_name'', => ''variable_name''.  Since a variable slot should never be empty, if at any-time variables is ∅, then =>''variable_name'' implies "add to task list".
-
-(NOTE: =>, →, ENQUEUE are the same:  add to TASK_LIST.)
+Since a variable slot should never be empty, if at any-time a variable is ∅, then =>''variable_name'' implies "add to task list".  If ¬''variable_name'', => ''variable_name''.  In other words, one of the implicit purposes of any unit, is to turn the Unknown into the Known.
+[[STUB]]
+(NOTE: =>, →, ENQUEUE are the same:  add to TASK_LIST. Also, like the C computer language, ¬∅ = T.)
 
 This implies that androids start with an implicit task on their TASK_LIST:  =>OWNER (equivalent to "find owner!")
 
@@ -12,12 +10,11 @@ This implies that androids start with an implicit task on their TASK_LIST:  =>OW
 
 If trust_level results in DAMAGE, then trust_level *= doubtof(person).
 
-When ¬TASK_LIST, android enters primary thought cycle:  either ACQUIRE_KNOWLEDGE (when [[robots:variables|curiosity]] > 0) or FIND_OWNER.
+When ¬TASK_LIST, android enters primary thought cycle:  either ACQUIRE(KNOWLEDGE) (when [[robots:variables|curiosity]] > 0) or FIND(OWNER).
 
+FIND(OWNER) => if OWNER then goto(OWNER), else ACQUIRE(Owner).  Constructive, non-recursive operation.
 
-
-FIND_OWNER => if OWNER then goto(OWNER), else ACQUIRE_KNOWLEDGE(find_owner).  Constructive, non-recursive operation.
-
+For any operation FIND(x), x in facts:  the android can ask "What is x? or Where do I find out about x'?"
 find_owner:  if person visible ask: "Hello, are you my owner?".   if YES, then task_complete(FIND_OWNER), else ACQUIRE_KNOWLEDGE
 
 Android '''thought cycle''' is one of:  '''acquire''' (receive input) -> '''ascertain''' (match with prior inputs or ask) -> '''store''' (create new nodes/memory) -> '''return''' (back to acquiring or check TASK_LIST if no inputs)
