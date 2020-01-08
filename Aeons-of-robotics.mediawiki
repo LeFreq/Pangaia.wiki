@@ -1,4 +1,4 @@
-Androids are differentiated from robots by having a level of intelligence that maps to the sophistication of their mechanical hardware and an intention to relate to humans.  This is to contrast androids with highly articulated robots used in manufacturing which don't have a corresponding feedback-based intelligence.  Only the first aeon could be considered "robotic" in this sense.
+Androids are differentiated from robots by having a level of sensory ability that maps to the sophistication of their mechanical output, making it relatable to humans.  This is to contrast androids with highly-articulated robots used in manufacturing that don't have a corresponding feedback-based intelligence.  Only the first aeon could be considered "robotic" in this sense.
 
 Android Aeons:
 * '''First aeon''': Crude, hand-coded rule systems.  Hero robot of Heathkit.
