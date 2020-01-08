@@ -28,3 +28,5 @@ Modes:
 * '''returning''': task complete
 
 These are the meta-modes related to the primary '''thought cycle'''.
+
+When there is a conflict between one stored predicate and another, the android must ask for clarification or use the predicate with the highest trust value.
