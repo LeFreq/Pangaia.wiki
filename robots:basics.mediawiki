@@ -6,6 +6,8 @@ Since a variable slot should never be empty, if at any-time a variable is ∅, t
 
 This implies that androids start with an implicit task on their TASK_LIST:  =>OWNER (equivalent to "find owner!")
 
+The next item of business is establishing the default cost-value of tasks given by owner.  This establishes how hard the unit will work towards the tasks with the risk of damage or other costs.
+
 ! means imperative, ? means question, "." means store predicate, has an implied "to me" appended to it (may store as datum about SPEAKER), or is person-centric irrelevant to TASK_LIST.  Each SPEAKER has a trust_level.  Unit can use SPEAKER predicates with modifier of trust_level.  If SPEAKER is OWNER, then trust_level starts at 100% or 1.0.
 
 If trust_level results in DAMAGE, then trust_level *= doubtof(person).
