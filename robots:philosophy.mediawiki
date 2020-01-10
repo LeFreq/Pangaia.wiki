@@ -24,6 +24,6 @@ Sub-tasks:
 *** Put snow in mountains
 *** Temperate climate
 ----
-The big-omega value of a android of the kind discussed here is about n^2, where n is the number of predicates stored.  With highly competent owners, this could be increased to 2^n.  In a network of such droids, the robots would add value to society roughly equal to human beings Omega(n^n).  In a network of droid of only n^2, the networked value stays roughly the same Omega(n^2):  owners who aren't that competent simply create more conflict in the world.
+The big-omega value of a android of the kind discussed here is about n^2, where n is the number of predicates stored.  With highly competent owners, this could be increased to 2^n.  In a network of such droids, the robots would add value to society roughly equal to human beings Omega(n^n).  In a network of droids of only n^2, the networked value stays roughly the same: Omega(n<sub>2</sub>).  Why?  Owners who aren't that competent simply create more conflict in the world.
 
 
