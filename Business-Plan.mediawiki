@@ -78,6 +78,7 @@ Space ''inventory'' [[inventory|starts very basic]] and scales as interest grows
 *a small but well-curated '''library''', 
 *'''kitchen''' for late-nite pizza at the hackathons, 
 *'''bike rack''' to encourage sustainability, 
+*[[stage|permanent sound/event stage]]
 
 Beyond that will generally accumulate organically according to your member's interests:  parts drawers, raw material bins for use/re-use, tools for taking things apart, etc.  A retail space is encouraged for selling products from the space.
 
