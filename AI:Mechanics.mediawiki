@@ -1,0 +1,5 @@
+Androids aren't limited to human-type actuators, even though they've proven quite versatile and useful to us.  
+
+One can imagine a giant, intelligent excavator, for example, whose limbs have diggers and extend into the ground, such that if you've programmed in constraints of what not to do, you can merely say, "route these cables from point A to point B." and it will invent a route that honors all of your constraints.
+
+For personal use, there could be... stub: see [[robots:basics]].
