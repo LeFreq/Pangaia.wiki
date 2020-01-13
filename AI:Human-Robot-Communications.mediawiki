@@ -1,0 +1,1 @@
+Since androids don't have to speak human language in order to communicate to other [[robots:RCOM|robots]] or even humans, there are new ways to explore communications with robots.
