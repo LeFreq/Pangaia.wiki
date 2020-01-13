@@ -4,7 +4,7 @@ There are some elite possibilities for robot assistants in the New World Order. 
 
 Robots can be made to communicate more efficiently than humans, like R2D2 -- no redundancy, perfect accuracy, clear audio from electronics.  Human then can be challenged to learn this language.  Robots don't need the semantic undertones and linguistic redundancy that human vocalization uses to get a fix on what we mean when we talk to each other.  So keep it simple and use audio tones, which humans can decode quite efficiently without the excess time required to make robots speak like people.
 
-Like R2D2, have 4 base audio codes (+ silence) and a [[robots:emotions|multi-colored light output]] (for "emotional" state) from which all communications with the world arise:  
+Like R2D2, have 4 base audio codes (+ silence) and a [[robots:emotions|multi-colored light output]] (for low-level "emotional" state) from which all communications with the world arise:  
 *hi (binary 1) 
 *low (binary 0)
 * rising (affirm) 
