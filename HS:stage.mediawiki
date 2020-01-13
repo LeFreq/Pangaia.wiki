@@ -6,3 +6,6 @@ A permanent sound stage should be available and can be used for [[HS:events]], m
 * kick and tom drums can be on retractable wheels.
 
 etc.
+----
+See 
+* [[Business Plan]]
