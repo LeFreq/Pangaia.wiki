@@ -62,23 +62,23 @@ Together, these ideas and tools have the capacity to transform society in a matt
 
 ==='''INITIALIZE:'''===
 
-[[Design Patterns|All you need]] is an abandoned warehouse, empty second-floor downtown, or just an unused building somewhere.  Your community development office should help you out.   therwise, another option is to sell shares to the community to start the hackerspace, allowing all assets to be owned by the shareholders, but keep management held by those with the passion to build it.  
+[[Design Patterns|All you need]] is an abandoned warehouse, empty second-floor downtown, or just an unused building somewhere with an open architecture.  Your community development office should help you out.   Otherwise, another option is to sell shares to the community to start the hackerspace, allowing all assets to be owned by the shareholders, but keep management held by those with the passion to build it.  
 
-However the space is granted, hackerspaces thrive with maximum freedom, but can also lose energy or dissipate funding without some guidance.  The World Game is designed to channel this latent energy into useful projects and highlight qualified mentors and willing volunteers for every need of the hackerspace.  ''Nonetheless'', the issue of [[governance]] is basicly addressed by following [[adhocracy|self-organizing principles]].
+However the space is granted, hackerspaces thrive with maximum freedom, but can also lose energy or dissipate funding without some guidance.  The World Game is designed to channel this latent energy into useful projects and highlight qualified mentors and willing volunteers for every need of the hackerspace.  ''Nonetheless'', the issue of [[governance]] is basically addressed by following [[adhocracy|self-organizing principles]].
 
 Space ''inventory'' [[inventory|starts very basic]] and scales as interest grows.  Minimal starting conditions are '''public accessibility''', '''open wifi''', a '''couch/desk''', and the '''corkboard'''.  Then: 
 
 *'''shared work tables''' for projects,
-*'''lockers''' to hold projects items, 
+*[[HS:lockers]] to hold projects items, 
 *'''desks with computers''' (running [[Free|Free software]]), 
-*'''small-watt radio transmitter''' [[radio Enthusiasts|for beaming out your revolution]],
-*'''whiteboards''' for collaboration, 
+*small-watt, stereo radio [[HS:transmitter]] [[radio Enthusiasts|for beaming out your revolution]],
+*[[HS:whiteboards]] for collaboration, 
 *'''video projectors''' to demo ideas (project onto curtains, frosted windows, or walls to entice people about what's going on inside), 
-*'''PA system''' for setting the work vibe, 
-*a small but well-curated '''library''', 
-*'''kitchen''' for late-nite pizza at the hackathons, 
+*[[PA system]] for setting the work vibe, 
+*a small but well-curated [[HS:library]], 
+*[[HS:kitchen]] for late-nite pizza at the hackathons, 
 *'''bike rack''' to encourage sustainability, 
-*[[stage|permanent sound/event stage]]
+*[[HS:stage|permanent sound/event stage]]
 
 Beyond that will generally accumulate organically according to your member's interests:  parts drawers, raw material bins for use/re-use, tools for taking things apart, etc.  A retail space is encouraged for selling products from the space.
 
