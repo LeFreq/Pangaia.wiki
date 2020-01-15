@@ -62,10 +62,16 @@ Together, these ideas and tools have the capacity to transform society in a matt
 
 ==='''INITIALIZE:'''===
 
-[[Design Patterns|All you need]] is an abandoned warehouse, empty second-floor downtown, or just an unused building somewhere with an open architecture.  Your community development office should help you out.   Otherwise, another option is to sell shares to the community to start the hackerspace, allowing all assets to be owned by the shareholders, but keep management held by those with the passion to build it.  
+It all starts with an idea.  Write it down and codify it for other stakeholders to hone it with you to perfection.  Eventually a qualified spacd will be found or offered and you can just set up the World Game and a desk for when people walk in and wonder what you're doing.  
 
-However the space is granted, hackerspaces thrive with maximum freedom, but can also lose energy or dissipate funding without some guidance.  The World Game is designed to channel this latent energy into useful projects and highlight qualified mentors and willing volunteers for every need of the hackerspace.  ''Nonetheless'', the issue of [[governance]] is basically addressed by following [[adhocracy|self-organizing principles]].
+You're goign to be creating the creative economic revolution, or simply the cultural revolution that will put your present culture to shame.  How?
 
+The World Game is carefully tuned to make new value.  It creates its own currency which you will be able to use to measure your progress by how much people values your new currency relative to regular money.  People will post simple ideas that other who walk in can see and comment and add new value until the info-mass accumulates and turns into a project.
+
+Projects can be funded by outsiders with regular money.  That money gets consumed by your project and out comes the new value in the form of a produced good or service, accounted for in your new currency which you can spent in the new economy.  It's like double-entry bookkeeping, or biomimicry of cellular inputs.  The space is the a cellular gatekeeper accepting resource inputs and outputing greater value.
+
+Just like a cell, the space has tools in which to accept resources and channel them into new
+XXXXStub
 Space ''inventory'' [[inventory|starts very basic]] and scales as interest grows.  Minimal starting conditions are '''public accessibility''', '''open wifi''', a '''couch/desk''', and the '''corkboard'''.  Then: 
 
 *'''shared work tables''' for projects,
@@ -84,6 +90,11 @@ Beyond that will generally accumulate organically according to your member's int
 
 Post your [[Statement of Purpose]] so that everyone will understand and trust what you're doing.  The signatories who craft this core "DNA" are considered '''Founders'''.  This should help others to find those they might need.  Additionally, for spaces receiving outside funding, you may want to set up a "Board of Directors" meeting time and place so they can see your progress.  In such case, control is not meant to be handed over, as it is not a kind of organization that can be lead from above without a clear visionary.  Save that for [[PangaiaWorldGame|the Game]] and wait to see who emerges as leaders.
 
+/*
+[[Design Patterns|All you need]] is an abandoned warehouse, empty second-floor downtown, or just an unused building somewhere with an open architecture.  Your community development office should help you out.   Otherwise, another option is to sell shares to the community to start the hackerspace, allowing all assets to be owned by the shareholders, but keep management held by those with the passion to build it.  
+
+However the space is granted, hackerspaces thrive with maximum freedom, but can also lose energy or dissipate funding without some guidance.  The World Game is designed to channel this latent energy into useful projects and highlight qualified mentors and willing volunteers for every need of the hackerspace.  ''Nonetheless'', the issue of [[governance]] is basically addressed by following [[adhocracy|self-organizing principles]].
+*/
 ==='''RUN:'''===
 
 The revenue model has four sources:  '''memberships''', '''patrons''' (private donors and corporate sponsors), '''community events''' (50% of gross receipts kept by the space), and '''retail sales''' of items made within (revenue from selling ''shelf-space'').  
