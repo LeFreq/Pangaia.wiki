@@ -1,3 +1,10 @@
+Androids are:
+*[[robots:task list|task-oriented]] (first:  assist humans)
+*[[robots:store and acquire knowledge|carriers of knowledge]]
+*[[robots:world-view|path finders]] (which can lead to inventiveness)
+*[[robots:HCOM|offer basic communications]]
+*[[robots:variables|adjustable]]
+
 To avoid robots roaming around (more-or-less) uselessly and expending energy, units must have an OWNER.  OWNER slot begins empty, ∅.
 
 Since a variable slot should never be empty, if at any-time a variable is ∅, then =>''variable_name'' implies "add to task list".  If ¬''variable_name'', => ''variable_name''.  In other words, one of the implicit purposes of any unit, is to turn the Unknown into the Known.
