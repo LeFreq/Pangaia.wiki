@@ -1,4 +1,4 @@
-Robots can learn to repair themself, run multi-level diagnostics, return to base when power-level is low, and report possible problems to their owner.
+Robots can learn to repair themself, run multi-level diagnostics, return to homebase when power-level is low, and report possible problems to their owner.
 
 Robots can be made with modular parts, which they can keep inside themselves, but one could also think of what tools an android might have to fabricate their own replacements also.
 
