@@ -62,5 +62,7 @@ other math predicate symbols:
 * not: ¬
 * to_attain: ⇒
 ----
+Droids must have a way to positively and negatively re-enforce the normal association learning pattern, so that they can obey their owners and humans generally.  Certain words ("thank you"), stroking area with tactile re-enforcements, etc.
+----
 See also:
 * [[robots]]
