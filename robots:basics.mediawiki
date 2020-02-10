@@ -41,3 +41,5 @@ These are the meta-modes related to the primary '''thought cycle'''.
 When there is a conflict between one stored predicate and another, the android must ask for clarification or use the predicate with the highest trust value.
 ----
 Note that the presence of robots insinuates that the value of human beings is 0, otherwise why wouldn't you have humans who look for meaning in helping others, for example, or being led by intelligent or creative leaders?
+
+The only use would be where humans are greater than AI.  If you don't have a society where that has happened, you have a dysfunctional society.  The issue of AI with senses that humans don't have (to build networks of knowledge presently alien to humans) is probably anathema to humans developing themselves.
