@@ -25,5 +25,5 @@ See also:
 *[[Aeons of Robotics]]
 ----
 eye hexagonal triplets --> clump into larger regions (fovea).  Peripheral areas apparently are grouped separately.
-
+* insight or Jump neurons:  something akin to digestive matches, which releases energy. In a graph, a path from start to destination is found and a jump occurs.
 Item #4, thresholds are related to the limit of storage potentials.  As neurons get worked, these storage potentials get larger, so the trip
