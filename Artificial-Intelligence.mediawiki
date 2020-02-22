@@ -5,9 +5,12 @@ The key to making AI is to understand the fundamental dynamics information input
 To AI researcher must ask and answer the following four questions:
 
 # A datum enters the arena of your neural net.  What event creates a new neuron?
-# Two data arrive close together in space/time.  What event links neurons together or modifies this connection?
-# Data repeats itself. What event groups neurons together to form a superneuron?
-# Action values reach past a threshold.  What event initiates output?
+# What event links neurons together or modifies this connection?
+#What event groups neurons together to form a superneuron?
+#  What event initiates output?
+
+For [[Aeons of Robotics|sixth age]]:
+* What initiates an insight?
 
 XXX ^^^This is not what I would want to write.  Isn't there anyone that can fund a non-profit "hackerspace" for developing key ideas that would lead to new socio-economic value?
 
