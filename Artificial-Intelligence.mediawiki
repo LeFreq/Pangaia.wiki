@@ -29,5 +29,5 @@ See also:
 ----
 eye hexagonal triplets --> clump into larger regions (fovea).  Peripheral areas apparently are grouped separately.
 * insight or Jump neurons:  something akin to digestive matches, which releases energy. In a graph, a path from start to destination is found and a jump occurs.  Once jumped the energy in the "neuron" is pushed into the containing neural graph until expended, generating ''initiated'' thought.  (This energy is just distributed equally? to all member neuron's action potential.)
-* regarding the action potential variable:  use the alignment tensor model from D&D:  the prior neuron's level (action above 1.0) becomes the intensity of the next neurons.
+* regarding the action potential variable:  use the alignment tensor model from D&D:  the prior neuron's level (action above 1.0) becomes the intensity of the next neurons.  This is essentially the same dynamic of an "expectation match", except that it comes from below.  In the expectaiton match, the extra potential becomes an inTENSity multiplier (tensor).
 Item #4, thresholds are related to the limit of storage potentials.  As neurons get worked, these storage potentials get larger, so the trip
