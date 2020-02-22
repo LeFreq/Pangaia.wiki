@@ -12,11 +12,11 @@ To AI researcher must ask and answer the following four questions:
 For [[Aeons of Robotics|sixth age]]:
 * What initiates an insight?
 
-XXX ^^^This is not what I would want to write.  Isn't there anyone that can fund a non-profit "hackerspace" for developing key ideas that would lead to new socio-economic value?
+XXX ^^^This is not what I would want to write.   Isn't there anyone that can fund a non-profit "hackerspace" for developing key ideas that would lead to new socio-economic value?
 
 This builds the network.  Then, to add another element:
 
-* Neurons hold the light of consciousness.  How does these action potentials get encoded in the neural data structures?
+* Neurons hold the light of consciousness.  How do these action potentials get encoded in the neural data structures?
 *Light propagates around as a flow in the network, splitting and reforming in a complex dynamic as it runs around the graph.  What event trips neurons into "firing"?
 *A neuron gets overloaded.  What event trips motor output? 
 *
