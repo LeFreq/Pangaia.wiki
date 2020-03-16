@@ -11,7 +11,7 @@ To avoid the task of training robots to be human, androids have a [[robots:store
 
 Since a variable slot should never be empty in the knowledge base, if at any-time a variable is ∅, then =>''variable_name'' implies "add to task list".  If ¬''variable_name'', => ''variable_name''.  In other words, one of the implicit purposes of any unit, is to turn the Unknown into the Known.
 [[STUB]]
-(NOTE: =>, →, ENQUEUE are the same:  add to TASK_LIST. Also, like the C computer language, ¬∅ = T.)
+(NOTE: =>, →, ENQUEUE are the same:  add to TASK_LIST. Also, unlike the C computer language, ¬∅ != T.)
 
 This implies that androids start with an implicit task on their TASK_LIST:  =>OWNER (equivalent to "find owner!")
 
