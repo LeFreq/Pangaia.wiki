@@ -5,7 +5,8 @@ Like tasks, seeking answers requires honing definitions for answerability.  So, 
 Radio feedback, if subscribed, can give droids access to a well-categorized, hand-crafted dataset from the manufacturer for the droid to query.  There are different data sets to which droids can be subscribed.
 * Encyclopedic knowledge
 * Current affairs and news.
-* Geographical and building data
+* Geographical and building data (military and other contractors)
+* Human anatomy (hospital droids)
 
 In absence of using these, droids can be told about library sources (digital archives), knowledgeable individuals or specialized droids.
 
