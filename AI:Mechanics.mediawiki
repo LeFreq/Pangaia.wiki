@@ -2,6 +2,6 @@ Androids aren't limited to human-type actuators, even though they've proven quit
 
 One can imagine a giant, intelligent excavator, for example, whose limbs have diggers and extend into the ground, such that if you've programmed in constraints of what not to do, you can merely say, "route these cables from point A to point B." and it will invent a route that honors all of your constraints.
 
-Or autonomous delivery agents, rather than requiring humans to go where they didn't need or want to go just to pick up or deliver some part.
+Or autonomous delivery agents, rather than requiring humans to go where they didn't need or want to go just to pick up or deliver some part.  Their sensors are then visual sensors for seeing what's ahead, positional sensors of some kind to ensure safe lane travel and distance from other vehicles (acoustic would work).  Speed sensing and various drive-train and steering-related sensing, including fuel levels.
 
 For personal use, there could be... stub: see [[robots:basics]].
