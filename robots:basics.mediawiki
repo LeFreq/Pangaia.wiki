@@ -35,7 +35,7 @@ Owner is buyer unless unit has broken a law, then the owner is empty until new o
 Modes:
 * '''listening''': suspend tasks, receiving input
 * '''en-route''':  on path to performing.
-* '''performing''':  directly on-task
+* '''on-task''':  glah
 * '''returning''': task complete
 
 These are the meta-modes related to the primary '''thought cycle'''.
