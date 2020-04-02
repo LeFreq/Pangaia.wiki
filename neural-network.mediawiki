@@ -1,4 +1,6 @@
-So, should a clump
+A clump should hold it's own action potential when it is a space-based order, rather than time, where it should share the action value in some way. 
+
+To start with, use binary values (on or off).
 
 Neuron:
 * action attribute
