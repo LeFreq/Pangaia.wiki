@@ -2,6 +2,8 @@ A clump should hold it's own action potential when it is a space-based order, ra
 
 To start with, use binary values (on or off) for the Markov model.
 
+In the shared mode, 8 main columns of [[action]] are made, corresponding to HP(CON), MANA(ASM), etc., in the genus homo, 4 in hetero?
+
 Neuron:
 * action attribute
 * input list
