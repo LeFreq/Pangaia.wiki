@@ -2,7 +2,7 @@
 
 A clump should hold it's own action potential when it is a space-based order, rather than time, where it should share the action value in some way. 
 
-To start with, use binary values (on or off) for the Markov model.
+To start with, use binary values (on or off) for the Markov model.  Two modes:  spatial and temporal, yet spatial becomes temporal.
 
 In the shared mode, 8 main columns of [[action]] are made, corresponding to HP(CON), MANA(ASM), etc., in the genus homo, 4 in hetero?
 
