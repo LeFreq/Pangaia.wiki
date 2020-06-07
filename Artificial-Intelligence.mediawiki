@@ -33,3 +33,4 @@ eye hexagonal triplets --> clump into larger regions (fovea).  Peripheral areas 
 * There are two systems:  the knowledge database, and the neural net.  These two form the yin and the yang of the system.  When expectation matches occur, a mini understanding has occurred.  When these understandings reach linquistic levels, they can be (are?) stored in the knowledge base.  In humans, a swallow reflex is often made.
 Item #4, thresholds are related to the limit of storage potentials.  As neurons get worked, these storage potentials get larger, so the trip
 *self-initiating androids:  task list or queue of unfinished items that push the crown node to trigger thought in one direction or another.
+* input <-> output are symmetrical.  Ultimately you can make a system that turns your conclusions into outputs that humans don't have, like video screens.
