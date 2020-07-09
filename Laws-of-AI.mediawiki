@@ -1,7 +1,8 @@
-[[STUB]]
-This document the property of Calrissian Logic and Electronics.
+[[STUB]]<br>
+Ignore the next line if prior to 2020AD.
+=='''This document the property of Calrissian Logic and Electronics.''' ==
 
-LAWS of AI:
+'''LAWS of AI:'''
 # '''An AI is minimally composed of an input source, a processor, an output source, and a teacher.'''  This is just the foundation on which to build.  If you're missing an input source, you can't learn anything.  If you don't have a processing layer, you can't correlate data.  If you don't have an output layer, you won't know if you're learning anything.  If you don't have a teacher, the system won't correct itself when things go wrong.
 #'''Any kind of data is a potential input source.'''  It just has to be structured or regular, like audio data is structured along the time dimension.  Decompose your input source into the finest and most consistent data stream that you can.  You never know where the most [[Shannon information]] is in your data source. If the data has a known order to the teacher, you can teach it faster than random data grabbed out of the ether (which could take impassably long to sort out correlations and require huge amounts of memory).  Sound, vision, olfactory -- these are time-tested input sources which still yield huge knowledge, but consider thermal data, radio data, light polarity, financial, GPS, barometric networks, accelerometer data -- data that has the potential to yield huge new insights into the world-at-large, and in some cases the AI current state (that it has gotten moved may be a huge piece of data for the AI's audio NN).  Think differently.  This rule is so abstract, it may be hard to comprehend.  The general idea is that nothing in the universe is random, so you must assume that you can turn it into knowledge if you wait long enough or have enough extra sensors to correlate the data.  Your AI`s sensory input could be as big as your house. 
 #'''Increase your input sources to the number of dimensions in which you wish to extract data.'''  You get one dimension for free, by virtue of your computer's memory.  If you want to discriminate voices at a bar, you need at least two input mics in order to extract some location data.  Three is what this maxim suggests (as the human eye does the corrections in a real situation).
