@@ -1,10 +1,10 @@
 Androids are differentiated from robots by having a level of sensory ability that maps to the sophistication of their mechanical output, making it relatable to humans.  This is to contrast androids with highly-articulated robots used in manufacturing that don't have a corresponding feedback-based intelligence.  Only the first aeon could be considered "robotic" in this sense.
 
 Android Aeons:
-* '''First aeon''': Crude, hand-coded rule systems.  Hero robot of Heathkit.
-* '''Second aeon''':  Simple feedback mechanisms exhibiting some level of self-organization.  Expert systems.    ANN with back-prop learning.  Motion based on these feedback mechanisms.  Subsumption architecture, and the present state of AI.
-* '''Third aeon''':  Self-generating networks of knowledge.  More complex feedback mechanisms like internal recurrency: data feeding back into itself forming chaotic, unpredictable properties.  Stepper motors.
-* '''Fourth aeon''':  consciousness flowing/animating data (generating new, surprising behaviors), can answer own questions.  HAL of 2001: Space Odyssey, the present capability of this project.
+* '''First aeon''': Crude, hand-coded rule systems.  Hero robot of Heathkit.  Simple cells.
+* '''Second aeon''':  Simple feedback mechanisms exhibiting some level of self-organization.  Expert systems.    ANN with back-prop learning.  Motion based on these feedback mechanisms.  Subsumption architecture, and the present state of AI.  Insect-level intelligence.
+* '''Third aeon''':  Self-generating networks of knowledge.  More complex feedback mechanisms like internal recurrency: data feeding back into itself forming chaotic, unpredictable properties.  Stepper motors.  Mammalian intelligence.
+* '''Fourth aeon''':  consciousness flowing/animating data (generating new, surprising behaviors), can answer own questions.  HAL of 2001: Space Odyssey, the present capability of this project.  Human-level intelligence.
 * '''Fifth aeon''':  Fitting the former aeon`s self-agency into a mechanical body of some kind, allowing complex and novel motion, enabling [[robots:store and acquire knowledge|data gathering]] (and thereby organizing) capability, based on [[robots:task-list|self-initiated learning]] with higher cognitive functions and proprioceptive-sensory feedback; C3PO of Star Wars
 * '''Sixth aeon''':  mechanical action down to the cellular level, has insights.  Possibility of fully humanoid including digestion, olfactory system.  "Data" of Star Trek.
 * A rejected '''seventh aeon''' of robotics that includes emotion and feelings is rejected because you're no longer building robots, but living beings.
