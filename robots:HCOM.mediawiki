@@ -19,3 +19,5 @@ H: Yes, the milken sweater.
 A: 
 
 Humans could consider communicating to droids using a musical flute to imitate the droid's [[robots:RCOM]].
+----
+[[Bayesian]] networks are used to augment android calculations of risk and trust.  The owner sets his or her own trust value ([[robots:variables|0.9]]) to anchor a baseline.  All other trust scores are below this one, lest the droid become subordinate and change loyalties.  Since it is not the goal of this manufacturer to create a world of droids to replace humans, it is the task of humans to become smart enough to train their droids and other droids that they come into contact with.  So (like Advogato.org), an initial trust value of the owner is set, from [0.0, 1.0), and then other trusts in this range are multiplied wrt to this.
