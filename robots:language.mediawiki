@@ -1,0 +1,9 @@
+Our droids will probably be most interesting and useful as droids, rather than imitating humans.  This means that rather than training a much larger neural network with human-like experience, we'll use a [[robots:store and acquire knowledge|knowledge base]] that they can accumulate knowledge in a human-readable and queriable way. 
+
+This language to populate the knowledge base, either pre-emptively (before the android has found out for themselves and received the bonus), or by the droid itself can be based on a predicate language like Prolog or like that used in math.
+
+A predicate can be something like:
+Friends = {"Squirly", "Marcos de Lune", R2D2, mySet}
+Odd_numbers = {3,1,11}
+Odd_numbers = {for_all(x)|(x mod 2)=1}
+
