@@ -11,6 +11,8 @@ NOTE:  This has yet to be re-formatted....  Please help.
 *on two axiis:  re-useabiltiy (readabie and modular); elegance (correct and efficient)
 *one-meta:  Zen.
 
+Good software architecture and engineering is an elite specialty that should be hired in as consultants.  Otherwise, your software shop should just contain software constructors and project managers.  Understand?  Most shops cannot keep good architects and engineers, so hire it in for $100/hr like any architect or engineering field.
+
 ==Audience ==
 
 Programmers and coding generally fall into one of these four rough categories: 
