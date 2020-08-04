@@ -35,3 +35,4 @@ Item #4, thresholds are related to the limit of storage potentials.  As neurons 
 *self-initiating androids:  task list or queue of unfinished items that push the crown node to trigger thought in one direction or another.
 * input <-> output are symmetrical.  Ultimately you can make a system that turns your conclusions into outputs that humans don't have, like video screens.
 * two flow nets:  one for the data acquisitions, one for action potentials and hierarchy.  The data acquisitions layer, collects from senses and lower layers?, propagates beliefs laterally, and jumps up? when active.  The hierarchical layers cross through this without learning, only collecting the energy from below and collating it upwards.
+* The hierarchical flow net is discrete and flows(?) at intervals relating to neural firing or "Action".  A higher-level fractal "cone" However, it doesn't propagate
