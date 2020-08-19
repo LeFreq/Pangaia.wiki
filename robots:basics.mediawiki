@@ -7,6 +7,8 @@ Androids are:
 
 To avoid robots roaming around (more-or-less) uselessly and expending energy, units must have an OWNER.  OWNER slot begins empty, ∅.
 
+Androids use a PROLOG-like language for storing predicates. 
+
 To avoid the task of training robots to be human, androids have a [[robots:store and acquire knowledge|knowledge base]] in which to [[robots:language|store predicates]] from their human owners.  This saves the years of time it would take to become equivalent in reason, and has generally been found useless to make androids act like humans through such human-equivalent training.  It takes huge amounts of resources just to get them to understand basic human principles, but they can be trained easily with predicates.  Since humans already exists and need meaningful lives already (rather than being displaced by robots), it is decided not to repeat the old medium in the new (or hollywood for that matter).
 
 Since a variable slot should never be empty in the knowledge base, if at any-time a variable is ∅, then =>''variable_name'' implies "add to task list".  If ¬''variable_name'', => ''variable_name''.  In other words, one of the implicit purposes of any unit, is to turn the Unknown into the Known.
