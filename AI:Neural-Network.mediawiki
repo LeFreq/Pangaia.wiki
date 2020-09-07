@@ -3,7 +3,7 @@ All too easy...
 But here are some hints:
 
 * Every bit is an input.
-* If data repeats itself, it probably isn't noise.  In the infinite space of possibilities, a pattern repeating itself is near 0 probability.  Except for the eyes, this is called '''temporal proximity'''.
+* If data repeats itself, it probably isn't noise.  In the infinite space of possibilities, a pattern repeating itself is near 0 probability.  Except for the eyes, this is called '''temporal proximity'''. 
 * Language forms a basis of separation between conscious centers and subconscious.
 * A functioning neural network has analogues and is fractal with people in society.  People have a belief value toward one another and network with them in ways nearly exactly as neural nets.  They also organize under others in hierarchies, to create larger structures of order, even meaning.
 
