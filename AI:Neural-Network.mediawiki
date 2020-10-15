@@ -9,3 +9,4 @@ Now you have the basics.  Join the project.
 
 ----
 * Activity at higher levels affects the neurons at lower level to create the imagination.
+* 1-pixel neurons can be made across the screen and the brain organize according to least path for visualization.
