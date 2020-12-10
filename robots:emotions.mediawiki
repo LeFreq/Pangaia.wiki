@@ -8,3 +8,5 @@ Robots in this Aeon don't have emotions, but they have levels which correlate to
 Simulation of human emotions is not displayed (sadness, for example) but emoted through audio channel.
 ----
 Separately, there may be a light grid, corresponding to memory banks used or active (the squares in r2d2 head).
+----
+A plaintive tone is used and a safety retreat to a dark corner where they won't have to defend themselves for when their power supply get below some threshold based on past activity.  People can then offer services to the droid to get it back in service to humanity.
