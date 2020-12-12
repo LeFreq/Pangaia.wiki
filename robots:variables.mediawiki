@@ -9,6 +9,7 @@ Taking from the movie, Interstellar, several variables could be adjusted to chan
 *'''[[robots:store and acquire knowledge|inquisitiveness]]''':  0.0 - 1.0; set to 0 (with aggressiveness > 0) will guess on all unknowns that user has not explicitly told, or, if not aggressive, will sit there silently.  1.0=ask on all unknowns.
 *'''curiosity''':  how much to acquire knowledge outside [[robots:task-list]].  0.0 - 1.0 (0.0:  focus only on task-list, when blocked shutdown. 1.0: allow tasks to complete "randomly" as experiences dictate, child-like setting)
 *'''default task-value''':  cost-value of tasks in priority one, relative to cost of unit replacement, unless otherwise informed.  This informs the constraint system which always tries to optimize value generation, while minimizing costs (like repairing the unit).
+*'''energy-saving priority''':  where energy saving should be relative to other priorities.  A constraint that can invent new techniques of locomotion and other smart solutions (based on acquried knowledge).
 *humor level
 *motor speed
 *voice speed
