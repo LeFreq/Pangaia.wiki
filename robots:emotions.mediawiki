@@ -25,3 +25,5 @@ Consider 4 axiis of personal emotion (besides pleasure/pain), each with a color.
 # Happiness:  Green.  for when the droid does something that the owner (trust list) likes.
 # Disgust:  Green. for when the droid is about to do something that is bad for it.  
 See Pixar's "Inside Out" movie.
+
+Current simulation of likely outcome is from the Tree of Knowledge.
