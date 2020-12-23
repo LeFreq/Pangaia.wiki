@@ -10,3 +10,18 @@ Simulation of human emotions is not displayed (sadness, for example) but emoted 
 Separately, there may be a light grid, corresponding to memory banks used or active (the squares in r2d2 head).
 ----
 A plaintive tone is used and a safety retreat to a dark corner where they won't have to defend themselves for when their power supply get below some threshold based on past activity.  People can then offer services to the droid to get it back in service to humanity.
+----
+Two levels of association production:  
+# Cellular level and 
+# personal level.
+
+Cellular knows pain vs. pleasure or simple positive vs. negative feedback?  These get aggregated into the next level.
+
+Consider 4 axiis of personal emotion (besides pleasure/pain), each with a color.  These get added together to form an emotional color tag, stored with the neuron.  Four axiis:
+# Fear - Eureka:  Grey - Purple.  When something is unknown, predicates are ambiguous.
+# Sadness: Blue.  for when owner is sad or when something breaks that is not on "bad" list
+# Anger:  Red.  For when pathways are blocked.
+# Joy:  Yellow:  for when tasks are completed
+# Happiness:  Green.  for when the droid does something that the owner (trust list) likes.
+# Disgust:  Green. for when the droid is about to do something that is bad for it.  
+See Pixar's "Inside Out" movie.
