@@ -1,7 +1,7 @@
 To operate your [[hackerspaces]], use the [[Business Plan]].  I may get time to rewrite it (ping me).<br>
 To start your own game that will "self" organize your organization, unconference, or housing co-operative, check the [[LARP|World Game (paper version)]] on the repo.
 
-Other files here are remnants of the [[Artificial Intelligence|AI]] project for self-generating, self-organizing, recurrent, multi-layer network of "neurons" for machine consciousness.  Graph.py implements a generic graph data structure using something like a recursive definition.  Network.py implements a flow network for simulation of many different concepts (electric circuits, city traffic flows, etc.).
+Other files here are remnants of the [[Artificial Intelligence|AI]] project for self-generating, self-organizing, recurrent, multi-network NN for machine consciousness.  Graph.py implements a generic graph data structure using something like a recursive definition.  Network.py implements a flow network for simulation of many different concepts (electric circuits, city traffic flows, etc.).
 
 Because AI deals with many key concepts related to epistemology and metaphysics, this work can be re-applied to other domains, like economic theory and social intelligence, etc.  If you're here for the AI work, you’ll have to piece it together from info scattered in these pages, as I didn’t want to make it easy.  [This world’s too f*cked up to have human-level AI.  I shelved it while at MIT and went on a spiritual journey to find the answers that plaque Mankind regarding GOD, politics, etc.  That is the real revolution waiting for humanity.  Please respect this. Screw it, I can make it work.]
 
