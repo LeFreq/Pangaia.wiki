@@ -9,3 +9,5 @@ Feelings can be added here for positive and negative reinforcement learning. Thi
 
 This gets you to Aeon 4: consciousness and speech.
 
+To get autonomy, you need two markov nets:  one for the body's perception and one for language.  They, in theory are yin vs yand from each other.  
+
