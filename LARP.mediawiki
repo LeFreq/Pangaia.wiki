@@ -3,7 +3,7 @@
 =='''Pangaia World Game'''<sup>1</sup>==
 :''rev. 1.9999999999724 beta''
 
-:'''<u>Story:</u>  Bandits have absconded with all the wealth in the world and demoralized the population, threatening the future and life on planet Earth.  As a concerned, responsible citizen, you can’t just stand by, so you gather a band of artists, hackers, and misfits together and form an organization.'''  ;^>
+:'''<u>Story:</u>  Bandits have absconded with all the wealth in the world and demoralized the population, threatening the future and life on planet Earth.  As a concerned, responsible citizen, you can’t just stand by, so you gather a band of artists, hackers, and misfits together and start an organization.'''  ;^>
 
 Ahoy, adventurer!  This is a '''[http://www.mit.edu/~assassin/what.html LARP]'''<sup>2</sup>:  a Live-Action Role-Playing [[Dungeons & Dragons|game]].  Think [[creative class|theatre]] crossed with a [[Creative Economy|treasure hunt]]!  As such, it is extemporaneous and asynchronous.  It is also a '''World-Changing''' game<sup>3</sup>:  you’re encouraged to change the world to get to the End Goal and improve Player Status.  A GM should be appointed to supervise and to create Quests.  ''See BOTQs:  [[Bounties|Bounty]]-hunts, [[Offers]], [[Tasks]], and [[Quests]].''
 
