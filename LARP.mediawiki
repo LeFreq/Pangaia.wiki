@@ -1,7 +1,7 @@
 ''Also known as "Slacker Redemption".  To be printed on high-quality paper and posted on your bulletin board.  Or put it in your un-conference and offer a reward to whoever ends with the most points.  It's a self-organizing system, so just [[ignite|light the fuse]] and get away...''
 
 =='''Pangaia World Game'''<sup>1</sup>==
-:''rev. 1.9999999999724 beta''
+:''rev. 1.9999999999724.9 beta''
 
 :'''<u>Story:</u>  Bandits have absconded with all the wealth in the world and demoralized the population, threatening the future and life on planet Earth.  As a concerned, responsible citizen, you can’t just stand by, so you gather a band of artists, hackers, and misfits together and start an organization.'''  ;^>
 
