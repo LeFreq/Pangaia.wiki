@@ -1,5 +1,5 @@
 The '''understander'''[1] is the part of the neural network representing a higher-order function represented by the action-potentials within each neuron propagating independently and projected by the mind of the [[AI:teacher]]/observer as ''consciousness''.
 
-It acts exactly like consciousness to an observer, but it not conscious (in the Dennett ''qualia'' sense).
+It acts exactly like consciousness to an observer, but it not conscious (in the Dennett ''qualia'' sense).  When the understander reaches a conclusion, it should be able to store the predicate in its mathematical language.  This requires an even higher-level function [[AI:learner2]] that correlates mental states with these linguistic-predicate constructs and then stamps the predicate into its [[AI:knowledge base]].
 ----
 [1] Monica Anderson
