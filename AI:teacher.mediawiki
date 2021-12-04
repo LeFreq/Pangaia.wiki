@@ -1,0 +1,1 @@
+The '''teacher''' in the AI is the actual human component that guides the network when inputs are ambiguous or conclusions are wrong in the [AI:understander]] and need to get self-corrected.  The complementary component to the '''teacher''' is the [[AI:knowledge base]].
