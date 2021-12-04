@@ -1,4 +1,4 @@
-The '''understander'''[1] is the part of the neural network representing a higher-order function represented by the action-potentials within each neuron propagating independently and projected by the mind of the '''teacher'''/observer as ''consciousness''.
+The '''understander'''[1] is the part of the neural network representing a higher-order function represented by the action-potentials within each neuron propagating independently and projected by the mind of the [[AI:teacher]]/observer as ''consciousness''.
 
 It acts exactly like consciousness to an observer, but it not conscious (in the Dennett ''qualia'' sense).
 ----
