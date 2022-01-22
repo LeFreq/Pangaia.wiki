@@ -2,6 +2,7 @@ Robots can be a positive contribution to society through:
 # doing menial tasks
 # the use of extra faculties that humans do not have, like radio communications, IR, polarization, etc,
 # ability to harness power and turn it into work that would otherwise take many humans to perform,
+# ability to hardness knowledge and turn it into answer that would otherwise take a lot of time for a human, 
 # ability to withstand conditions that would be intolerable or harmful to humans. 
 
 When a robot is put under [[robot:task-list|stress]], by a human, the robot may emit a quip to let them know of that fact.  If the stress could damage the hardware, then they may use self-defense, like a high-voltage shock or mechanical force of some calculated amount that is near the amount of risk and/or harm to the unit.  Something like 10V per $1 damage.
