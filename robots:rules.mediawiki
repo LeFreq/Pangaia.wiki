@@ -7,6 +7,6 @@ To balance the power in a society of androids and Man.  Any android, free roami
 # If the robot does not have #1, it may be taken by any Person, along with any risks that may entail.
 # If a person takes custody from #2, they may query about its present Owner and negotiate a reward, or become the *new* owner of the
 (potentially expensive) droid and be subject to the same limits as above.  (They do not get the same rights as a human.  The owner and the manufacturer have obligations on society for unleashing these devices into the public sphere.)
-#  Anyone who deliberately injures a droid shall be guilty of regular property damage or theft.
+#  Anyone who deliberately injures a droid shall be guilty of regular property damage or theft.  Video feed can be beamed to any receiver for cases of enforcement.
 
 Would this cover the need to balance robots 
