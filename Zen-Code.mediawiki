@@ -8,7 +8,7 @@ What makes good code?  Efficiency, high-level Abstraction, low-level Readability
 
 You think there's something else?  No there is not.  Cost to deliver is already wrapped into the equation because code that answers these four items is cheaper in the long run.
 
-The rest of the guide is found at [[Hacking with the Tao]].  Check out the PositionOS project here on github for how its being applied.
+The rest of the guide is found at [[Hacking with the Tao]].  Check out the Singularity project here on github for how its being applied.
 
 Mark Janssen,
-Gothenburg, Nebraska
+Portland, OR
