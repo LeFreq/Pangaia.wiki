@@ -1,6 +1,6 @@
 Zen Code (aka "Hacking with the Ta0") 
 v.20151208 by \0xDynamite
-see the original (and probably newer) version at http://wiki.hackerspaces.org/Hacking_with_the_Tao or http://wiki.hackerspaces.org/User:average/Hacking_with_the_Tao.
+see the original version at http://wiki.hackerspaces.org/Hacking_with_the_Tao or http://wiki.hackerspaces.org/User:average/Hacking_with_the_Tao, otherwise this document has moved to the [http://github.com/thePastor/Singularity/wiki/Zen_Code Singularity project].
 
 NOTE:  This has yet to be re-formatted....  Please help.
 
