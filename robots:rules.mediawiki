@@ -2,7 +2,7 @@ If AI is solved and androids become commonplace, practical problems of androids,
 [[STUB]]:  how should roving bots respond to commands from humans?
 To balance the power in a society of androids and Man.  Any android, free roaming;
 # Must have an (manufacturer and model) identification printed visibly on its unit and/or queryable by voice.  (The People must still feel that this is their domain, not the androids.)
-# Remains the property of its owner until 1) it breaks a law, 2) becomes inoperative outside the custody of the owner. (There must be some allowance for it to roam freely.  These are the constraints on that freedom.)
+# Remains the property of its owner until 1) it breaks a law, 2) becomes inoperative without it`s owner present. (There must be some allowance for it to roam freely.  These are the constraints on that freedom.)
 # In the event of the former it must be remanded to the Police (where laws can determine what fine (or otherwise) towards the owner or manufacturer), or if the latter, the droid can be taken custody by any Person.
 # A robot may defend itself, if a warning of magnitude is given first.
 # If the robot does not have #1, it may be taken by any Person, along with any risks that may entail, like the Owner collecting damages for any changes made to the device.
