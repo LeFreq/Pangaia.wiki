@@ -8,15 +8,13 @@ A: I don't know the word "bar".
 H: Get me a drink from the saloon.
 A: I don't know the word "saloon".
 H: Say the words you have for "places to drink".
-A: "Fountain", "_",...
-H:  That's the one.
-A:  Which is "the one"?
-H:  The last one. <Store:  the last one in a list is "the one">
+A: "Fountain", ..., ..., "_".
+H:  That one.
 A: You would like a drink from _?
 H: Yes.
-A: The _ lists 42 drink on tab.  Would you like one of these?
+A: The _ lists 42 drink on their menu.  Would you like one of these?
 H: Yes, the milken sweater.
-A: 
+A: Right away.
 
 Humans could consider communicating to droids using a musical flute to imitate the droid's [[robots:RCOM]].
 
