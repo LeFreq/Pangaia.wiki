@@ -26,6 +26,9 @@ DEFINE(), REJECT or REMOVE - , ADD or INCLUDE + ,  INTERSECT /, OUTER_JOIN or CO
 
 To PROLOG:  A "family" is a set of people who are related.  "Related" is a poorly-defined Word that can Mean. ...
 
+A complete definition of "sentential logic" and what "word" means would form a complete self-referential system, capable of talking in first person.  If an insect, then such a robot/android would be alive.
+
+NEEDXXX
 Humans could consider communicating to droids using a musical flute to imitate the droid's [[robots:RCOM]].
 
 When robots find themselves without the means to re-power themselves, they can go into a low-power, safety mode, emitting a audio signature on a periodic basis, so that someone might help them.
