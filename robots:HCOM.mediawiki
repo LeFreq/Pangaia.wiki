@@ -2,19 +2,19 @@ Humans will have to adapt to the special needs of robot assistants.
 
 In the first cycle, droids simply attempt to accomplish their tasks and avoid danger.  Starting with the C4 units, droids should repeat what they think you want before they store it [[robots:task list|on task]] or leave your vicinity, using an algorithm for restating things while saying them towards the "highest-likelihood wrong" while technically correct.
 
-A typical conversation might go like:
-H: Get me a drink from the bar.
-A: I don't know the word "bar".
-H: Get me a drink from the saloon.
-A: I don't know the word "saloon".
-H: Say the words you have for "places to drink".
-A: "Fountain", ..., ..., "_".
-H:  That one.
-A: You would like a drink from _?
-H: Yes.
-A: The _ lists 42 drink on their menu.  Would you like one of these?
-H: Yes, the milken sweater.
-A: Right away.
+*A typical conversation might go like:
+*H: Get me a drink from the bar.
+*A: I don't know the word "bar".
+*H: Get me a drink from the saloon.
+*A: I don't know the word "saloon".
+*H: Say the words you have for "places to drink".
+*A: "Fountain", ..., ..., "_".
+*H:  That one.
+*A: You would like a drink from _?
+*H: Yes.
+*A: The _ lists 42 drink on their menu.  Would you like one of these?
+*H: Yes, the milken sweater.
+*A: Right away.
 
 Humans could consider communicating to droids using a musical flute to imitate the droid's [[robots:RCOM]].
 
