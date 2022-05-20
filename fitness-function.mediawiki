@@ -1,0 +1,3 @@
+The ontology of the android [[robots:knowledge base]] is evaluated through a '''fitness function''' which calculates the ''elegance'' of the knowledge stored.
+
+When a piece of knowledge can form a greater answer to this fitness function, the android lights up or emotes audibly.
