@@ -7,7 +7,7 @@ Androids are:
 
 Input -> neural net-> output.
 
-Sensors compose the input into the AI.  Actuators are motor outputs which have the capacity to initiate change.  Along-side this are [[r2r]] (robot-to-robot) and [[h2r]] (human-to-robot) communications.  Androids generally cannot add a task to other robots, however, if it is in harmony with an existing task, it may be conducive to do so.
+Sensors compose the input into the AI.  Actuators are motor outputs which have the capacity to initiate change.  Along-side this are [[RCOM|r2r]] (robot-to-robot) and [[HCOM|h2r]] (human-to-robot) communications.  Androids generally cannot add a task to other robots, however, if it is in harmony with an existing task, it may be conducive to do so.
 
 To avoid robots roaming around (more-or-less) uselessly and expending energy (and to assign blame when a robot causes trouble), units must have an OWNER.  OWNER slot begins empty: ∅.  This void impels the robot to find a solution.
 
