@@ -7,7 +7,7 @@ In the first cycle, droids simply attempt to accomplish their tasks and avoid da
 *A: I don't know the word "bar".
 *H: Get me a drink from the saloon.
 *A: I don't know the word "saloon".
-*H: Say the words you have for "places to drink".
+*H: Tell me your words for "places to drink".
 *A: "Fountain", ..., ..., "_".
 *H:  That one.
 *A: You would like a drink from _?
@@ -16,9 +16,9 @@ In the first cycle, droids simply attempt to accomplish their tasks and avoid da
 *H: Yes, the milken sweater.
 *A: Right away.
 
-At line 7, you can start to see how the AI/robot thinks:  named sets.  So inside it's [[robots:knowledge base]], it might have a set called "birds" containing the members {cardinal, oriol, meadowlark, parakeet, blue-jay, purple-martin, finch}.  It might further know this set of sets (extra long for another purpose):  KnowledgeBase{ LivingBeings{ Animals{banta, human, dog, ...}, Vegetables{tree, lettuce,...}, Insects{cockroach, beetle, ...}} }, OwnerLikes{ eating, drinking, naked-ladies, love, ...}, PlacesToDrink{ fountain, trough, kitchen
-Xseprate  Pluralnames for sets, singular names for members of sets, which get pluralied if they become another set ("tree", for example, in the example above).
-ThingsNecessaryForLife{ food, water, elimination, breathing }, 
+At line 7, you can start to see how the AI/robot thinks:  named sets.  So inside it's [[robots:knowledge base]], it might have a set called "birds" containing the members {cardinal, oriol, meadowlark, parakeet, blue-jay, purple-martin, finch}.  It might further know this set of sets (extra long for another purpose):  KnowledgeBase{ LivingBeings{ Animals{banta, human, dog, ...}, Vegetables{tree, lettuce,...}, Insects{cockroach, beetle, ...}} }, OwnerLikes{ eating, drinking, naked-ladies, love, ...}, PlacesToDrink{ fountain, trough, KitchenSink}
+Xseprate  Pluralnames for sets, singular names for members of sets (unless they're sets themselfs), which get pluralized if they become another set ("tree", for example, in the example above).
+ThingsNecessaryForLife{ food, water, waste_elimination, breathing, lovingtouch_fromoppositegender, socializiation, reproduction }, 
 
 XXXNeed (PROLOG?) '''operator''' ("DEFINE"?  A: Yes, in this conjecture, all of 3-4d reality is definable by an [[ontology]] of sets of sets (these can be inverted into a graph (with named edges?)) for breaking down a member into a composition.  A "kitchen" can be broken down into an incomplete set of "sink-area", "cupboards", etc.. (Later the robot may need to ask for clarification or the [[robot:HCOM|human]] may delineate the word/object lerself.  Need '''operator''' for 
 
