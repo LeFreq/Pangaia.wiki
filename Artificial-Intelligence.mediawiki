@@ -7,7 +7,7 @@ The AI researcher must ask and answer the following four questions:
 # A datum enters the arena of your neural net.  What event creates a new neuron?
 # What event links neurons together or modifies this connection?
 #What event groups neurons together to form a superneuron?
-#  What event initiates output?
+# How does energy/data get distributed to sub-neurons once allocated to a super-neuron ("clump") [initiation]start of awareness) and how is this distinguished from data/energy arising from below (senses)? (mark:  the flip relationship between in/outside)? What event initiates output?
 
 For [[Aeons of Robotics|sixth age]]:
 * What initiates an insight?
