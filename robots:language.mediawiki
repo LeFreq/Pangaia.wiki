@@ -7,7 +7,7 @@ A predicate can be something like:
 *Owner = "Marxosans"
 * Politeness = 0.43
 * Odd_numbers = {3,1,11}
-* Odd_numbers = {all(x)|(x mod 2)=1}
+* Odd_numbers = {all(n)|(n mod 2)=1}
 
 Together, these predicates form a '''knowledge base''' and, thereby, a '''constraint system'''.  The android access and utilizes this system separately from the supervisor (manufacturer or specialized programmer) who programs them.  A [[constraint system]] is a "physics of knowledge" setting the rules for the flow of inquiry, while the predicate language set the structure for knowledge to combine with other knowledge.
 
