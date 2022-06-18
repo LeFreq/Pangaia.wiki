@@ -1,3 +1,7 @@
+The arena of '''artificial intelligence''' must separate itself into two main fields:  cognitive architecture to deal with the high-level decisions of how to structure an intelligent machine capable of being autonomous in the world and cognitive engineering to handle the low-level arrangement of how raw data and motor ability turns into intelligent activity.
+
+The [[robots:basics|basic components of the former]] have been made as well as the [[robots:neural network|engineering]].
+
 The key to making AI is to understand the fundamental dynamics information input and it's assemblage into higher orders of form.  The AI theorist has to answer four fundamental questions.
 
 [[Information Theory]] is key to understanding AI, as it deals with the quantification of knowledge.  Information is it`s base.  This is a major understanding for AI.  Without this understanding, you are left with semantics and meaning and you can't get anywhere -- because you have no tools in which to deconstruct it.  Like computer science, syntax and semantics are sharp boundaries, akin to yin and yang.  Consider this analogy:  source code <-> syntax vs. machine code <-> semantics.
