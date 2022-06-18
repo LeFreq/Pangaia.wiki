@@ -1,3 +1,7 @@
+Basic architecture for androids will be something to set them apart from humans (Which we already have), making them classical servants in the old AI sense, but capable of normal communication and asking questions where there is ambiguity.  The basic architecture is a '''constraint system''', composed in a [[robots:language|unique language]], much like PROLOG.  This allows the accumulation of knowledge, separate and queryable from the neural net, which is transferable and mergable with other like androids to create massive knowledge bases.
+
+The other essential part of their working mind is the [[neural net]], a complex graph of associations built from input data that gets mapped to output actuators through natural feedback to the sensors.  This network takes the form of a [[graph]].
+
 Androids are:
 *[[robots:task list|task-oriented]] (first:  assist humans)
 *[[robots:store and acquire knowledge|carriers of knowledge]]
