@@ -19,7 +19,7 @@ This predicate language should have these (projected) minimal primitives:
 * a symbol for the null set and infinity (representing: cannot be answered, refine your question)
 
 Further:
-*No unnamed sets allowed, each set created must have a name.
+*No unnamed ("anonymous") sets allowed, each set created must have a name.
 * 
 ----
 Keyword notes:
