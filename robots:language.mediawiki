@@ -5,7 +5,7 @@ This language to populate the knowledge base, either pre-emptively (before the a
 A predicate can be something like:
 *Friends = {"Squirly", "Marcos de Lune", "R2D2"}
 *Owner = "Marxosans"
-* Politeness = 0.43
+* _Politeness_ = 0.43
 * Odd_numbers = {3,1,11}
 * Odd_numbers = {all(n)|(n mod 2)=1}
 
@@ -21,6 +21,8 @@ This predicate language should have these (projected) minimal primitives:
 Further:
 *No unnamed ("anonymous") sets allowed, each set created must have a name.
 * 
+
+A particular knowledge base should be composed of strict sets, that do not have other sets as members?  There is an exception for family heirarchy.  A suggestion that any given knowledge base gravitates towards a tree-like ontology.  Until such perfection of knowledge can be attained, a loose conglomeration comprising of sets of sets and atomic units is expected.
 ----
 Keyword notes:
 * an '''ontology''' is a taxonomy of knowledge rather than a "system" or "physics" of knowledge
