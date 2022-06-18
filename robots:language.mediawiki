@@ -21,3 +21,6 @@ This predicate language should have these (projected) minimal primitives:
 Further:
 *No unnamed sets allowed, each set created must have a name.
 * 
+----
+Keyword notes:
+* an '''ontology''' is a taxonomy of knowledge rather than a "system" or "physics" of knowledge
