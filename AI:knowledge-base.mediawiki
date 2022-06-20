@@ -1,3 +1,3 @@
 The '''knowledge base''' in the AI is the system of independent predicates either entered into the system manually or learned and stored by the [[AI:learner]].
 
-It is anticipated that this knowledge base can be converted or stored [[robots:store and acquire knowledge|natively]] in its own mathematical predicate language for merging and sharing across all cyborgs (lolz).
+It is anticipated that this knowledge base can be converted or stored [[robots:store and acquire knowledge|natively]] in its own mathematical [[robots:language|predicate language]] for merging and sharing across all droids.
