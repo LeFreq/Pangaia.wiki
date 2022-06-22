@@ -1,1 +1,6 @@
-The '''feeler''' in [[this]] categorization scheme is the part of the AI that gives positive and negative feedback on processes occurring with the network.  For example, malformed phrases can receive a negative feedback which is given to all active neurons at the precise moment.
+The '''feeler''' in [[this]] categorization scheme is the part of the AI that gives positive and negative feedback on processes occurring with the network.  For example, malformed phrases can receive a negative feedback which is given to all active neurons at the precise moment.  higher level neurons receive the feedback the most, with a diminishing function from there towards the lower-level neurons.
+
+, while completing a [[robots:task list]] coul
+
+
+satori in neuron is a new clump creation a t the top of the mind which resolves a tension in the Other.  Since thi sis an artificial being, there is no Other, and the system must rely on the emotional feedback mechanism from the [[AI:teacher]]. 
