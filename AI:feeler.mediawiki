@@ -1,0 +1,1 @@
+The '''feeler''' in [[this]] categorization scheme is the part of the AI that gives positive and negative feedback on processes occurring with the network.  For example, malformed phrases can receive a negative feedback which is given to all active neurons at the precise moment.
