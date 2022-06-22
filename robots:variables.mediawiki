@@ -15,7 +15,7 @@ Taking from the movie, Interstellar, several variables could be adjusted to chan
 *XXXvoice gender:  no gender.  It's a robot, not a human.
 *language
 * repetitive-failure bail-out:  n:  How many attempts at accomplishing a task that fail before asking another (droid/human) or re-evaluating environment and initial assumptions(?).
-* suspicion: 0.0-1.0:  A setting of 0 means complete trust, but leads to damage to components.  A setting of 1.0 makes the droid unable to accomplish anything.  In between the droid can start slow and increase level of motor behaviors as trust experience increases.
+* suspicion/mood: 0.0-1.0:  A setting of 0 means complete trust, but leads to damage to components.  A setting of 1.0 makes the droid unable to accomplish anything.  In between the droid can start slow and increase level of motor behaviors as trust experience increases.
 
 Human-cyborg relations helped to create this list.
 
