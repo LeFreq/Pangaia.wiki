@@ -4,3 +4,4 @@ There are three other main components to the android/robot:
 * [[AI:understander]]
 * [[AI:learner]]
 * [[AI:talker]]
+* [[AI:feeler]]
