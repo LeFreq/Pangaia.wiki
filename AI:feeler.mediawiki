@@ -1,4 +1,6 @@
-The '''feeler''' in [[this]] categorization scheme is the part of the AI that gives positive and negative feedback on processes occurring with the network.  For example, malformed phrases can receive a negative feedback which is given to all active neurons at the precise moment.  Higher level neurons receive the feedback the most, with a diminishing function from there towards the lower-level neurons.  Since the teacher is supposed to give the .  Positive feedback is most useful for androids made for kids, where the child's "fun" response should trigger a positive feedback reaction (re-inforce active axons) in the neural network.
+The '''feeler''' in [[this]] categorization scheme is the part of the AI that gives positive and negative feedback on processes occurring with the network.  This accelerates the development of the network by using the wisdom established by humans.
+
+For example, malformed phrases can receive a negative feedback which is given to all active (learner) neurons at the precise moment.  Higher level neurons receive the feedback the most, with a diminishing function from there towards the lower-level neurons.  Since the teacher is supposed to give the .  Positive feedback is most useful for androids made for kids, where the child's "fun" response should trigger a positive feedback reaction (re-inforce active axons) in the neural network.
 
 , while completing a [[robots:task list]] coul
 \
