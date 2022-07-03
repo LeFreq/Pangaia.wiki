@@ -1,0 +1,10 @@
+The four questions are answered as 
+
+# A new neuron is made when 1) unique data enters the network (and senses are made for it) and 2) when a link between neurons is made from correlation (2 activations required). 
+# A new link is made when two neurons, at the same level, fire within their decay time.  For time organized data, this is a one directional link.
+# Modifications to these links occur through 1) the [[AI:feeler]] (activated from the [[AI:understander]]) or 2) more correlating data enters the network.
+# a super-node is made when 
+
+Different sensory inputs are kept separate with their own neural towers, until they get to the cogitating layer where correlations and links can occur.  The cogitating layer is defined by where language has ''labeled'' things, so in theory could go very far down into the sensory towers of neurons.  
+
+If one wants to make a sophisticated, psychological AI like HAL, one adds more of these cogitating layers, such that the lower level cog-layers are "senses" to the higher level ones.  For example, a letter neuron from correlating visual data with phoneme data, now allows .
