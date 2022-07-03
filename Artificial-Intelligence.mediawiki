@@ -13,9 +13,6 @@ The AI researcher must ask and answer the following four questions:
 #What event groups neurons together to form a superneuron?
 # How does energy/data get distributed to sub-neurons once allocated to a super-neuron ("clump") [initiation]start of awareness) and how is this distinguished from data/energy arising from below (senses)? A:  the supernode isn't activated, only the lower neurons.  What event initiates output? A: prior association....
 
-For [[Aeons of Robotics|sixth age]]:
-* What initiates an insight?
-
 XXX ^^^This is not what I would want to write.   Isn't there anyone that can fund a non-profit "hackerspace" for developing key ideas that would lead to new socio-economic value?
 
 This builds the network.  Then, to add another element:
