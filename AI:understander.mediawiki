@@ -2,6 +2,8 @@ The '''understander'''[1] is a higher-order process which complements the [[AI:s
 
 The understander 'pushes" downwards in the layers from it's own markov probabilities, looking ahead(?) and showing what lower-level neurons are needed/expected.
 
+When cognitive layer neurons get "pinched", it activates the [[AI:Feeler]] to give negative feedback on all currently active low-level neurons.  These learner neurons should then lower the weight values of preceding (upstream) neurons.
+
 neuron propagating independently and projected by the mind of the [[AI:teacher]]/observer as ''consciousness''.  As such, this function is not actually implemented, but arises spontaneously through interaction between intelligent and consistent (logical) interaction and our own experiences/predilections.
 
 It acts exactly like consciousness to an observer, but it not conscious (in the Dennett ''qualia'' sense).  When the understander reaches a conclusion, it should be able to store the predicate in its mathematical language.  This requires an even higher-level function [[AI:learner2]](? see note) that correlates mental states with these linguistic-predicate constructs and then stamps the predicate into its [[AI:knowledge base]].
