@@ -1,4 +1,4 @@
-The '''understander'''[1] is a higher-order process which complements the [[AI:self]] where anticipation of a neuron from above modulates the activations from below, such that an anticipated activiation from lower level neurons that has no anticipation from the understander, is switched over to the less-activated neuron which ''does'' have anticipation.
+The '''understander'''[1] is a higher-order process which complements the [[AI:self]] where anticipation of a neuron from above modulates the activations from below, such that an anticipated activiation from [[AI:learner|lower level neurons]] that has no anticipation from the understander, is switched over to the less-activated neuron which ''does'' have anticipation.
 
 The understander 'pushes" downwards in the layers from it's own markov probabilities, looking ahead(?) and showing what lower-level neurons are needed/expected.
 
