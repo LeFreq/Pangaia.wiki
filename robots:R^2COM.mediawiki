@@ -1,6 +1,6 @@
 Robots can communicate with their own audio language.  It is audible for humans to learn and understand, since novel acoustic tones are very memorable, even in sequences.
 
-Since pure audio tones are very recognizable in an otherwise chaotic environment, one might consider using a recorder to communicate to your robot.
+Since pure audio tones are very recognizable in an otherwise chaotic environment, one might consider using a (musical) recorder to communicate to your robot.
 
 A key item to develop is what questions they will ask each other.  
 *Where are you going? Answer could take the form a ID'ed landmark.  might offer possibilities of splitting and sharing tasks.  Drops for items could be made for androids to pick up.
