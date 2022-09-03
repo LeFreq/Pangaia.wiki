@@ -2,4 +2,4 @@ The '''knowledge base''' in the AI is the system of independent predicates eithe
 
 It is anticipated that this knowledge base can be converted or stored [[robots:store and acquire knowledge|natively]] in its own mathematical [[robots:language|predicate language]] for merging and sharing across all droids.
 
-To avoid the exponential growth problem of too many predicates, the dr0id is in dialog with its owner to find greater categorizations of its data.  This scales the O(n) problem to O(log n), a major achievement, allowing everything in the universe to be cateloged, in theory, by about 60-100 questions.
+To avoid the exponential growth problem of too many predicates, the dr0id is in dialog with its owner to find greater categorizations of its data.  This scales the O(n) problem to O(log n), a major achievement, allowing everything in the universe to be cateloged, in theory, by about 60-100 questions.  A trigger condition, such as greater than 10 predicates with the same object might create a question for the droid to resolve with the owner.
