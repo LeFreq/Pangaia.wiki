@@ -19,3 +19,5 @@ Each aeon accomplishes something useful for the researcher that emerges out of t
 # Accomplishes the encoded tasks, no real emergent behaviors.
 # Points out the significant (MULF:   multiply-used, least-frequent terms (could be text/visual objects/sounds/etc).
 #Can speak to you (like a mirror:  what you've exposed to it). Or re Motions like an infant (again:  through. imitation).
+----
+A question is posed with a graph.  An answer is found with the same, isomorphic, graph, but with extra legs.  That is, the quesiton is a sub-graph.  Iterate through the [[robots:knowledge base]] and see if there's a match.  Math language should be expressible as a graph.
