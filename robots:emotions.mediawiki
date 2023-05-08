@@ -9,6 +9,8 @@ Simulation of human emotions is not displayed (sadness, for example) but emoted 
 ----
 Separately, there may be a light grid, corresponding to memory banks used or active (the squares in r2d2 head).
 ----
+Immediate to any audio input, the droid must try to locate the source of sound, so as to categorize as a threat or not.  This creates C3POs head movement effect, yet it apparently didn't store the history of the sound's location or track it.
+----
 A plaintive tone is used and a safety retreat to a dark corner where they won't have to defend themselves for when their power supply get below some threshold based on past activity.  People can then offer services to the droid to get it back in service to humanity.
 ----
 Two levels of association production:  
