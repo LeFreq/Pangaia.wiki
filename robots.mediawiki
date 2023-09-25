@@ -25,7 +25,7 @@ Humans should repeat any non-lingual COM it believes the unit said (in human lan
 Secondary audio codes are as follows:
 * an alternating series of rising and falling at the end of of a communication (question) or not (meaning "unknown" or frustration).
 * a single-tone dit dit dit (binary 1 or 0) for minor "tsk" alerts (your mug is misplaced).  If low, then do something about it is suggested.  If high, then simple courtesy alert.
-* a dit dit dit <blank> dit dit dit for alerts that need your attention that come from a higher priority command.  The faster the series the higher the alert level.  Can have different harmonics indicating what subsystem is affected:  logic, mechanical, radio.
+* a dit dit dit <blank> dit dit dit for alerts that need your attention that come from a higher priority command.  The faster the series the higher the alert level.  Can have different harmonics indicating what subsystem is affected:  logic, mechanical, radio, sensory.
 * a dash dash dash for "no can do".
 * slow rise then fall:  "oh oh"
 * fall then rise: "do you think so?"
