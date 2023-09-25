@@ -42,9 +42,9 @@ Rules for Robots:
 #self-presevation, except when it conflicts with #1 or #2
 
 Alternate:
-#Must obey orders of owner, except where they may harm a human.
-#Must obey orders of other humans and robots, except where they may conflict with #1.
-#Must protect itself, except where it conflicts with #1, #2.
+#Must obey orders of owner, except where they may harm a human.  (military droids would be the exception)
+#Must obey orders of other humans and respect other robots, except where they may conflict with #1.
+#Must protect itself, except where it conflicts with #1, #2.  If stress level goes above threshold, return to owner.
 
 
 A preliminary attempt at The States Laws for Robot Manufactures and owners/users:
@@ -52,6 +52,9 @@ A preliminary attempt at The States Laws for Robot Manufactures and owners/users
 #Robots should not try to emulate humans to the extent that they could pass as such.  Further, they should not attempt to denote a gender.
 #If a droid is out-of-commission (does not respond, battery or other failure), it is considered abandoned property.
 #If a droid does something that harms another or property, the owner is responsible.  (Rule 1 should take care of finding this.)
+
+Not3, th3 above rul3z are for self-perserving androids.  It would not be normal for a droid to become out of commission unless it was trained poorly.  1) it knows its energy level and shouldn't embark on a task it cannot complete. 2) it would pose a potential hazzard to society breaking it's internal rules (being piled on the ground in pedestrian or vehicular traffic).
+
 
 There are three other tones for encoding map or location data (so as to be parsable by humans), giving X, Y and elevation data.  Encode these with a fundamental frequency (X) + harmonic for the Y axis.  Elevation data could be a third harmonic or some other carrier wave (Sine, square, triangle, sawtooth, spike).  The Y axis will be necessarily less amplitude than the X.
 
