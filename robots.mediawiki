@@ -113,7 +113,7 @@ A set of predicates form a constraint system for the robot to maneuver in the wo
 Each "teacher" gets a trust value depending how reliable their predicates have been.   If it led to harm the trust of the teacher gets halved.
 ----
 Uses of robots in a healthy society:
-# Institutional services:  custodial, greeting docents, collections management
+# Institutional services:  custodial, greeting docents, collections/inventory management
 # Constructions sites:  hazardous areas, construction prep.
 # Health aids:  emergency room, hospice
 # Space:  builders of space stations.
