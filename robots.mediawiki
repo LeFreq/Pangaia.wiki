@@ -86,6 +86,7 @@ Asimov's Three Laws of Robotics:
 #Obey orders from humans, unless it conflicts with #1.
 #Protect yourself, unless it conflicts with #1 or #2.
 
+# A robot must reveal it's manufacturer and product name or have it printed on itself. reveal it's name or owner if asked.
 I, Robot.
 
 Also, the 0th law:
