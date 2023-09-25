@@ -50,7 +50,8 @@ Alternate:
 A preliminary attempt at The States Laws for Robot Manufactures and owners/users:
 #Each robot must have a unique name and respond when asked for it or be written clearly upon it.
 #Robots should not try to emulate humans to the extent that they could pass as such.  Further, they should not attempt to denote a gender.
-#
+#If a droid is out-of-commission (does not respond, battery or other failure), it is considered abandoned property.
+#If a droid does something that harms another or property, the owner is responsible.  (Rule 1 should take care of finding this.)
 
 There are three other tones for encoding map or location data (so as to be parsable by humans), giving X, Y and elevation data.  Encode these with a fundamental frequency (X) + harmonic for the Y axis.  Elevation data could be a third harmonic or some other carrier wave (Sine, square, triangle, sawtooth, spike).  The Y axis will be necessarily less amplitude than the X.
 
