@@ -32,5 +32,7 @@ Current simulation of likely outcome is from the Tree of Knowledge.
 ----
 * R2D2 will look in the direction of light, to assess whether friend or threat
 * C3PO will look in the direction of sound, to assess the same.
+* D0 will move towards a human if friend, or away from one if not to hide/secure itself
+* Laeia's little droid will flit happily towards its friend and shut down when told.
 
 These "instincts" provide a basic personality.
