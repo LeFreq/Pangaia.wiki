@@ -1,5 +1,5 @@
 To operate your [[hackerspaces]], use the [[Business Plan]].  I may get time to rewrite it (ping me).<br>
-To start your own game that will self-organize your organization, unconference, or housing co-operative, check the [[LARP|World Game (paper version)]] on the repo.
+To start your own game that will self-organize your organization, unconference, or housing co-operative, check the [[LARP|World Game (paper version)]] on the repo.  A major rewrite is in progress that incorporates wisdom from prophecy.  See [[rewrite]].
 
 Other files here are remnants of the [[Artificial Intelligence|AI]] project for self-generating, self-organizing, recurrent, multi-layered NN for machine consciousness.  Graph.py implements a generic graph data structure using something like a recursive definition.  Network.py implements a flow network for simulation of many different concepts (electric circuits, city traffic flows, etc.).
 
